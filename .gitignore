@@ -1,0 +1,11 @@
+# Data besar: unduh ulang dari https://dblp.org/xml/ (lihat README)
+data/raw/dblp.xml.gz
+data/interim/*.parquet
+
+# Soal tugas dari dosen
+*PROJECT-DATA-MINING.pdf
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/

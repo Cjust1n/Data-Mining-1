@@ -1,0 +1,5 @@
+min_support,min_count,itemsets_apriori,itemsets_fpgrowth,rules_apriori,rules_fpgrowth,time_apriori_s,time_fpgrowth_s,speedup_fp_vs_ap,itemsets_identik
+0.1%,1824,1437,1437,1227,1227,7.22,9.39,0.77,True
+0.5%,9118,83,83,7,7,2.08,4.18,0.5,True
+1.0%,18236,27,27,1,1,1.71,2.5,0.68,True
+2.0%,36471,5,5,0,0,1.64,2.16,0.76,True

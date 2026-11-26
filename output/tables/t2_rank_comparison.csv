@@ -1,0 +1,12 @@
+venue,publications,unique_authors,rank_publications,rank_authors,authors_per_paper,di_top10_pub,di_top10_author
+NeurIPS,25004,56085,1,1,4.91,True,True
+ICASSP,21125,41104,2,3,4.09,True,True
+HCI,19866,37809,3,5,3.47,True,True
+IGARSS,19685,35235,4,6,4.72,True,True
+AAAI,18406,44606,5,2,4.45,True,True
+CVPR,17435,34973,6,7,5.14,True,True
+EMBC,14677,39322,7,4,4.93,True,True
+ICML,13617,31405,8,8,4.52,True,True
+IROS,12832,31204,9,9,4.45,True,True
+ICRA,12361,28540,10,12,4.43,True,False
+ICLR,11338,29983,14,10,5.06,False,True

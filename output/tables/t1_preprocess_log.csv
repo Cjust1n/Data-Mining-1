@@ -1,0 +1,6 @@
+step,reason,rows_before,rows_after,removed,missing_year,missing,venues_before,venues_after,duplicate_keys,duplicate_content
+"Pilih inproceedings, buang record withdrawn",Hanya paper konferensi/workshop yang relevan; paper yang ditarik bukan publikasi sah,4007147,4005184,1963,,,,,,
+Konsistensi tahun + filter 2015-2025,Tahun dikonversi ke integer; nilai non-numerik/kosong tidak bisa ditempatkan di periode,4005184,2003692,2001492,0.0,,,,,
+Tangani missing values,"Record tanpa author atau venue tidak dapat masuk transaksi (author = transaksi, venue = item); judul kosong diisi string kosong karena tidak dipakai dalam mining",2003692,2002371,1321,,"{'authors': 1131, 'booktitle': 190, 'title': 0}",,,,
+Normalisasi nama venue,"Satu konferensi yang terbit dalam beberapa volume (mis. 'ECCV (12)'), beberapa volume track utama (mis. 'NAACL (Long Papers)') atau berganti nama (NIPS -> NeurIPS, NAACL-HLT -> NAACL) harus menjadi satu item",2002371,2002371,0,,,8905.0,7379.0,,
+Hapus duplikat,"Key DBLP ganda, serta record dengan judul (ternormalisasi), tahun, venue dan daftar author yang sama, dihitung sekali",2002371,2001688,683,,,,,0.0,683.0

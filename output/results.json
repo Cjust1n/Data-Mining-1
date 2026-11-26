@@ -1,0 +1,1625 @@
+{
+  "source": {
+    "source_file": "dblp.xml.gz",
+    "source_file_bytes": 1125478131,
+    "source_file_modified": "2026-11-26 13:54",
+    "total_records": 13159074
+  },
+  "record_types": {
+    "article": 4545081,
+    "www": 4256929,
+    "inproceedings": 4007147,
+    "phdthesis": 159006,
+    "incollection": 71264,
+    "proceedings": 65938,
+    "data": 32014,
+    "book": 21668,
+    "mastersthesis": 27
+  },
+  "raw_missing": {
+    "key": 0,
+    "mdate": 0,
+    "publtype": 4001148,
+    "title": 0,
+    "year": 0,
+    "booktitle": 321,
+    "crossref": 2609,
+    "authors": 6085
+  },
+  "preprocess_log": [
+    {
+      "step": "Pilih inproceedings, buang record withdrawn",
+      "reason": "Hanya paper konferensi/workshop yang relevan; paper yang ditarik bukan publikasi sah",
+      "rows_before": 4007147,
+      "rows_after": 4005184,
+      "removed": 1963,
+      "missing_year": null,
+      "missing": null,
+      "venues_before": null,
+      "venues_after": null,
+      "duplicate_keys": null,
+      "duplicate_content": null
+    },
+    {
+      "step": "Konsistensi tahun + filter 2015-2025",
+      "reason": "Tahun dikonversi ke integer; nilai non-numerik/kosong tidak bisa ditempatkan di periode",
+      "rows_before": 4005184,
+      "rows_after": 2003692,
+      "removed": 2001492,
+      "missing_year": 0.0,
+      "missing": null,
+      "venues_before": null,
+      "venues_after": null,
+      "duplicate_keys": null,
+      "duplicate_content": null
+    },
+    {
+      "step": "Tangani missing values",
+      "reason": "Record tanpa author atau venue tidak dapat masuk transaksi (author = transaksi, venue = item); judul kosong diisi string kosong karena tidak dipakai dalam mining",
+      "rows_before": 2003692,
+      "rows_after": 2002371,
+      "removed": 1321,
+      "missing_year": null,
+      "missing": {
+        "authors": 1131,
+        "booktitle": 190,
+        "title": 0
+      },
+      "venues_before": null,
+      "venues_after": null,
+      "duplicate_keys": null,
+      "duplicate_content": null
+    },
+    {
+      "step": "Normalisasi nama venue",
+      "reason": "Satu konferensi yang terbit dalam beberapa volume (mis. 'ECCV (12)'), beberapa volume track utama (mis. 'NAACL (Long Papers)') atau berganti nama (NIPS -> NeurIPS, NAACL-HLT -> NAACL) harus menjadi satu item",
+      "rows_before": 2002371,
+      "rows_after": 2002371,
+      "removed": 0,
+      "missing_year": null,
+      "missing": null,
+      "venues_before": 8905.0,
+      "venues_after": 7379.0,
+      "duplicate_keys": null,
+      "duplicate_content": null
+    },
+    {
+      "step": "Hapus duplikat",
+      "reason": "Key DBLP ganda, serta record dengan judul (ternormalisasi), tahun, venue dan daftar author yang sama, dihitung sekali",
+      "rows_before": 2002371,
+      "rows_after": 2001688,
+      "removed": 683,
+      "missing_year": null,
+      "missing": null,
+      "venues_before": null,
+      "venues_after": null,
+      "duplicate_keys": 0.0,
+      "duplicate_content": 683.0
+    }
+  ],
+  "venue_merge_examples": [
+    {
+      "venue": "ECCV",
+      "n_variants": 89,
+      "publications": 6580,
+      "examples": "ECCV (1); ECCV (10); ECCV (11); ECCV (12); ECCV (13) ..."
+    },
+    {
+      "venue": "HCI",
+      "n_variants": 85,
+      "publications": 19866,
+      "examples": "HCI (1); HCI (10); HCI (11); HCI (12); HCI (13) ..."
+    },
+    {
+      "venue": "ICPR",
+      "n_variants": 35,
+      "publications": 4444,
+      "examples": "ICPR; ICPR (1); ICPR (10); ICPR (11); ICPR (12) ..."
+    },
+    {
+      "venue": "ICIC",
+      "n_variants": 28,
+      "publications": 3826,
+      "examples": "ICIC (1); ICIC (10); ICIC (11); ICIC (12); ICIC (13) ..."
+    },
+    {
+      "venue": "AHFE",
+      "n_variants": 25,
+      "publications": 4285,
+      "examples": "AHFE (1); AHFE (10); AHFE (11); AHFE (12); AHFE (13) ..."
+    },
+    {
+      "venue": "ECCV Workshops",
+      "n_variants": 24,
+      "publications": 1719,
+      "examples": "ECCV Workshops (1); ECCV Workshops (10); ECCV Workshops (11); ECCV Workshops (12); ECCV Workshops (13) ..."
+    },
+    {
+      "venue": "PRCV",
+      "n_variants": 18,
+      "publications": 2728,
+      "examples": "PRCV (1); PRCV (10); PRCV (11); PRCV (12); PRCV (13) ..."
+    },
+    {
+      "venue": "ICONIP",
+      "n_variants": 16,
+      "publications": 4909,
+      "examples": "ICONIP (1); ICONIP (10); ICONIP (11); ICONIP (12); ICONIP (13) ..."
+    }
+  ],
+  "homonym_authors": 91158,
+  "stats": {
+    "total_publikasi": 2001688,
+    "total_author_unik": 1823535,
+    "total_venue_unik": 7379,
+    "total_pasangan_paper_author": 7884139,
+    "rata2_author_per_paper": 3.94
+  },
+  "pubs_per_year": {
+    "2015": 161346,
+    "2016": 162252,
+    "2017": 168149,
+    "2018": 176651,
+    "2019": 188808,
+    "2020": 172089,
+    "2021": 178531,
+    "2022": 178354,
+    "2023": 201751,
+    "2024": 213758,
+    "2025": 199999
+  },
+  "venue_concentration": {
+    "top10": 0.0874,
+    "top100": 0.3324,
+    "top1000": 0.7426
+  },
+  "venue_size_quantiles": {
+    "count": 7379.0,
+    "mean": 271.3,
+    "std": 973.5,
+    "min": 1.0,
+    "25%": 14.0,
+    "50%": 46.0,
+    "75%": 207.0,
+    "90%": 583.4,
+    "99%": 3705.2,
+    "max": 25004.0
+  },
+  "top10_publications": [
+    {
+      "venue": "NeurIPS",
+      "publications": 25004,
+      "unique_authors": 56085,
+      "rank_publications": 1,
+      "rank_authors": 1,
+      "authors_per_paper": 4.91
+    },
+    {
+      "venue": "ICASSP",
+      "publications": 21125,
+      "unique_authors": 41104,
+      "rank_publications": 2,
+      "rank_authors": 3,
+      "authors_per_paper": 4.09
+    },
+    {
+      "venue": "HCI",
+      "publications": 19866,
+      "unique_authors": 37809,
+      "rank_publications": 3,
+      "rank_authors": 5,
+      "authors_per_paper": 3.47
+    },
+    {
+      "venue": "IGARSS",
+      "publications": 19685,
+      "unique_authors": 35235,
+      "rank_publications": 4,
+      "rank_authors": 6,
+      "authors_per_paper": 4.72
+    },
+    {
+      "venue": "AAAI",
+      "publications": 18406,
+      "unique_authors": 44606,
+      "rank_publications": 5,
+      "rank_authors": 2,
+      "authors_per_paper": 4.45
+    },
+    {
+      "venue": "CVPR",
+      "publications": 17435,
+      "unique_authors": 34973,
+      "rank_publications": 6,
+      "rank_authors": 7,
+      "authors_per_paper": 5.14
+    },
+    {
+      "venue": "EMBC",
+      "publications": 14677,
+      "unique_authors": 39322,
+      "rank_publications": 7,
+      "rank_authors": 4,
+      "authors_per_paper": 4.93
+    },
+    {
+      "venue": "ICML",
+      "publications": 13617,
+      "unique_authors": 31405,
+      "rank_publications": 8,
+      "rank_authors": 8,
+      "authors_per_paper": 4.52
+    },
+    {
+      "venue": "IROS",
+      "publications": 12832,
+      "unique_authors": 31204,
+      "rank_publications": 9,
+      "rank_authors": 9,
+      "authors_per_paper": 4.45
+    },
+    {
+      "venue": "ICRA",
+      "publications": 12361,
+      "unique_authors": 28540,
+      "rank_publications": 10,
+      "rank_authors": 12,
+      "authors_per_paper": 4.43
+    }
+  ],
+  "top10_authors": [
+    {
+      "venue": "NeurIPS",
+      "publications": 25004,
+      "unique_authors": 56085,
+      "rank_publications": 1,
+      "rank_authors": 1,
+      "authors_per_paper": 4.91
+    },
+    {
+      "venue": "AAAI",
+      "publications": 18406,
+      "unique_authors": 44606,
+      "rank_publications": 5,
+      "rank_authors": 2,
+      "authors_per_paper": 4.45
+    },
+    {
+      "venue": "ICASSP",
+      "publications": 21125,
+      "unique_authors": 41104,
+      "rank_publications": 2,
+      "rank_authors": 3,
+      "authors_per_paper": 4.09
+    },
+    {
+      "venue": "EMBC",
+      "publications": 14677,
+      "unique_authors": 39322,
+      "rank_publications": 7,
+      "rank_authors": 4,
+      "authors_per_paper": 4.93
+    },
+    {
+      "venue": "HCI",
+      "publications": 19866,
+      "unique_authors": 37809,
+      "rank_publications": 3,
+      "rank_authors": 5,
+      "authors_per_paper": 3.47
+    },
+    {
+      "venue": "IGARSS",
+      "publications": 19685,
+      "unique_authors": 35235,
+      "rank_publications": 4,
+      "rank_authors": 6,
+      "authors_per_paper": 4.72
+    },
+    {
+      "venue": "CVPR",
+      "publications": 17435,
+      "unique_authors": 34973,
+      "rank_publications": 6,
+      "rank_authors": 7,
+      "authors_per_paper": 5.14
+    },
+    {
+      "venue": "ICML",
+      "publications": 13617,
+      "unique_authors": 31405,
+      "rank_publications": 8,
+      "rank_authors": 8,
+      "authors_per_paper": 4.52
+    },
+    {
+      "venue": "IROS",
+      "publications": 12832,
+      "unique_authors": 31204,
+      "rank_publications": 9,
+      "rank_authors": 9,
+      "authors_per_paper": 4.45
+    },
+    {
+      "venue": "ICLR",
+      "publications": 11338,
+      "unique_authors": 29983,
+      "rank_publications": 14,
+      "rank_authors": 10,
+      "authors_per_paper": 5.06
+    }
+  ],
+  "trend_top10": {
+    "NeurIPS": {
+      "2015": 403,
+      "2016": 566,
+      "2017": 677,
+      "2018": 1009,
+      "2019": 1426,
+      "2020": 1898,
+      "2021": 2334,
+      "2022": 2834,
+      "2023": 3540,
+      "2024": 4494,
+      "2025": 5823
+    },
+    "ICASSP": {
+      "2015": 1198,
+      "2016": 1322,
+      "2017": 1321,
+      "2018": 1395,
+      "2019": 1735,
+      "2020": 1863,
+      "2021": 1723,
+      "2022": 1864,
+      "2023": 2720,
+      "2024": 2678,
+      "2025": 3306
+    },
+    "HCI": {
+      "2015": 1713,
+      "2016": 1470,
+      "2017": 1404,
+      "2018": 1365,
+      "2019": 1536,
+      "2020": 2153,
+      "2021": 1834,
+      "2022": 2025,
+      "2023": 2238,
+      "2024": 1801,
+      "2025": 2327
+    },
+    "IGARSS": {
+      "2015": 1353,
+      "2016": 1905,
+      "2017": 1569,
+      "2018": 2208,
+      "2019": 2273,
+      "2020": 1641,
+      "2021": 2152,
+      "2022": 1936,
+      "2023": 2059,
+      "2024": 2589,
+      "2025": 0
+    },
+    "AAAI": {
+      "2015": 673,
+      "2016": 691,
+      "2017": 785,
+      "2018": 1100,
+      "2019": 1340,
+      "2020": 1864,
+      "2021": 1960,
+      "2022": 1623,
+      "2023": 2020,
+      "2024": 2865,
+      "2025": 3485
+    },
+    "CVPR": {
+      "2015": 601,
+      "2016": 643,
+      "2017": 783,
+      "2018": 979,
+      "2019": 1294,
+      "2020": 1465,
+      "2021": 1660,
+      "2022": 2071,
+      "2023": 2353,
+      "2024": 2715,
+      "2025": 2871
+    },
+    "EMBC": {
+      "2015": 2004,
+      "2016": 1578,
+      "2017": 1124,
+      "2018": 1473,
+      "2019": 1669,
+      "2020": 1462,
+      "2021": 1639,
+      "2022": 1105,
+      "2023": 1237,
+      "2024": 1386,
+      "2025": 0
+    },
+    "ICML": {
+      "2015": 270,
+      "2016": 322,
+      "2017": 434,
+      "2018": 621,
+      "2019": 773,
+      "2020": 1085,
+      "2021": 1183,
+      "2022": 1234,
+      "2023": 1828,
+      "2024": 2610,
+      "2025": 3257
+    },
+    "IROS": {
+      "2015": 970,
+      "2016": 830,
+      "2017": 878,
+      "2018": 1086,
+      "2019": 934,
+      "2020": 1128,
+      "2021": 1032,
+      "2022": 1213,
+      "2023": 1195,
+      "2024": 1581,
+      "2025": 1985
+    },
+    "ICRA": {
+      "2015": 940,
+      "2016": 693,
+      "2017": 795,
+      "2018": 816,
+      "2019": 1024,
+      "2020": 1073,
+      "2021": 1386,
+      "2022": 929,
+      "2023": 1341,
+      "2024": 1760,
+      "2025": 1604
+    }
+  },
+  "growth_top10": [
+    {
+      "venue": "NeurIPS",
+      "2015": 403,
+      "2024": 4494,
+      "2025": 5823,
+      "puncak": 5823,
+      "tahun_puncak": 2025,
+      "perubahan_2015_2025_x": 14.45
+    },
+    {
+      "venue": "ICASSP",
+      "2015": 1198,
+      "2024": 2678,
+      "2025": 3306,
+      "puncak": 3306,
+      "tahun_puncak": 2025,
+      "perubahan_2015_2025_x": 2.76
+    },
+    {
+      "venue": "HCI",
+      "2015": 1713,
+      "2024": 1801,
+      "2025": 2327,
+      "puncak": 2327,
+      "tahun_puncak": 2025,
+      "perubahan_2015_2025_x": 1.36
+    },
+    {
+      "venue": "IGARSS",
+      "2015": 1353,
+      "2024": 2589,
+      "2025": 0,
+      "puncak": 2589,
+      "tahun_puncak": 2024,
+      "perubahan_2015_2025_x": 0.0
+    },
+    {
+      "venue": "AAAI",
+      "2015": 673,
+      "2024": 2865,
+      "2025": 3485,
+      "puncak": 3485,
+      "tahun_puncak": 2025,
+      "perubahan_2015_2025_x": 5.18
+    },
+    {
+      "venue": "CVPR",
+      "2015": 601,
+      "2024": 2715,
+      "2025": 2871,
+      "puncak": 2871,
+      "tahun_puncak": 2025,
+      "perubahan_2015_2025_x": 4.78
+    },
+    {
+      "venue": "EMBC",
+      "2015": 2004,
+      "2024": 1386,
+      "2025": 0,
+      "puncak": 2004,
+      "tahun_puncak": 2015,
+      "perubahan_2015_2025_x": 0.0
+    },
+    {
+      "venue": "ICML",
+      "2015": 270,
+      "2024": 2610,
+      "2025": 3257,
+      "puncak": 3257,
+      "tahun_puncak": 2025,
+      "perubahan_2015_2025_x": 12.06
+    },
+    {
+      "venue": "IROS",
+      "2015": 970,
+      "2024": 1581,
+      "2025": 1985,
+      "puncak": 1985,
+      "tahun_puncak": 2025,
+      "perubahan_2015_2025_x": 2.05
+    },
+    {
+      "venue": "ICRA",
+      "2015": 940,
+      "2024": 1760,
+      "2025": 1604,
+      "puncak": 1760,
+      "tahun_puncak": 2024,
+      "perubahan_2015_2025_x": 1.71
+    }
+  ],
+  "rank_compare": {
+    "spearman_rho_venues_ge100": 0.9553,
+    "n_venues_ge100": 2749,
+    "top10_overlap": 9
+  },
+  "tx_stats": {
+    "Author-Based": {
+      "transaksi": 1823535.0,
+      "item_unik": 7379.0,
+      "rata2_item": 2.774,
+      "median_item": 1.0,
+      "maks_item": 355.0,
+      "transaksi_1_item_%": 57.9,
+      "transaksi_>=2_item": 767792.0
+    },
+    "Author-Year-Based": {
+      "transaksi": 4090590.0,
+      "item_unik": 7379.0,
+      "rata2_item": 1.614,
+      "median_item": 1.0,
+      "maks_item": 87.0,
+      "transaksi_1_item_%": 70.58,
+      "transaksi_>=2_item": 1203317.0
+    }
+  },
+  "tx_len_dist_pct": {
+    "Author-Based": {
+      "1": 57.895,
+      "2": 15.978,
+      "3": 7.706,
+      "4": 4.611,
+      "5": 3.045,
+      "6": 2.137,
+      "7": 1.573,
+      "8": 1.202,
+      "9": 0.92,
+      ">=10": 4.933
+    },
+    "Author-Year-Based": {
+      "1": 70.583,
+      "2": 16.211,
+      "3": 6.285,
+      "4": 2.936,
+      "5": 1.548,
+      "6": 0.878,
+      "7": 0.525,
+      "8": 0.333,
+      "9": 0.21,
+      ">=10": 0.491
+    }
+  },
+  "itemsets_by_length": {
+    "0.1%": {
+      "1": 575,
+      "2": 386,
+      "3": 311,
+      "4": 142,
+      "5": 22,
+      "6": 1,
+      "total": 1437
+    },
+    "0.5%": {
+      "1": 69,
+      "2": 13,
+      "3": 1,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "total": 83
+    },
+    "1.0%": {
+      "1": 26,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "total": 27
+    },
+    "2.0%": {
+      "1": 5,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "total": 5
+    }
+  },
+  "top_itemsets": {
+    "0.1%": {
+      "top10_all": [
+        {
+          "venues": "NeurIPS",
+          "length": 1,
+          "count": 56085,
+          "support": 0.03075619606972172
+        },
+        {
+          "venues": "AAAI",
+          "length": 1,
+          "count": 44606,
+          "support": 0.024461279876722957
+        },
+        {
+          "venues": "ICASSP",
+          "length": 1,
+          "count": 41104,
+          "support": 0.02254083414905664
+        },
+        {
+          "venues": "EMBC",
+          "length": 1,
+          "count": 39322,
+          "support": 0.021563611337320095
+        },
+        {
+          "venues": "HCI",
+          "length": 1,
+          "count": 37809,
+          "support": 0.020733904202551636
+        },
+        {
+          "venues": "IGARSS",
+          "length": 1,
+          "count": 35235,
+          "support": 0.019322360141154408
+        },
+        {
+          "venues": "CVPR",
+          "length": 1,
+          "count": 34973,
+          "support": 0.019178683162099988
+        },
+        {
+          "venues": "ICML",
+          "length": 1,
+          "count": 31405,
+          "support": 0.017222043996961946
+        },
+        {
+          "venues": "IROS",
+          "length": 1,
+          "count": 31204,
+          "support": 0.01711181852829806
+        },
+        {
+          "venues": "ICLR",
+          "length": 1,
+          "count": 29983,
+          "support": 0.016442239935071167
+        }
+      ],
+      "top10_len2": [
+        {
+          "venues": "ICML, NeurIPS",
+          "count": 18246,
+          "support": 0.010005840304682937
+        },
+        {
+          "venues": "ICLR, NeurIPS",
+          "count": 17399,
+          "support": 0.009541357857129147
+        },
+        {
+          "venues": "AAAI, NeurIPS",
+          "count": 15550,
+          "support": 0.008527393222504641
+        },
+        {
+          "venues": "CVPR, NeurIPS",
+          "count": 13998,
+          "support": 0.007676299056502891
+        },
+        {
+          "venues": "CVPR, ICCV",
+          "count": 13582,
+          "support": 0.007448170723347783
+        },
+        {
+          "venues": "ICLR, ICML",
+          "count": 12713,
+          "support": 0.006971623796636752
+        },
+        {
+          "venues": "ICRA, IROS",
+          "count": 11858,
+          "support": 0.006502754265753056
+        },
+        {
+          "venues": "CVPR, ECCV",
+          "count": 11076,
+          "support": 0.006073916870254752
+        },
+        {
+          "venues": "AAAI, IJCAI",
+          "count": 11007,
+          "support": 0.006036078276534314
+        },
+        {
+          "venues": "AAAI, CVPR",
+          "count": 10852,
+          "support": 0.0059510785370173866
+        }
+      ],
+      "top10_len3": [
+        {
+          "venues": "ICLR, ICML, NeurIPS",
+          "count": 10224,
+          "support": 0.005606692495619772
+        },
+        {
+          "venues": "CVPR, ICCV, NeurIPS",
+          "count": 7790,
+          "support": 0.004271922392495894
+        },
+        {
+          "venues": "AAAI, ICML, NeurIPS",
+          "count": 7458,
+          "support": 0.004089858434304798
+        },
+        {
+          "venues": "CVPR, ECCV, ICCV",
+          "count": 7414,
+          "support": 0.0040657294759903154
+        },
+        {
+          "venues": "AAAI, ICLR, NeurIPS",
+          "count": 7157,
+          "support": 0.003924794424017088
+        },
+        {
+          "venues": "AAAI, CVPR, NeurIPS",
+          "count": 6753,
+          "support": 0.0037032467158568385
+        },
+        {
+          "venues": "CVPR, ICLR, NeurIPS",
+          "count": 6612,
+          "support": 0.0036259243721672467
+        },
+        {
+          "venues": "CVPR, ECCV, NeurIPS",
+          "count": 6477,
+          "support": 0.003551892340975084
+        },
+        {
+          "venues": "AAAI, CVPR, ICCV",
+          "count": 6015,
+          "support": 0.003298538278673017
+        },
+        {
+          "venues": "AAAI, IJCAI, NeurIPS",
+          "count": 5843,
+          "support": 0.0032042159870800395
+        }
+      ]
+    },
+    "0.5%": {
+      "top10_all": [
+        {
+          "venues": "NeurIPS",
+          "length": 1,
+          "count": 56085,
+          "support": 0.03075619606972172
+        },
+        {
+          "venues": "AAAI",
+          "length": 1,
+          "count": 44606,
+          "support": 0.024461279876722957
+        },
+        {
+          "venues": "ICASSP",
+          "length": 1,
+          "count": 41104,
+          "support": 0.02254083414905664
+        },
+        {
+          "venues": "EMBC",
+          "length": 1,
+          "count": 39322,
+          "support": 0.021563611337320095
+        },
+        {
+          "venues": "HCI",
+          "length": 1,
+          "count": 37809,
+          "support": 0.020733904202551636
+        },
+        {
+          "venues": "IGARSS",
+          "length": 1,
+          "count": 35235,
+          "support": 0.019322360141154408
+        },
+        {
+          "venues": "CVPR",
+          "length": 1,
+          "count": 34973,
+          "support": 0.019178683162099988
+        },
+        {
+          "venues": "ICML",
+          "length": 1,
+          "count": 31405,
+          "support": 0.017222043996961946
+        },
+        {
+          "venues": "IROS",
+          "length": 1,
+          "count": 31204,
+          "support": 0.01711181852829806
+        },
+        {
+          "venues": "ICLR",
+          "length": 1,
+          "count": 29983,
+          "support": 0.016442239935071167
+        }
+      ],
+      "top10_len2": [
+        {
+          "venues": "ICML, NeurIPS",
+          "count": 18246,
+          "support": 0.010005840304682937
+        },
+        {
+          "venues": "ICLR, NeurIPS",
+          "count": 17399,
+          "support": 0.009541357857129147
+        },
+        {
+          "venues": "AAAI, NeurIPS",
+          "count": 15550,
+          "support": 0.008527393222504641
+        },
+        {
+          "venues": "CVPR, NeurIPS",
+          "count": 13998,
+          "support": 0.007676299056502891
+        },
+        {
+          "venues": "CVPR, ICCV",
+          "count": 13582,
+          "support": 0.007448170723347783
+        },
+        {
+          "venues": "ICLR, ICML",
+          "count": 12713,
+          "support": 0.006971623796636752
+        },
+        {
+          "venues": "ICRA, IROS",
+          "count": 11858,
+          "support": 0.006502754265753056
+        },
+        {
+          "venues": "CVPR, ECCV",
+          "count": 11076,
+          "support": 0.006073916870254752
+        },
+        {
+          "venues": "AAAI, IJCAI",
+          "count": 11007,
+          "support": 0.006036078276534314
+        },
+        {
+          "venues": "AAAI, CVPR",
+          "count": 10852,
+          "support": 0.0059510785370173866
+        }
+      ],
+      "top10_len3": [
+        {
+          "venues": "ICLR, ICML, NeurIPS",
+          "count": 10224,
+          "support": 0.005606692495619772
+        }
+      ]
+    },
+    "1.0%": {
+      "top10_all": [
+        {
+          "venues": "NeurIPS",
+          "length": 1,
+          "count": 56085,
+          "support": 0.03075619606972172
+        },
+        {
+          "venues": "AAAI",
+          "length": 1,
+          "count": 44606,
+          "support": 0.024461279876722957
+        },
+        {
+          "venues": "ICASSP",
+          "length": 1,
+          "count": 41104,
+          "support": 0.02254083414905664
+        },
+        {
+          "venues": "EMBC",
+          "length": 1,
+          "count": 39322,
+          "support": 0.021563611337320095
+        },
+        {
+          "venues": "HCI",
+          "length": 1,
+          "count": 37809,
+          "support": 0.020733904202551636
+        },
+        {
+          "venues": "IGARSS",
+          "length": 1,
+          "count": 35235,
+          "support": 0.019322360141154408
+        },
+        {
+          "venues": "CVPR",
+          "length": 1,
+          "count": 34973,
+          "support": 0.019178683162099988
+        },
+        {
+          "venues": "ICML",
+          "length": 1,
+          "count": 31405,
+          "support": 0.017222043996961946
+        },
+        {
+          "venues": "IROS",
+          "length": 1,
+          "count": 31204,
+          "support": 0.01711181852829806
+        },
+        {
+          "venues": "ICLR",
+          "length": 1,
+          "count": 29983,
+          "support": 0.016442239935071167
+        }
+      ],
+      "top10_len2": [
+        {
+          "venues": "ICML, NeurIPS",
+          "count": 18246,
+          "support": 0.010005840304682937
+        }
+      ],
+      "top10_len3": []
+    },
+    "2.0%": {
+      "top10_all": [
+        {
+          "venues": "NeurIPS",
+          "length": 1,
+          "count": 56085,
+          "support": 0.03075619606972172
+        },
+        {
+          "venues": "AAAI",
+          "length": 1,
+          "count": 44606,
+          "support": 0.024461279876722957
+        },
+        {
+          "venues": "ICASSP",
+          "length": 1,
+          "count": 41104,
+          "support": 0.02254083414905664
+        },
+        {
+          "venues": "EMBC",
+          "length": 1,
+          "count": 39322,
+          "support": 0.021563611337320095
+        },
+        {
+          "venues": "HCI",
+          "length": 1,
+          "count": 37809,
+          "support": 0.020733904202551636
+        }
+      ],
+      "top10_len2": [],
+      "top10_len3": []
+    }
+  },
+  "top10_lift_rules": [
+    {
+      "rule": "AAAI, ACL, EMNLP (Findings)  ->  ACL (Findings), EMNLP",
+      "support": 0.0010359000512740364,
+      "confidence": 0.5927204267336053,
+      "lift": 169.19950584903958,
+      "count": 1889
+    },
+    {
+      "rule": "AAAI, EMNLP, EMNLP (Findings)  ->  ACL, ACL (Findings)",
+      "support": 0.0010359000512740364,
+      "confidence": 0.5766178266178266,
+      "lift": 165.35348143757483,
+      "count": 1889
+    },
+    {
+      "rule": "AAAI, ACL (Findings), EMNLP  ->  ACL, EMNLP (Findings)",
+      "support": 0.0010359000512740364,
+      "confidence": 0.5989220038046924,
+      "lift": 164.60515994091782,
+      "count": 1889
+    },
+    {
+      "rule": "ACL, EMNLP (Findings), NeurIPS  ->  ACL (Findings), EMNLP",
+      "support": 0.0010057388533809331,
+      "confidence": 0.5697421559490525,
+      "lift": 162.64006924679953,
+      "count": 1834
+    },
+    {
+      "rule": "ACL (Findings), EMNLP, NeurIPS  ->  ACL, EMNLP (Findings)",
+      "support": 0.0010057388533809331,
+      "confidence": 0.5835189309576837,
+      "lift": 160.371845329905,
+      "count": 1834
+    },
+    {
+      "rule": "EMNLP, EMNLP (Findings), NeurIPS  ->  ACL, ACL (Findings)",
+      "support": 0.0010057388533809331,
+      "confidence": 0.5505854097868508,
+      "lift": 157.88831030597026,
+      "count": 1834
+    },
+    {
+      "rule": "AAAI, ACL, ACL (Findings)  ->  EMNLP, EMNLP (Findings)",
+      "support": 0.0010359000512740364,
+      "confidence": 0.5974067046173308,
+      "lift": 157.65441897313522,
+      "count": 1889
+    },
+    {
+      "rule": "ACL (Findings), NAACL  ->  ACL, EMNLP (Findings)",
+      "support": 0.0010671580199996162,
+      "confidence": 0.5706744868035191,
+      "lift": 156.84173327705426,
+      "count": 1946
+    },
+    {
+      "rule": "AAAI, ECCV, ICLR  ->  CVPR, ICCV, NeurIPS",
+      "support": 0.0010150614054569834,
+      "confidence": 0.6561503013115917,
+      "lift": 153.59602563571673,
+      "count": 1851
+    },
+    {
+      "rule": "ACL (Findings), NAACL  ->  EMNLP, EMNLP (Findings)",
+      "support": 0.001080319269989334,
+      "confidence": 0.5777126099706745,
+      "lift": 152.45718729708742,
+      "count": 1970
+    }
+  ],
+  "n_rules": {
+    "0.1%": 1227,
+    "0.5%": 7,
+    "1.0%": 1,
+    "2.0%": 0
+  },
+  "top10_support_rules": [
+    {
+      "rule": "ICML  ->  NeurIPS",
+      "support": 0.010005840304682937,
+      "confidence": 0.5809902881706734,
+      "lift": 18.890186772565016
+    },
+    {
+      "rule": "ICLR  ->  NeurIPS",
+      "support": 0.009541357857129147,
+      "confidence": 0.5802955007837775,
+      "lift": 18.867596612672653
+    },
+    {
+      "rule": "ICCV  ->  CVPR",
+      "support": 0.007448170723347783,
+      "confidence": 0.5632646290382781,
+      "lift": 29.36930675988095
+    },
+    {
+      "rule": "ECCV  ->  CVPR",
+      "support": 0.006073916870254752,
+      "confidence": 0.6101806963420009,
+      "lift": 31.81556789820749
+    },
+    {
+      "rule": "ICLR, ICML  ->  NeurIPS",
+      "support": 0.005606692495619772,
+      "confidence": 0.8042161566900023,
+      "lift": 26.148102153689997
+    },
+    {
+      "rule": "ICLR, NeurIPS  ->  ICML",
+      "support": 0.005606692495619772,
+      "confidence": 0.5876199781596644,
+      "lift": 34.12022279488564
+    },
+    {
+      "rule": "ICML, NeurIPS  ->  ICLR",
+      "support": 0.005606692495619772,
+      "confidence": 0.5603419927655376,
+      "lift": 34.079419530324
+    },
+    {
+      "rule": "ICCV, NeurIPS  ->  CVPR",
+      "support": 0.004271922392495894,
+      "confidence": 0.747242206235012,
+      "lift": 38.96212268169052
+    },
+    {
+      "rule": "CVPR, ICCV  ->  NeurIPS",
+      "support": 0.004271922392495894,
+      "confidence": 0.5735532322191136,
+      "lift": 18.64838001809185
+    },
+    {
+      "rule": "CVPR, NeurIPS  ->  ICCV",
+      "support": 0.004271922392495894,
+      "confidence": 0.5565080725817974,
+      "lift": 42.08567777279674
+    }
+  ],
+  "support_lift_corr": {
+    "rule_support_vs_lift": -0.171,
+    "consequent_support_vs_lift": -0.944
+  },
+  "popular_venue_rules": [
+    {
+      "venue": "NeurIPS",
+      "support_1item": 0.03075619606972172,
+      "n_rules": 700,
+      "median_lift": 37.2178451106289,
+      "max_lift": 162.64006924679953
+    },
+    {
+      "venue": "ICASSP",
+      "support_1item": 0.02254083414905664,
+      "n_rules": 81,
+      "median_lift": 28.238695367798346,
+      "max_lift": 86.20403676677175
+    },
+    {
+      "venue": "HCI",
+      "support_1item": 0.020733904202551636,
+      "n_rules": 0,
+      "median_lift": NaN,
+      "max_lift": NaN
+    },
+    {
+      "venue": "IGARSS",
+      "support_1item": 0.019322360141154408,
+      "n_rules": 0,
+      "median_lift": NaN,
+      "max_lift": NaN
+    },
+    {
+      "venue": "AAAI",
+      "support_1item": 0.024461279876722957,
+      "n_rules": 541,
+      "median_lift": 34.489795460638234,
+      "max_lift": 169.19950584903958
+    },
+    {
+      "venue": "CVPR",
+      "support_1item": 0.019178683162099988,
+      "n_rules": 507,
+      "median_lift": 44.43827646578499,
+      "max_lift": 153.59602563571673
+    },
+    {
+      "venue": "EMBC",
+      "support_1item": 0.021563611337320095,
+      "n_rules": 0,
+      "median_lift": NaN,
+      "max_lift": NaN
+    },
+    {
+      "venue": "ICML",
+      "support_1item": 0.017222043996961946,
+      "n_rules": 300,
+      "median_lift": 38.10159643781964,
+      "max_lift": 147.43083996761618
+    },
+    {
+      "venue": "IROS",
+      "support_1item": 0.01711181852829806,
+      "n_rules": 9,
+      "median_lift": 33.25144758343309,
+      "max_lift": 41.260092760480525
+    },
+    {
+      "venue": "ICRA",
+      "support_1item": 0.015650919779439387,
+      "n_rules": 11,
+      "median_lift": 33.25144758343309,
+      "max_lift": 41.77002689323843
+    }
+  ],
+  "all_rules_median_lift": 43.54037878063408,
+  "performance": [
+    {
+      "min_support": "0.1%",
+      "min_count": 1824,
+      "itemsets_apriori": 1437,
+      "itemsets_fpgrowth": 1437,
+      "rules_apriori": 1227,
+      "rules_fpgrowth": 1227,
+      "time_apriori_s": 7.22,
+      "time_fpgrowth_s": 9.39,
+      "speedup_fp_vs_ap": 0.77,
+      "itemsets_identik": true
+    },
+    {
+      "min_support": "0.5%",
+      "min_count": 9118,
+      "itemsets_apriori": 83,
+      "itemsets_fpgrowth": 83,
+      "rules_apriori": 7,
+      "rules_fpgrowth": 7,
+      "time_apriori_s": 2.08,
+      "time_fpgrowth_s": 4.18,
+      "speedup_fp_vs_ap": 0.5,
+      "itemsets_identik": true
+    },
+    {
+      "min_support": "1.0%",
+      "min_count": 18236,
+      "itemsets_apriori": 27,
+      "itemsets_fpgrowth": 27,
+      "rules_apriori": 1,
+      "rules_fpgrowth": 1,
+      "time_apriori_s": 1.71,
+      "time_fpgrowth_s": 2.5,
+      "speedup_fp_vs_ap": 0.68,
+      "itemsets_identik": true
+    },
+    {
+      "min_support": "2.0%",
+      "min_count": 36471,
+      "itemsets_apriori": 5,
+      "itemsets_fpgrowth": 5,
+      "rules_apriori": 0,
+      "rules_fpgrowth": 0,
+      "time_apriori_s": 1.64,
+      "time_fpgrowth_s": 2.16,
+      "speedup_fp_vs_ap": 0.76,
+      "itemsets_identik": true
+    }
+  ],
+  "mlxtend_check_1pct": {
+    "identical": true,
+    "n": 27,
+    "time_s": 2.82
+  },
+  "temporal_support": 0.0002,
+  "temporal_summary": {
+    "2015-2017": {
+      "transaksi": 923198.0,
+      "min_count": 185.0,
+      "frequent_itemsets": 1940.0,
+      "frequent_1": 1687.0,
+      "frequent_2": 238.0,
+      "frequent_3+": 15.0,
+      "rules": 15.0,
+      "waktu_s": 2.35
+    },
+    "2018-2020": {
+      "transaksi": 1081773.0,
+      "min_count": 217.0,
+      "frequent_itemsets": 1973.0,
+      "frequent_1": 1624.0,
+      "frequent_2": 308.0,
+      "frequent_3+": 41.0,
+      "rules": 31.0,
+      "waktu_s": 2.66
+    },
+    "2021-2023": {
+      "transaksi": 1197246.0,
+      "min_count": 240.0,
+      "frequent_itemsets": 2192.0,
+      "frequent_1": 1551.0,
+      "frequent_2": 456.0,
+      "frequent_3+": 185.0,
+      "rules": 125.0,
+      "waktu_s": 3.49
+    },
+    "2024-2025": {
+      "transaksi": 888373.0,
+      "min_count": 178.0,
+      "frequent_itemsets": 3911.0,
+      "frequent_1": 1366.0,
+      "frequent_2": 923.0,
+      "frequent_3+": 1622.0,
+      "rules": 2180.0,
+      "waktu_s": 2.94
+    }
+  },
+  "temporal_compare": {
+    "n_union_rules": 2220,
+    "n_persistent": 2,
+    "n_emerging": 2175,
+    "n_vanished": 10,
+    "persistent": [
+      {
+        "rule": "CLEF  ->  CLEF (Working Notes)",
+        "2015-2017": 357.77,
+        "2018-2020": 477.9,
+        "2021-2023": 372.67,
+        "2024-2025": 332.19
+      },
+      {
+        "rule": "AISTATS, ICML  ->  NeurIPS",
+        "2015-2017": 117.88,
+        "2018-2020": 48.24,
+        "2021-2023": 23.24,
+        "2024-2025": 11.8
+      }
+    ],
+    "emerging": [
+      {
+        "rule": "CLEF  ->  CLEF (Working Notes), ECIR",
+        "2015-2017": NaN,
+        "2018-2020": NaN,
+        "2021-2023": 1672.83,
+        "2024-2025": 1683.18
+      },
+      {
+        "rule": "CLEF (Working Notes), ECIR  ->  CLEF",
+        "2015-2017": NaN,
+        "2018-2020": NaN,
+        "2021-2023": 1672.83,
+        "2024-2025": 1683.18
+      },
+      {
+        "rule": "ITiCSE-WGR  ->  ITiCSE",
+        "2015-2017": NaN,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": 787.03
+      },
+      {
+        "rule": "CLEF, CLEF (Working Notes)  ->  ECIR",
+        "2015-2017": NaN,
+        "2018-2020": NaN,
+        "2021-2023": 594.63,
+        "2024-2025": 460.81
+      },
+      {
+        "rule": "CLEF  ->  ECIR",
+        "2015-2017": NaN,
+        "2018-2020": NaN,
+        "2021-2023": 484.26,
+        "2024-2025": 422.07
+      },
+      {
+        "rule": "CLEF, ECIR  ->  CLEF (Working Notes)",
+        "2015-2017": NaN,
+        "2018-2020": NaN,
+        "2021-2023": 457.61,
+        "2024-2025": 362.68
+      },
+      {
+        "rule": "ACL, EMNLP, EMNLP (Findings), ICML  ->  ACL (Findings), ICLR",
+        "2015-2017": NaN,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": 221.47
+      },
+      {
+        "rule": "ACL (Findings), NAACL, NAACL (Findings)  ->  ACL, EMNLP (Findings)",
+        "2015-2017": NaN,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": 199.36
+      },
+      {
+        "rule": "ACL (Findings), EMNLP, EMNLP (Findings), ICML  ->  ACL, ICLR",
+        "2015-2017": NaN,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": 198.69
+      },
+      {
+        "rule": "ACL, EMNLP, NAACL, NeurIPS  ->  ACL (Findings), EMNLP (Findings)",
+        "2015-2017": NaN,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": 198.53
+      },
+      {
+        "rule": "ACL, ACL (Findings), EMNLP (Findings), ICML  ->  EMNLP, ICLR",
+        "2015-2017": NaN,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": 197.45
+      },
+      {
+        "rule": "ACL (Findings), COLING, EMNLP  ->  ACL, EMNLP (Findings)",
+        "2015-2017": NaN,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": 195.08
+      },
+      {
+        "rule": "ACL (Findings), EMNLP, ICLR, NAACL  ->  ACL, EMNLP (Findings)",
+        "2015-2017": NaN,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": 193.81
+      },
+      {
+        "rule": "ACL (Findings), EMNLP, NAACL, NeurIPS  ->  ACL, EMNLP (Findings)",
+        "2015-2017": NaN,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": 191.94
+      },
+      {
+        "rule": "ACL, EMNLP (Findings), ICLR, NAACL  ->  ACL (Findings), EMNLP",
+        "2015-2017": NaN,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": 191.03
+      }
+    ],
+    "vanished": [
+      {
+        "rule": "ICINCO (Selected Papers)  ->  ICINCO",
+        "2015-2017": 645.99,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": NaN
+      },
+      {
+        "rule": "ICEIS (Revised Selected Papers)  ->  ICEIS",
+        "2015-2017": 509.59,
+        "2018-2020": 665.6,
+        "2021-2023": NaN,
+        "2024-2025": NaN
+      },
+      {
+        "rule": "ECOC, ICTON  ->  OFC",
+        "2015-2017": 77.19,
+        "2018-2020": 83.05,
+        "2021-2023": NaN,
+        "2024-2025": NaN
+      },
+      {
+        "rule": "ASRU  ->  INTERSPEECH",
+        "2015-2017": 73.23,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": NaN
+      },
+      {
+        "rule": "ACC, ECC  ->  CDC",
+        "2015-2017": 68.06,
+        "2018-2020": 83.53,
+        "2021-2023": NaN,
+        "2024-2025": NaN
+      },
+      {
+        "rule": "ECOC  ->  OFC",
+        "2015-2017": 59.87,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": NaN
+      },
+      {
+        "rule": "ICC, WCSP  ->  GLOBECOM",
+        "2015-2017": 58.61,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": NaN
+      },
+      {
+        "rule": "ICC, SPAWC  ->  GLOBECOM",
+        "2015-2017": 58.23,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": NaN
+      },
+      {
+        "rule": "GLOBECOM, SPAWC  ->  ICC",
+        "2015-2017": 55.49,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": NaN
+      },
+      {
+        "rule": "GLOBECOM, GLOBECOM Workshops  ->  ICC",
+        "2015-2017": 51.88,
+        "2018-2020": NaN,
+        "2021-2023": NaN,
+        "2024-2025": NaN
+      }
+    ],
+    "confidence_persistent": [
+      {
+        "rule": "CLEF  ->  CLEF (Working Notes)",
+        "2015-2017": 0.527,
+        "2018-2020": 0.74,
+        "2021-2023": 0.742,
+        "2024-2025": 0.87
+      },
+      {
+        "rule": "AISTATS, ICML  ->  NeurIPS",
+        "2015-2017": 0.602,
+        "2018-2020": 0.606,
+        "2021-2023": 0.602,
+        "2024-2025": 0.581
+      }
+    ]
+  },
+  "representation_compare": {
+    "table": {
+      "Author-Based": {
+        "transaksi": 1823535.0,
+        "frequent_itemsets": 1437.0,
+        "frequent_2+": 862.0,
+        "rules": 1227.0,
+        "median_lift": 43.54
+      },
+      "Author-Year-Based": {
+        "transaksi": 4090590.0,
+        "frequent_itemsets": 326.0,
+        "frequent_2+": 39.0,
+        "rules": 1.0,
+        "median_lift": 26.56
+      }
+    },
+    "shared_rules": 1,
+    "ay_top_lift": [
+      {
+        "rule": "ICLR, ICML  ->  NeurIPS",
+        "support": 0.0016053918872338709,
+        "confidence": 0.6039176016185397,
+        "lift": 26.55665052734036
+      }
+    ]
+  }
+}

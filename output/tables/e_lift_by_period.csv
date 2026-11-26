@@ -1,0 +1,2221 @@
+rule,2015-2017,2018-2020,2021-2023,2024-2025
+"3DV, ECCV  ->  CVPR",,,,28.727
+"3DV, NeurIPS  ->  CVPR",,,,26.689
+"AAAI, ACL  ->  EMNLP",,86.659,,
+"AAAI, ACL  ->  NeurIPS",,,,10.271
+"AAAI, ACL (Findings)  ->  NeurIPS",,,,10.498
+"AAAI, ACL (Findings), ACM Multimedia  ->  ACL",,,,38.042
+"AAAI, ACL (Findings), ACM Multimedia  ->  NeurIPS",,,,13.697
+"AAAI, ACL (Findings), ACM Multimedia, ICLR  ->  NeurIPS",,,,17.264
+"AAAI, ACL (Findings), ACM Multimedia, NeurIPS  ->  ACL",,,,41.208
+"AAAI, ACL (Findings), ACM Multimedia, NeurIPS  ->  ICLR",,,,20.747
+"AAAI, ACL (Findings), CVPR  ->  ICLR",,,,19.741
+"AAAI, ACL (Findings), CVPR  ->  NeurIPS",,,,14.997
+"AAAI, ACL (Findings), CVPR, ICLR  ->  NeurIPS",,,,17.711
+"AAAI, ACL (Findings), CVPR, ICML  ->  NeurIPS",,,,18.054
+"AAAI, ACL (Findings), CVPR, NeurIPS  ->  ACL",,,,34.324
+"AAAI, ACL (Findings), CVPR, NeurIPS  ->  ICLR",,,,23.314
+"AAAI, ACL (Findings), CVPR, NeurIPS  ->  ICML",,,,22.571
+"AAAI, ACL (Findings), EMNLP  ->  ACL",,,89.294,42.865
+"AAAI, ACL (Findings), EMNLP  ->  EMNLP (Findings)",,,84.418,42.948
+"AAAI, ACL (Findings), EMNLP  ->  NeurIPS",,,,12.935
+"AAAI, ACL (Findings), EMNLP (Findings)  ->  ACL",,,94.501,41.468
+"AAAI, ACL (Findings), EMNLP (Findings)  ->  EMNLP",,,76.512,39.687
+"AAAI, ACL (Findings), EMNLP (Findings)  ->  NeurIPS",,,,12.652
+"AAAI, ACL (Findings), EMNLP (Findings), ICLR  ->  ACL",,,,48.742
+"AAAI, ACL (Findings), EMNLP (Findings), ICLR  ->  ACL, EMNLP",,,,157.413
+"AAAI, ACL (Findings), EMNLP (Findings), ICLR  ->  ACL, NeurIPS",,,,164.802
+"AAAI, ACL (Findings), EMNLP (Findings), ICLR  ->  EMNLP",,,,46.585
+"AAAI, ACL (Findings), EMNLP (Findings), ICLR  ->  NeurIPS",,,,16.423
+"AAAI, ACL (Findings), EMNLP (Findings), ICLR, NeurIPS  ->  ACL",,,,50.059
+"AAAI, ACL (Findings), EMNLP (Findings), ICML  ->  ACL",,,,46.274
+"AAAI, ACL (Findings), EMNLP (Findings), ICML  ->  NeurIPS",,,,17.351
+"AAAI, ACL (Findings), EMNLP (Findings), NeurIPS  ->  ACL",,,,46.743
+"AAAI, ACL (Findings), EMNLP (Findings), NeurIPS  ->  ACL, EMNLP",,,,144.332
+"AAAI, ACL (Findings), EMNLP (Findings), NeurIPS  ->  EMNLP",,,,43.206
+"AAAI, ACL (Findings), EMNLP (Findings), NeurIPS  ->  ICLR",,,,21.385
+"AAAI, ACL (Findings), EMNLP (Findings), NeurIPS  ->  ICML",,,,19.435
+"AAAI, ACL (Findings), EMNLP, EMNLP (Findings)  ->  ACL",,,,47.646
+"AAAI, ACL (Findings), EMNLP, EMNLP (Findings)  ->  ACL, NeurIPS",,,,141.961
+"AAAI, ACL (Findings), EMNLP, EMNLP (Findings)  ->  ICLR",,,,19.338
+"AAAI, ACL (Findings), EMNLP, EMNLP (Findings)  ->  NeurIPS",,,,13.773
+"AAAI, ACL (Findings), EMNLP, EMNLP (Findings), ICLR  ->  ACL",,,,52.009
+"AAAI, ACL (Findings), EMNLP, EMNLP (Findings), NeurIPS  ->  ACL",,,,51.416
+"AAAI, ACL (Findings), EMNLP, ICLR  ->  ACL",,,,47.983
+"AAAI, ACL (Findings), EMNLP, ICLR  ->  ACL, NeurIPS",,,,154.422
+"AAAI, ACL (Findings), EMNLP, ICLR  ->  EMNLP (Findings)",,,,47.987
+"AAAI, ACL (Findings), EMNLP, ICLR  ->  ICML",,,,19.513
+"AAAI, ACL (Findings), EMNLP, ICLR  ->  NeurIPS",,,,16.07
+"AAAI, ACL (Findings), EMNLP, ICLR, NeurIPS  ->  ACL",,,,47.936
+"AAAI, ACL (Findings), EMNLP, ICML  ->  ACL",,,,45.763
+"AAAI, ACL (Findings), EMNLP, ICML  ->  ICLR",,,,25.115
+"AAAI, ACL (Findings), EMNLP, ICML  ->  NeurIPS",,,,17.128
+"AAAI, ACL (Findings), EMNLP, NAACL  ->  ACL",,,,50.927
+"AAAI, ACL (Findings), EMNLP, NeurIPS  ->  ACL",,,,47.116
+"AAAI, ACL (Findings), EMNLP, NeurIPS  ->  EMNLP (Findings)",,,,45.732
+"AAAI, ACL (Findings), EMNLP, NeurIPS  ->  ICLR",,,,21.502
+"AAAI, ACL (Findings), ICASSP  ->  ACL",,,,33.804
+"AAAI, ACL (Findings), ICASSP  ->  NeurIPS",,,,11.815
+"AAAI, ACL (Findings), ICCV  ->  ICLR",,,,21.204
+"AAAI, ACL (Findings), ICCV  ->  NeurIPS",,,,14.832
+"AAAI, ACL (Findings), ICLR  ->  ACL",,,,38.357
+"AAAI, ACL (Findings), ICLR  ->  EMNLP",,,,34.29
+"AAAI, ACL (Findings), ICLR  ->  ICML",,,,19.844
+"AAAI, ACL (Findings), ICLR  ->  NeurIPS",,,,15.488
+"AAAI, ACL (Findings), ICLR, ICML  ->  ACL",,,,39.46
+"AAAI, ACL (Findings), ICLR, ICML  ->  ACL, NeurIPS",,,,143.135
+"AAAI, ACL (Findings), ICLR, ICML  ->  EMNLP",,,,33.719
+"AAAI, ACL (Findings), ICLR, ICML  ->  NeurIPS",,,,17.985
+"AAAI, ACL (Findings), ICLR, ICML, NeurIPS  ->  ACL",,,,39.702
+"AAAI, ACL (Findings), ICLR, NeurIPS  ->  ACL",,,,39.869
+"AAAI, ACL (Findings), ICLR, NeurIPS  ->  EMNLP",,,,35.58
+"AAAI, ACL (Findings), ICLR, NeurIPS  ->  ICML",,,,23.043
+"AAAI, ACL (Findings), ICML  ->  ACL",,,,35.712
+"AAAI, ACL (Findings), ICML  ->  ICLR",,,,23.097
+"AAAI, ACL (Findings), ICML  ->  ICLR, NeurIPS",,,,55.345
+"AAAI, ACL (Findings), ICML  ->  NeurIPS",,,,16.227
+"AAAI, ACL (Findings), ICML, NeurIPS  ->  ACL",,,,38.149
+"AAAI, ACL (Findings), ICML, NeurIPS  ->  EMNLP",,,,32.732
+"AAAI, ACL (Findings), ICML, NeurIPS  ->  ICLR",,,,25.6
+"AAAI, ACL (Findings), IJCAI  ->  NeurIPS",,,,14.972
+"AAAI, ACL (Findings), KDD  ->  NeurIPS",,,,14.924
+"AAAI, ACL (Findings), NAACL  ->  ACL",,,,45.089
+"AAAI, ACL (Findings), NAACL  ->  ACL, EMNLP",,,,153.694
+"AAAI, ACL (Findings), NAACL  ->  EMNLP",,,,46.451
+"AAAI, ACL (Findings), NAACL  ->  EMNLP (Findings)",,,,50.296
+"AAAI, ACL (Findings), NAACL  ->  ICLR",,,,20.095
+"AAAI, ACL (Findings), NAACL  ->  NeurIPS",,,,13.625
+"AAAI, ACL (Findings), NeurIPS  ->  ACL",,,,36.132
+"AAAI, ACL (Findings), NeurIPS  ->  ICLR",,,,19.08
+"AAAI, ACL, ACL (Findings)  ->  EMNLP",,,73.39,37.483
+"AAAI, ACL, ACL (Findings)  ->  EMNLP (Findings)",,,85.695,
+"AAAI, ACL, ACL (Findings)  ->  NeurIPS",,,,12.945
+"AAAI, ACL, ACL (Findings), ACM Multimedia  ->  NeurIPS",,,,14.837
+"AAAI, ACL, ACL (Findings), CVPR  ->  NeurIPS",,,,16.66
+"AAAI, ACL, ACL (Findings), EMNLP  ->  EMNLP (Findings)",,,,47.738
+"AAAI, ACL, ACL (Findings), EMNLP  ->  ICLR",,,,19.374
+"AAAI, ACL, ACL (Findings), EMNLP  ->  NeurIPS",,,,14.218
+"AAAI, ACL, ACL (Findings), EMNLP (Findings)  ->  EMNLP",,,,45.6
+"AAAI, ACL, ACL (Findings), EMNLP (Findings)  ->  EMNLP, NeurIPS",,,,139.843
+"AAAI, ACL, ACL (Findings), EMNLP (Findings)  ->  ICLR",,,,19.364
+"AAAI, ACL, ACL (Findings), EMNLP (Findings)  ->  NeurIPS",,,,14.261
+"AAAI, ACL, ACL (Findings), EMNLP (Findings), ICLR  ->  EMNLP",,,,49.708
+"AAAI, ACL, ACL (Findings), EMNLP (Findings), ICLR  ->  NeurIPS",,,,16.867
+"AAAI, ACL, ACL (Findings), EMNLP (Findings), NeurIPS  ->  EMNLP",,,,47.526
+"AAAI, ACL, ACL (Findings), EMNLP (Findings), NeurIPS  ->  ICLR",,,,22.903
+"AAAI, ACL, ACL (Findings), EMNLP, EMNLP (Findings)  ->  ICLR",,,,21.109
+"AAAI, ACL, ACL (Findings), EMNLP, EMNLP (Findings)  ->  NeurIPS",,,,14.863
+"AAAI, ACL, ACL (Findings), EMNLP, ICLR  ->  EMNLP (Findings)",,,,52.013
+"AAAI, ACL, ACL (Findings), EMNLP, ICLR  ->  NeurIPS",,,,16.054
+"AAAI, ACL, ACL (Findings), EMNLP, NeurIPS  ->  EMNLP (Findings)",,,,49.906
+"AAAI, ACL, ACL (Findings), EMNLP, NeurIPS  ->  ICLR",,,,21.877
+"AAAI, ACL, ACL (Findings), ICLR  ->  EMNLP",,,,42.896
+"AAAI, ACL, ACL (Findings), ICLR  ->  EMNLP (Findings)",,,,44.885
+"AAAI, ACL, ACL (Findings), ICLR  ->  EMNLP, NeurIPS",,,,142.093
+"AAAI, ACL, ACL (Findings), ICLR  ->  ICML",,,,20.414
+"AAAI, ACL, ACL (Findings), ICLR  ->  NeurIPS",,,,16.098
+"AAAI, ACL, ACL (Findings), ICLR, ICML  ->  NeurIPS",,,,18.095
+"AAAI, ACL, ACL (Findings), ICLR, NeurIPS  ->  EMNLP",,,,42.779
+"AAAI, ACL, ACL (Findings), ICLR, NeurIPS  ->  EMNLP (Findings)",,,,47.028
+"AAAI, ACL, ACL (Findings), ICLR, NeurIPS  ->  ICML",,,,22.947
+"AAAI, ACL, ACL (Findings), ICML  ->  EMNLP",,,,39.737
+"AAAI, ACL, ACL (Findings), ICML  ->  EMNLP (Findings)",,,,45.826
+"AAAI, ACL, ACL (Findings), ICML  ->  ICLR",,,,25.521
+"AAAI, ACL, ACL (Findings), ICML  ->  ICLR, NeurIPS",,,,61.529
+"AAAI, ACL, ACL (Findings), ICML  ->  NeurIPS",,,,17.334
+"AAAI, ACL, ACL (Findings), ICML, NeurIPS  ->  ICLR",,,,26.642
+"AAAI, ACL, ACL (Findings), NAACL  ->  EMNLP",,,,52.465
+"AAAI, ACL, ACL (Findings), NeurIPS  ->  EMNLP",,,,41.169
+"AAAI, ACL, ACL (Findings), NeurIPS  ->  EMNLP (Findings)",,,,43.23
+"AAAI, ACL, ACL (Findings), NeurIPS  ->  ICLR",,,,21.053
+"AAAI, ACL, ACM Multimedia  ->  ACL (Findings)",,,,42.875
+"AAAI, ACL, ACM Multimedia  ->  EMNLP",,,,32.364
+"AAAI, ACL, ACM Multimedia  ->  NeurIPS",,,,13.06
+"AAAI, ACL, ACM Multimedia, CVPR  ->  NeurIPS",,,,16.677
+"AAAI, ACL, ACM Multimedia, EMNLP  ->  NeurIPS",,,,15.387
+"AAAI, ACL, ACM Multimedia, ICLR  ->  NeurIPS",,,,17.085
+"AAAI, ACL, ACM Multimedia, ICML  ->  NeurIPS",,,,17.193
+"AAAI, ACL, ACM Multimedia, NeurIPS  ->  ACL (Findings)",,,,48.71
+"AAAI, ACL, ACM Multimedia, NeurIPS  ->  CVPR",,,,20.036
+"AAAI, ACL, ACM Multimedia, NeurIPS  ->  EMNLP",,,,38.132
+"AAAI, ACL, ACM Multimedia, NeurIPS  ->  ICLR",,,,20.836
+"AAAI, ACL, ACM Multimedia, NeurIPS  ->  ICML",,,,20.417
+"AAAI, ACL, CVPR  ->  ICLR",,,,19.198
+"AAAI, ACL, CVPR  ->  NeurIPS",,,,15.182
+"AAAI, ACL, CVPR, ICLR  ->  NeurIPS",,,,17.593
+"AAAI, ACL, CVPR, ICML  ->  NeurIPS",,,,17.526
+"AAAI, ACL, CVPR, NeurIPS  ->  ICLR",,,,22.246
+"AAAI, ACL, CVPR, NeurIPS  ->  ICML",,,,21.561
+"AAAI, ACL, EMNLP  ->  ACL (Findings)",,,97.212,47.661
+"AAAI, ACL, EMNLP  ->  EMNLP (Findings)",,,80.791,
+"AAAI, ACL, EMNLP  ->  NeurIPS",,,,12.832
+"AAAI, ACL, EMNLP (Findings)  ->  ACL (Findings)",,,101.591,47.393
+"AAAI, ACL, EMNLP (Findings)  ->  EMNLP",,,72.307,37.31
+"AAAI, ACL, EMNLP (Findings)  ->  NeurIPS",,,,12.353
+"AAAI, ACL, EMNLP (Findings), ICLR  ->  ACL (Findings)",,,,56.581
+"AAAI, ACL, EMNLP (Findings), ICLR  ->  ACL (Findings), EMNLP",,,,173.767
+"AAAI, ACL, EMNLP (Findings), ICLR  ->  ACL (Findings), NeurIPS",,,,179.664
+"AAAI, ACL, EMNLP (Findings), ICLR  ->  EMNLP",,,,43.44
+"AAAI, ACL, EMNLP (Findings), ICLR  ->  ICML",,,,21.591
+"AAAI, ACL, EMNLP (Findings), ICLR  ->  NeurIPS",,,,16.4
+"AAAI, ACL, EMNLP (Findings), ICLR, NeurIPS  ->  ACL (Findings)",,,,58.191
+"AAAI, ACL, EMNLP (Findings), ICML  ->  ACL (Findings)",,,,51.459
+"AAAI, ACL, EMNLP (Findings), ICML  ->  EMNLP",,,,41.492
+"AAAI, ACL, EMNLP (Findings), ICML  ->  ICLR",,,,24.045
+"AAAI, ACL, EMNLP (Findings), ICML  ->  NeurIPS",,,,16.827
+"AAAI, ACL, EMNLP (Findings), NeurIPS  ->  ACL (Findings)",,,,54.712
+"AAAI, ACL, EMNLP (Findings), NeurIPS  ->  ACL (Findings), EMNLP",,,,160.655
+"AAAI, ACL, EMNLP (Findings), NeurIPS  ->  EMNLP",,,,42.036
+"AAAI, ACL, EMNLP (Findings), NeurIPS  ->  ICLR",,,,21.534
+"AAAI, ACL, EMNLP (Findings), NeurIPS  ->  ICML",,,,19.839
+"AAAI, ACL, EMNLP, EMNLP (Findings)  ->  ACL (Findings)",,,,57.923
+"AAAI, ACL, EMNLP, EMNLP (Findings)  ->  ACL (Findings), NeurIPS",,,,162.079
+"AAAI, ACL, EMNLP, EMNLP (Findings)  ->  ICLR",,,,18.885
+"AAAI, ACL, EMNLP, EMNLP (Findings)  ->  NeurIPS",,,,13.918
+"AAAI, ACL, EMNLP, EMNLP (Findings), ICLR  ->  ACL (Findings)",,,,64.745
+"AAAI, ACL, EMNLP, EMNLP (Findings), NeurIPS  ->  ACL (Findings)",,,,61.859
+"AAAI, ACL, EMNLP, ICLR  ->  ACL (Findings)",,,,54.685
+"AAAI, ACL, EMNLP, ICLR  ->  ACL (Findings), NeurIPS",,,,165.282
+"AAAI, ACL, EMNLP, ICLR  ->  EMNLP (Findings)",,,,43.932
+"AAAI, ACL, EMNLP, ICLR  ->  ICML",,,,20.793
+"AAAI, ACL, EMNLP, ICLR  ->  NeurIPS",,,,15.723
+"AAAI, ACL, EMNLP, ICLR, ICML  ->  NeurIPS",,,,17.423
+"AAAI, ACL, EMNLP, ICLR, NeurIPS  ->  ACL (Findings)",,,,55.839
+"AAAI, ACL, EMNLP, ICLR, NeurIPS  ->  ICML",,,,23.041
+"AAAI, ACL, EMNLP, ICML  ->  ACL (Findings)",,,,48.338
+"AAAI, ACL, EMNLP, ICML  ->  EMNLP (Findings)",,,,44.947
+"AAAI, ACL, EMNLP, ICML  ->  ICLR",,,,24.804
+"AAAI, ACL, EMNLP, ICML  ->  ICLR, NeurIPS",,,,57.578
+"AAAI, ACL, EMNLP, ICML  ->  NeurIPS",,,,16.288
+"AAAI, ACL, EMNLP, ICML, NeurIPS  ->  ICLR",,,,26.533
+"AAAI, ACL, EMNLP, NAACL  ->  ACL (Findings)",,,,60.73
+"AAAI, ACL, EMNLP, NeurIPS  ->  ACL (Findings)",,,,52.809
+"AAAI, ACL, EMNLP, NeurIPS  ->  EMNLP (Findings)",,,,42.605
+"AAAI, ACL, EMNLP, NeurIPS  ->  ICLR",,,,20.69
+"AAAI, ACL, ICASSP  ->  ACL (Findings)",,,,39.606
+"AAAI, ACL, ICASSP  ->  NeurIPS",,,,12.196
+"AAAI, ACL, ICCV  ->  CVPR",,,,20.978
+"AAAI, ACL, ICCV  ->  ICLR",,,,20.213
+"AAAI, ACL, ICCV  ->  NeurIPS",,,,15.041
+"AAAI, ACL, ICLR  ->  ACL (Findings)",,,,40.972
+"AAAI, ACL, ICLR  ->  EMNLP",,,,32.139
+"AAAI, ACL, ICLR  ->  ICML",,,,19.534
+"AAAI, ACL, ICLR  ->  NeurIPS",,,,14.812
+"AAAI, ACL, ICLR, ICML  ->  ACL (Findings)",,,,42.818
+"AAAI, ACL, ICLR, ICML  ->  EMNLP",,,,34.211
+"AAAI, ACL, ICLR, ICML  ->  NeurIPS",,,,16.967
+"AAAI, ACL, ICLR, ICML, NeurIPS  ->  ACL (Findings)",,,,45.664
+"AAAI, ACL, ICLR, ICML, NeurIPS  ->  EMNLP",,,,35.129
+"AAAI, ACL, ICLR, NeurIPS  ->  ACL (Findings)",,,,44.531
+"AAAI, ACL, ICLR, NeurIPS  ->  EMNLP",,,,34.116
+"AAAI, ACL, ICLR, NeurIPS  ->  ICML",,,,22.377
+"AAAI, ACL, ICML  ->  ICLR",,,,22.934
+"AAAI, ACL, ICML  ->  ICLR, NeurIPS",,,,51.847
+"AAAI, ACL, ICML  ->  NeurIPS",,,,15.329
+"AAAI, ACL, ICML, NeurIPS  ->  ACL (Findings)",,,,43.509
+"AAAI, ACL, ICML, NeurIPS  ->  EMNLP",,,,33.609
+"AAAI, ACL, ICML, NeurIPS  ->  ICLR",,,,25.385
+"AAAI, ACL, IJCAI  ->  NeurIPS",,,,14.424
+"AAAI, ACL, KDD  ->  NeurIPS",,,,14.034
+"AAAI, ACL, NAACL  ->  ACL (Findings)",,,,48.746
+"AAAI, ACL, NAACL  ->  ACL (Findings), EMNLP",,,,158.011
+"AAAI, ACL, NAACL  ->  EMNLP",,,,42.112
+"AAAI, ACL, NAACL  ->  EMNLP (Findings)",,,,47.987
+"AAAI, ACL, NAACL  ->  ICLR",,,,18.981
+"AAAI, ACL, NAACL  ->  NeurIPS",,,,13.559
+"AAAI, ACL, NeurIPS  ->  ACL (Findings)",,,,40.463
+"AAAI, ACL, NeurIPS  ->  ICLR",,,,19.13
+"AAAI, ACM Multimedia, CVPR  ->  NeurIPS",,,,12.277
+"AAAI, ACM Multimedia, CVPR, ECCV  ->  NeurIPS",,,,14.416
+"AAAI, ACM Multimedia, CVPR, ICASSP  ->  NeurIPS",,,,13.389
+"AAAI, ACM Multimedia, CVPR, ICCV  ->  NeurIPS",,,,13.758
+"AAAI, ACM Multimedia, CVPR, ICLR  ->  ICML",,,,22.309
+"AAAI, ACM Multimedia, CVPR, ICLR  ->  ICML, NeurIPS",,,,52.027
+"AAAI, ACM Multimedia, CVPR, ICLR  ->  NeurIPS",,,,16.292
+"AAAI, ACM Multimedia, CVPR, ICLR, ICML  ->  NeurIPS",,,,17.399
+"AAAI, ACM Multimedia, CVPR, ICLR, NeurIPS  ->  ICML",,,,23.824
+"AAAI, ACM Multimedia, CVPR, ICME  ->  NeurIPS",,,,13.196
+"AAAI, ACM Multimedia, CVPR, ICML  ->  ICLR",,,,19.559
+"AAAI, ACM Multimedia, CVPR, ICML  ->  NeurIPS",,,,15.433
+"AAAI, ACM Multimedia, CVPR, ICML, NeurIPS  ->  ICLR",,,,22.051
+"AAAI, ACM Multimedia, CVPR, IJCAI  ->  NeurIPS",,,,14.617
+"AAAI, ACM Multimedia, ECCV  ->  CVPR",,,,25.486
+"AAAI, ACM Multimedia, ECCV  ->  NeurIPS",,,,12.774
+"AAAI, ACM Multimedia, ECCV, NeurIPS  ->  CVPR",,,,28.763
+"AAAI, ACM Multimedia, EMNLP  ->  ACL",,,,36.534
+"AAAI, ACM Multimedia, EMNLP  ->  NeurIPS",,,,13.745
+"AAAI, ACM Multimedia, EMNLP (Findings)  ->  ACL",,,,34.761
+"AAAI, ACM Multimedia, EMNLP (Findings)  ->  ACL (Findings)",,,,41.492
+"AAAI, ACM Multimedia, EMNLP (Findings)  ->  EMNLP",,,,32.495
+"AAAI, ACM Multimedia, EMNLP (Findings)  ->  NeurIPS",,,,13.897
+"AAAI, ACM Multimedia, EMNLP, NeurIPS  ->  ACL",,,,40.899
+"AAAI, ACM Multimedia, ICASSP  ->  NeurIPS",,,,10.394
+"AAAI, ACM Multimedia, ICASSP, ICLR  ->  NeurIPS",,,,15.928
+"AAAI, ACM Multimedia, ICASSP, ICML  ->  NeurIPS",,,,15.194
+"AAAI, ACM Multimedia, ICASSP, NeurIPS  ->  CVPR",,,,22.843
+"AAAI, ACM Multimedia, ICCV  ->  CVPR",,,37.2,24.006
+"AAAI, ACM Multimedia, ICCV  ->  NeurIPS",,,,12.42
+"AAAI, ACM Multimedia, ICCV, ICLR  ->  CVPR",,,,26.71
+"AAAI, ACM Multimedia, ICCV, ICLR  ->  NeurIPS",,,,16.137
+"AAAI, ACM Multimedia, ICCV, ICML  ->  CVPR",,,,28.738
+"AAAI, ACM Multimedia, ICCV, ICML  ->  NeurIPS",,,,16.011
+"AAAI, ACM Multimedia, ICCV, NeurIPS  ->  CVPR",,,,26.592
+"AAAI, ACM Multimedia, ICCV, NeurIPS  ->  ICLR",,,,18.484
+"AAAI, ACM Multimedia, ICLR  ->  CVPR",,,,22.652
+"AAAI, ACM Multimedia, ICLR  ->  ICML",,,,19.901
+"AAAI, ACM Multimedia, ICLR  ->  NeurIPS",,,,15.037
+"AAAI, ACM Multimedia, ICLR, ICML  ->  CVPR",,,,25.392
+"AAAI, ACM Multimedia, ICLR, ICML  ->  CVPR, NeurIPS",,,,75.886
+"AAAI, ACM Multimedia, ICLR, ICML  ->  NeurIPS",,,,17.008
+"AAAI, ACM Multimedia, ICLR, ICML, NeurIPS  ->  CVPR",,,,25.976
+"AAAI, ACM Multimedia, ICLR, IJCAI  ->  NeurIPS",,,,17.104
+"AAAI, ACM Multimedia, ICLR, NeurIPS  ->  CVPR",,,,24.542
+"AAAI, ACM Multimedia, ICLR, NeurIPS  ->  ICML",,,,22.509
+"AAAI, ACM Multimedia, ICME  ->  CVPR",,,,21.444
+"AAAI, ACM Multimedia, ICME  ->  NeurIPS",,,,11.091
+"AAAI, ACM Multimedia, ICME, NeurIPS  ->  CVPR",,,,25.516
+"AAAI, ACM Multimedia, ICML  ->  CVPR",,,,22.463
+"AAAI, ACM Multimedia, ICML  ->  NeurIPS",,,,14.491
+"AAAI, ACM Multimedia, ICML, IJCAI  ->  CVPR",,,,22.873
+"AAAI, ACM Multimedia, ICML, IJCAI  ->  NeurIPS",,,,15.368
+"AAAI, ACM Multimedia, ICML, NeurIPS  ->  CVPR",,,,23.924
+"AAAI, ACM Multimedia, ICML, NeurIPS  ->  ICLR",,,,20.308
+"AAAI, ACM Multimedia, IJCAI  ->  NeurIPS",,,,11.559
+"AAAI, ACM Multimedia, IJCAI, NeurIPS  ->  CVPR",,,,22.101
+"AAAI, ACM Multimedia, IJCAI, NeurIPS  ->  ICML",,,,18.832
+"AAAI, ACM Multimedia, IJCNN  ->  NeurIPS",,,,11.676
+"AAAI, ACM Multimedia, KDD  ->  NeurIPS",,,,13.817
+"AAAI, ACM Multimedia, NeurIPS  ->  CVPR",,,35.509,21.333
+"AAAI, AISTATS  ->  NeurIPS",,,22.47,
+"AAAI, CIKM, ICLR  ->  NeurIPS",,,,13.881
+"AAAI, CIKM, ICML  ->  NeurIPS",,,,14.246
+"AAAI, CIKM, KDD  ->  NeurIPS",,,,12.039
+"AAAI, CVPR Workshops  ->  CVPR",,,,19.404
+"AAAI, CVPR Workshops, NeurIPS  ->  CVPR",,,,24.847
+"AAAI, CVPR, CVPR Workshops  ->  NeurIPS",,,,12.077
+"AAAI, CVPR, ECCV  ->  NeurIPS",,,,12.023
+"AAAI, CVPR, ECCV, ICLR  ->  NeurIPS",,,,15.301
+"AAAI, CVPR, ECCV, ICML  ->  NeurIPS",,,,16.217
+"AAAI, CVPR, EMNLP  ->  ICLR",,,,18.241
+"AAAI, CVPR, EMNLP  ->  NeurIPS",,,,14.231
+"AAAI, CVPR, EMNLP (Findings)  ->  ICLR",,,,18.659
+"AAAI, CVPR, EMNLP (Findings)  ->  ICML",,,,20.352
+"AAAI, CVPR, EMNLP (Findings)  ->  NeurIPS",,,,14.632
+"AAAI, CVPR, EMNLP (Findings), ICLR  ->  NeurIPS",,,,17.87
+"AAAI, CVPR, EMNLP (Findings), ICML  ->  NeurIPS",,,,17.004
+"AAAI, CVPR, EMNLP (Findings), NeurIPS  ->  ICLR",,,,22.788
+"AAAI, CVPR, EMNLP (Findings), NeurIPS  ->  ICML",,,,23.652
+"AAAI, CVPR, EMNLP, ICLR  ->  NeurIPS",,,,17.497
+"AAAI, CVPR, EMNLP, ICML  ->  NeurIPS",,,,16.668
+"AAAI, CVPR, EMNLP, NeurIPS  ->  ICLR",,,,22.427
+"AAAI, CVPR, EMNLP, NeurIPS  ->  ICML",,,,21.764
+"AAAI, CVPR, ICASSP  ->  NeurIPS",,,,12.206
+"AAAI, CVPR, ICASSP, ICCV  ->  NeurIPS",,,,14.699
+"AAAI, CVPR, ICASSP, ICLR  ->  NeurIPS",,,,16.249
+"AAAI, CVPR, ICASSP, ICML  ->  NeurIPS",,,,15.528
+"AAAI, CVPR, ICASSP, NeurIPS  ->  ACM Multimedia",,,,35.874
+"AAAI, CVPR, ICCV  ->  NeurIPS",,,,12.633
+"AAAI, CVPR, ICCV, ICLR  ->  ICML",,,,19.095
+"AAAI, CVPR, ICCV, ICLR  ->  NeurIPS",,,,16.035
+"AAAI, CVPR, ICCV, ICLR, ICML  ->  NeurIPS",,,,18.126
+"AAAI, CVPR, ICCV, ICLR, NeurIPS  ->  ICML",,,,21.585
+"AAAI, CVPR, ICCV, ICML  ->  ICLR",,,,21.082
+"AAAI, CVPR, ICCV, ICML  ->  ICLR, NeurIPS",,,,50.914
+"AAAI, CVPR, ICCV, ICML  ->  NeurIPS",,,,16.191
+"AAAI, CVPR, ICCV, ICML, NeurIPS  ->  ICLR",,,,23.602
+"AAAI, CVPR, ICCV, IJCAI  ->  NeurIPS",,,,14.485
+"AAAI, CVPR, ICCV, NeurIPS  ->  ICLR",,,,18.593
+"AAAI, CVPR, ICLR  ->  ICML",,,,18.79
+"AAAI, CVPR, ICLR  ->  NeurIPS",,,27.192,14.757
+"AAAI, CVPR, ICLR, ICML  ->  NeurIPS",,,,16.856
+"AAAI, CVPR, ICLR, IJCAI  ->  ICML",,,,24.752
+"AAAI, CVPR, ICLR, IJCAI  ->  NeurIPS",,,,16.669
+"AAAI, CVPR, ICLR, NeurIPS  ->  ICML",,,,21.463
+"AAAI, CVPR, ICME  ->  ACM Multimedia",,,,39.001
+"AAAI, CVPR, ICME  ->  NeurIPS",,,,12.113
+"AAAI, CVPR, ICME, NeurIPS  ->  ACM Multimedia",,,,42.49
+"AAAI, CVPR, ICML  ->  ICLR",,,,19.278
+"AAAI, CVPR, ICML  ->  NeurIPS",,,28.87,14.927
+"AAAI, CVPR, ICML, IJCAI  ->  ACM Multimedia",,,,35.889
+"AAAI, CVPR, ICML, IJCAI  ->  ICLR",,,,19.948
+"AAAI, CVPR, ICML, IJCAI  ->  NeurIPS",,,,15.844
+"AAAI, CVPR, ICML, NeurIPS  ->  ICLR",,,,21.768
+"AAAI, CVPR, ICRA  ->  NeurIPS",,,,12.946
+"AAAI, CVPR, IJCAI  ->  ACM Multimedia",,,,33.665
+"AAAI, CVPR, IJCAI  ->  NeurIPS",,,21.706,13.504
+"AAAI, CVPR, IJCAI, NeurIPS  ->  ACM Multimedia",,,,36.44
+"AAAI, CVPR, IJCAI, NeurIPS  ->  ICML",,,,20.401
+"AAAI, CVPR, IJCNN  ->  NeurIPS",,,,12.79
+"AAAI, CVPR, IROS  ->  NeurIPS",,,,13.56
+"AAAI, CVPR, KDD  ->  NeurIPS",,,,14.69
+"AAAI, CVPR, MICCAI  ->  NeurIPS",,,,11.878
+"AAAI, CVPR, PRCV  ->  NeurIPS",,,,12.119
+"AAAI, CVPR, WACV  ->  NeurIPS",,,,12.332
+"AAAI, ECCV  ->  CVPR",,49.756,29.917,20.701
+"AAAI, ECCV, ICLR  ->  CVPR",,,,27.639
+"AAAI, ECCV, ICLR  ->  CVPR, NeurIPS",,,,72.64
+"AAAI, ECCV, ICLR  ->  ICML",,,,19.483
+"AAAI, ECCV, ICLR  ->  NeurIPS",,,,14.522
+"AAAI, ECCV, ICLR, NeurIPS  ->  CVPR",,,,29.121
+"AAAI, ECCV, ICML  ->  CVPR",,,,26.288
+"AAAI, ECCV, ICML  ->  CVPR, NeurIPS",,,,73.229
+"AAAI, ECCV, ICML  ->  ICLR",,,,20.42
+"AAAI, ECCV, ICML  ->  NeurIPS",,,,15.233
+"AAAI, ECCV, ICML, NeurIPS  ->  CVPR",,,,27.987
+"AAAI, ECCV, NeurIPS  ->  CVPR",,,,25.251
+"AAAI, EMNLP  ->  NeurIPS",,,,10.373
+"AAAI, EMNLP (Findings), ICASSP  ->  NeurIPS",,,,10.824
+"AAAI, EMNLP (Findings), ICCV  ->  NeurIPS",,,,15.494
+"AAAI, EMNLP (Findings), ICLR  ->  ACL",,,,37.662
+"AAAI, EMNLP (Findings), ICLR  ->  ACL (Findings)",,,,43.719
+"AAAI, EMNLP (Findings), ICLR  ->  EMNLP",,,,35.367
+"AAAI, EMNLP (Findings), ICLR  ->  ICML",,,,20.673
+"AAAI, EMNLP (Findings), ICLR  ->  NeurIPS",,,,15.575
+"AAAI, EMNLP (Findings), ICLR, ICML  ->  ACL",,,,39.335
+"AAAI, EMNLP (Findings), ICLR, ICML  ->  NeurIPS",,,,17.553
+"AAAI, EMNLP (Findings), ICLR, NeurIPS  ->  ACL",,,,39.656
+"AAAI, EMNLP (Findings), ICLR, NeurIPS  ->  ACL (Findings)",,,,46.098
+"AAAI, EMNLP (Findings), ICLR, NeurIPS  ->  EMNLP",,,,36.411
+"AAAI, EMNLP (Findings), ICLR, NeurIPS  ->  ICML",,,,23.298
+"AAAI, EMNLP (Findings), ICML  ->  ACL",,,,33.77
+"AAAI, EMNLP (Findings), ICML  ->  ICLR",,,,20.643
+"AAAI, EMNLP (Findings), ICML  ->  ICLR, NeurIPS",,,,48.279
+"AAAI, EMNLP (Findings), ICML  ->  NeurIPS",,,,15.789
+"AAAI, EMNLP (Findings), ICML, NeurIPS  ->  ACL",,,,35.99
+"AAAI, EMNLP (Findings), ICML, NeurIPS  ->  ACL (Findings)",,,,41.269
+"AAAI, EMNLP (Findings), ICML, NeurIPS  ->  EMNLP",,,,33.276
+"AAAI, EMNLP (Findings), ICML, NeurIPS  ->  ICLR",,,,22.951
+"AAAI, EMNLP (Findings), IJCAI  ->  NeurIPS",,,,13.955
+"AAAI, EMNLP (Findings), NAACL  ->  ACL",,,,43.265
+"AAAI, EMNLP (Findings), NAACL  ->  ACL (Findings)",,,,49.025
+"AAAI, EMNLP (Findings), NAACL  ->  EMNLP",,,,44.008
+"AAAI, EMNLP (Findings), NAACL  ->  NeurIPS",,,,13.004
+"AAAI, EMNLP (Findings), NeurIPS  ->  ACL",,,,33.92
+"AAAI, EMNLP (Findings), NeurIPS  ->  ACL (Findings)",,,,39.704
+"AAAI, EMNLP (Findings), NeurIPS  ->  EMNLP",,,,32.249
+"AAAI, EMNLP (Findings), NeurIPS  ->  ICLR",,,,18.419
+"AAAI, EMNLP, EMNLP (Findings)  ->  ACL",,,83.834,40.06
+"AAAI, EMNLP, EMNLP (Findings)  ->  ACL (Findings)",,,95.364,48.7
+"AAAI, EMNLP, EMNLP (Findings)  ->  NeurIPS",,,,12.61
+"AAAI, EMNLP, EMNLP (Findings), ICLR  ->  ACL",,,,46.258
+"AAAI, EMNLP, EMNLP (Findings), ICLR  ->  ACL (Findings)",,,,57.586
+"AAAI, EMNLP, EMNLP (Findings), ICLR  ->  ACL, ACL (Findings)",,,,174.654
+"AAAI, EMNLP, EMNLP (Findings), ICLR  ->  NeurIPS",,,,16.035
+"AAAI, EMNLP, EMNLP (Findings), ICML  ->  ACL",,,,43.961
+"AAAI, EMNLP, EMNLP (Findings), ICML  ->  NeurIPS",,,,16.483
+"AAAI, EMNLP, EMNLP (Findings), NeurIPS  ->  ACL",,,,44.214
+"AAAI, EMNLP, EMNLP (Findings), NeurIPS  ->  ACL (Findings)",,,,53.194
+"AAAI, EMNLP, EMNLP (Findings), NeurIPS  ->  ACL, ACL (Findings)",,,,159.496
+"AAAI, EMNLP, EMNLP (Findings), NeurIPS  ->  ICLR",,,,20.796
+"AAAI, EMNLP, EMNLP (Findings), NeurIPS  ->  ICML",,,,19.293
+"AAAI, EMNLP, ICASSP  ->  ACL",,,,33.759
+"AAAI, EMNLP, ICASSP  ->  NeurIPS",,,,12.605
+"AAAI, EMNLP, ICCV  ->  ICLR",,,,20.727
+"AAAI, EMNLP, ICCV  ->  NeurIPS",,,,15.609
+"AAAI, EMNLP, ICLR  ->  ACL",,,,37.205
+"AAAI, EMNLP, ICLR  ->  ACL (Findings)",,,,42.402
+"AAAI, EMNLP, ICLR  ->  ICML",,,,19.84
+"AAAI, EMNLP, ICLR  ->  NeurIPS",,,,14.994
+"AAAI, EMNLP, ICLR, ICML  ->  ACL",,,,38.992
+"AAAI, EMNLP, ICLR, ICML  ->  ACL (Findings)",,,,41.703
+"AAAI, EMNLP, ICLR, ICML  ->  ACL, NeurIPS",,,,136.182
+"AAAI, EMNLP, ICLR, ICML  ->  NeurIPS",,,,17.143
+"AAAI, EMNLP, ICLR, ICML, NeurIPS  ->  ACL",,,,39.629
+"AAAI, EMNLP, ICLR, NeurIPS  ->  ACL",,,,39.013
+"AAAI, EMNLP, ICLR, NeurIPS  ->  ACL (Findings)",,,,45.445
+"AAAI, EMNLP, ICLR, NeurIPS  ->  ICML",,,,22.683
+"AAAI, EMNLP, ICML  ->  ACL",,,,33.722
+"AAAI, EMNLP, ICML  ->  ICLR",,,,21.452
+"AAAI, EMNLP, ICML  ->  ICLR, NeurIPS",,,,48.995
+"AAAI, EMNLP, ICML  ->  NeurIPS",,,,15.131
+"AAAI, EMNLP, ICML, NeurIPS  ->  ACL",,,,36.3
+"AAAI, EMNLP, ICML, NeurIPS  ->  ACL (Findings)",,,,40.32
+"AAAI, EMNLP, ICML, NeurIPS  ->  ICLR",,,,24.304
+"AAAI, EMNLP, IJCAI  ->  NeurIPS",,,,14.243
+"AAAI, EMNLP, KDD  ->  NeurIPS",,,,14.449
+"AAAI, EMNLP, NAACL  ->  ACL",,,,42.106
+"AAAI, EMNLP, NAACL  ->  ACL (Findings)",,,,50.211
+"AAAI, EMNLP, NAACL  ->  ACL, ACL (Findings)",,,,149.12
+"AAAI, EMNLP, NAACL  ->  EMNLP (Findings)",,,,48.804
+"AAAI, EMNLP, NAACL  ->  ICLR",,,,17.807
+"AAAI, EMNLP, NAACL  ->  NeurIPS",,,,12.597
+"AAAI, EMNLP, NeurIPS  ->  ACL",,,,34.434
+"AAAI, EMNLP, NeurIPS  ->  ICLR",,,,18.261
+"AAAI, ICASSP, ICCV  ->  CVPR",,,,22.351
+"AAAI, ICASSP, ICCV  ->  NeurIPS",,,,12.625
+"AAAI, ICASSP, ICCV, NeurIPS  ->  CVPR",,,,26.023
+"AAAI, ICASSP, ICLR  ->  CVPR",,,,19.002
+"AAAI, ICASSP, ICLR  ->  NeurIPS",,,,13.964
+"AAAI, ICASSP, ICLR, ICML  ->  NeurIPS",,,,16.411
+"AAAI, ICASSP, ICLR, NeurIPS  ->  CVPR",,,,22.111
+"AAAI, ICASSP, ICLR, NeurIPS  ->  ICML",,,,20.591
+"AAAI, ICASSP, ICML  ->  NeurIPS",,,,13.608
+"AAAI, ICASSP, ICML, NeurIPS  ->  CVPR",,,,20.79
+"AAAI, ICASSP, ICML, NeurIPS  ->  ICLR",,,,19.658
+"AAAI, ICASSP, IJCAI  ->  NeurIPS",,,,11.906
+"AAAI, ICCV  ->  CVPR",,52.131,28.945,19.237
+"AAAI, ICCV  ->  NeurIPS",,,,10.316
+"AAAI, ICCV, ICLR  ->  CVPR",,,38.484,24.088
+"AAAI, ICCV, ICLR  ->  CVPR, NeurIPS",,,,66.344
+"AAAI, ICCV, ICLR  ->  NeurIPS",,,27.133,14.579
+"AAAI, ICCV, ICLR, ICML  ->  CVPR",,,,26.144
+"AAAI, ICCV, ICLR, ICML  ->  CVPR, NeurIPS",,,,81.397
+"AAAI, ICCV, ICLR, ICML  ->  NeurIPS",,,,17.321
+"AAAI, ICCV, ICLR, ICML, NeurIPS  ->  CVPR",,,,27.359
+"AAAI, ICCV, ICLR, NeurIPS  ->  CVPR",,,,26.492
+"AAAI, ICCV, ICLR, NeurIPS  ->  ICML",,,,20.901
+"AAAI, ICCV, ICME  ->  ACM Multimedia",,,,35.33
+"AAAI, ICCV, ICME  ->  CVPR",,,,24.055
+"AAAI, ICCV, ICME  ->  NeurIPS",,,,13.468
+"AAAI, ICCV, ICML  ->  CVPR",,,,23.944
+"AAAI, ICCV, ICML  ->  CVPR, NeurIPS",,,,66.59
+"AAAI, ICCV, ICML  ->  ICLR",,,,19.308
+"AAAI, ICCV, ICML  ->  NeurIPS",,,,15.08
+"AAAI, ICCV, ICML, NeurIPS  ->  CVPR",,,,25.708
+"AAAI, ICCV, ICML, NeurIPS  ->  ICLR",,,,22.177
+"AAAI, ICCV, IJCAI  ->  ACM Multimedia",,,,33.932
+"AAAI, ICCV, IJCAI  ->  CVPR",,,,23.181
+"AAAI, ICCV, IJCAI  ->  NeurIPS",,,,13.307
+"AAAI, ICCV, IJCAI, NeurIPS  ->  CVPR",,,,25.233
+"AAAI, ICCV, NeurIPS  ->  CVPR",,,36.647,23.558
+"AAAI, ICCVW  ->  CVPR",,,,19.293
+"AAAI, ICCVW  ->  NeurIPS",,,,10.879
+"AAAI, ICLR  ->  NeurIPS",,,23.294,12.268
+"AAAI, ICLR, ICME  ->  CVPR",,,,22.883
+"AAAI, ICLR, ICME  ->  NeurIPS",,,,15.279
+"AAAI, ICLR, ICML  ->  NeurIPS",,,29.677,15.377
+"AAAI, ICLR, ICML, IJCAI  ->  CVPR",,,,19.149
+"AAAI, ICLR, ICML, IJCAI  ->  NeurIPS",,,,17.27
+"AAAI, ICLR, ICML, KDD  ->  NeurIPS",,,,17.499
+"AAAI, ICLR, ICRA  ->  NeurIPS",,,,14.95
+"AAAI, ICLR, IJCAI  ->  ICML",,,,21.491
+"AAAI, ICLR, IJCAI  ->  NeurIPS",,,,15.311
+"AAAI, ICLR, IJCAI, NeurIPS  ->  ICML",,,,24.241
+"AAAI, ICLR, IJCNN  ->  NeurIPS",,,,14.865
+"AAAI, ICLR, IROS  ->  NeurIPS",,,,14.958
+"AAAI, ICLR, KDD  ->  ICML",,,,22.829
+"AAAI, ICLR, KDD  ->  ICML, NeurIPS",,,,53.546
+"AAAI, ICLR, KDD  ->  NeurIPS",,,,15.328
+"AAAI, ICLR, KDD, NeurIPS  ->  ICML",,,,26.062
+"AAAI, ICLR, NAACL  ->  ACL",,,,38.567
+"AAAI, ICLR, NAACL  ->  ACL (Findings)",,,,44.143
+"AAAI, ICLR, NAACL  ->  EMNLP",,,,36.187
+"AAAI, ICLR, NAACL  ->  NeurIPS",,,,15.029
+"AAAI, ICLR, NeurIPS  ->  ICML",,,41.757,19.719
+"AAAI, ICLR, WWW  ->  NeurIPS",,,,16.175
+"AAAI, ICME, ICML  ->  CVPR",,,,21.279
+"AAAI, ICME, ICML  ->  NeurIPS",,,,15.015
+"AAAI, ICME, IJCAI  ->  ACM Multimedia",,,,35.29
+"AAAI, ICME, IJCAI  ->  NeurIPS",,,,12.258
+"AAAI, ICME, NeurIPS  ->  ACM Multimedia",,,,33.587
+"AAAI, ICME, NeurIPS  ->  CVPR",,,,20.169
+"AAAI, ICML  ->  NeurIPS",,40.699,22.715,11.952
+"AAAI, ICML, IJCAI  ->  NeurIPS",,,,14.548
+"AAAI, ICML, IJCAI, NeurIPS  ->  ICLR",,,,20.115
+"AAAI, ICML, IJCNN  ->  NeurIPS",,,,14.272
+"AAAI, ICML, KDD  ->  ICLR",,,,19.25
+"AAAI, ICML, KDD  ->  NeurIPS",,,,15.581
+"AAAI, ICML, KDD, NeurIPS  ->  ICLR",,,,21.619
+"AAAI, ICML, NAACL  ->  NeurIPS",,,,15.253
+"AAAI, ICML, NeurIPS  ->  ICLR",,,,18.36
+"AAAI, ICML, WWW  ->  NeurIPS",,,,15.543
+"AAAI, ICRA, NeurIPS  ->  CVPR",,,,20.428
+"AAAI, IJCAI, KDD  ->  NeurIPS",,,,13.417
+"AAAI, IJCAI, WWW  ->  NeurIPS",,,,13.351
+"AAAI, INTERSPEECH  ->  ICASSP",,,,22.105
+"AAAI, IROS, NeurIPS  ->  CVPR",,,,19.446
+"AAAI, KDD  ->  NeurIPS",,,,10.484
+"AAAI, KDD, NeurIPS  ->  ICML",,,,19.754
+"AAAI, KDD, WWW  ->  NeurIPS",,,,13.12
+"AAAI, MICCAI, NeurIPS  ->  CVPR",,,,21.427
+"AAAI, NAACL  ->  NeurIPS",,,,11.098
+"AAAI, NAACL (Findings)  ->  NeurIPS",,,,10.579
+"AAAI, NAACL, NeurIPS  ->  ACL",,,,37.873
+"AAAI, NAACL, NeurIPS  ->  ACL (Findings)",,,,41.145
+"AAAI, NAACL, NeurIPS  ->  EMNLP",,,,35.191
+"AAAI, NAACL, NeurIPS  ->  EMNLP (Findings)",,,,40.286
+"AAAI, NAACL, NeurIPS  ->  ICLR",,,,20.659
+"AAAI, NeurIPS, PRCV  ->  CVPR",,,,20.716
+"AAAI, NeurIPS, WACV  ->  CVPR",,,,22.766
+"AAAI, NeurIPS, WWW  ->  ICML",,,,19.03
+"AAAI, NeurIPS, WWW  ->  KDD",,,,61.926
+"AAAI, WWW  ->  NeurIPS",,,,10.433
+"AAMAS, ICLR  ->  NeurIPS",,,,12.446
+"AAMAS, ICML  ->  NeurIPS",,,,11.152
+"ACC, ECC  ->  CDC",68.06,83.533,,
+"ACCV, CVPR  ->  ECCV",,83.243,,
+"ACCV, ECCV  ->  CVPR",,48.913,,
+"ACL (Findings), ACM Multimedia  ->  AAAI",,,,17.816
+"ACL (Findings), ACM Multimedia  ->  ACL",,,,32.94
+"ACL (Findings), ACM Multimedia  ->  NeurIPS",,,,11.672
+"ACL (Findings), ACM Multimedia, CVPR  ->  AAAI",,,,22.336
+"ACL (Findings), ACM Multimedia, CVPR  ->  ACL",,,,34.59
+"ACL (Findings), ACM Multimedia, CVPR  ->  NeurIPS",,,,14.931
+"ACL (Findings), ACM Multimedia, EMNLP  ->  AAAI",,,,20.38
+"ACL (Findings), ACM Multimedia, EMNLP  ->  ACL",,,,46.03
+"ACL (Findings), ACM Multimedia, EMNLP  ->  ACL, NeurIPS",,,,135.389
+"ACL (Findings), ACM Multimedia, EMNLP  ->  EMNLP (Findings)",,,,43.954
+"ACL (Findings), ACM Multimedia, EMNLP  ->  NeurIPS",,,,13.73
+"ACL (Findings), ACM Multimedia, EMNLP (Findings)  ->  AAAI",,,,20.891
+"ACL (Findings), ACM Multimedia, EMNLP (Findings)  ->  ACL",,,,45.839
+"ACL (Findings), ACM Multimedia, EMNLP (Findings)  ->  ACL, NeurIPS",,,,140.543
+"ACL (Findings), ACM Multimedia, EMNLP (Findings)  ->  EMNLP",,,,40.242
+"ACL (Findings), ACM Multimedia, EMNLP (Findings)  ->  NeurIPS",,,,14.323
+"ACL (Findings), ACM Multimedia, EMNLP (Findings), NeurIPS  ->  ACL",,,,48.948
+"ACL (Findings), ACM Multimedia, EMNLP, NeurIPS  ->  ACL",,,,49.189
+"ACL (Findings), ACM Multimedia, ICLR  ->  AAAI",,,,22.577
+"ACL (Findings), ACM Multimedia, ICLR  ->  AAAI, NeurIPS",,,,78.734
+"ACL (Findings), ACM Multimedia, ICLR  ->  ACL",,,,40.776
+"ACL (Findings), ACM Multimedia, ICLR  ->  ACL, NeurIPS",,,,145.072
+"ACL (Findings), ACM Multimedia, ICLR  ->  EMNLP",,,,35.441
+"ACL (Findings), ACM Multimedia, ICLR  ->  ICML",,,,21.857
+"ACL (Findings), ACM Multimedia, ICLR  ->  ICML, NeurIPS",,,,54.647
+"ACL (Findings), ACM Multimedia, ICLR  ->  NeurIPS",,,,16.936
+"ACL (Findings), ACM Multimedia, ICLR, ICML  ->  NeurIPS",,,,18.653
+"ACL (Findings), ACM Multimedia, ICLR, NeurIPS  ->  AAAI",,,,23.015
+"ACL (Findings), ACM Multimedia, ICLR, NeurIPS  ->  ACL",,,,42.732
+"ACL (Findings), ACM Multimedia, ICLR, NeurIPS  ->  ICML",,,,24.073
+"ACL (Findings), ACM Multimedia, ICML  ->  AAAI",,,,22.497
+"ACL (Findings), ACM Multimedia, ICML  ->  ACL",,,,40.73
+"ACL (Findings), ACM Multimedia, ICML  ->  ICLR",,,,22.59
+"ACL (Findings), ACM Multimedia, ICML  ->  ICLR, NeurIPS",,,,56.14
+"ACL (Findings), ACM Multimedia, ICML  ->  NeurIPS",,,,16.696
+"ACL (Findings), ACM Multimedia, ICML, NeurIPS  ->  ICLR",,,,25.238
+"ACL (Findings), ACM Multimedia, NeurIPS  ->  AAAI",,,,20.907
+"ACL (Findings), ACM Multimedia, NeurIPS  ->  ACL",,,,37.729
+"ACL (Findings), ACM Multimedia, NeurIPS  ->  ICLR",,,,18.846
+"ACL (Findings), COLING  ->  ACL",,,,38.213
+"ACL (Findings), COLING  ->  EMNLP",,,,31.935
+"ACL (Findings), COLING, EMNLP  ->  ACL",,,,50.253
+"ACL (Findings), COLING, EMNLP  ->  ACL, EMNLP (Findings)",,,,195.075
+"ACL (Findings), COLING, EMNLP  ->  EMNLP (Findings)",,,,53.479
+"ACL (Findings), COLING, EMNLP (Findings)  ->  ACL",,,,46.042
+"ACL (Findings), COLING, EMNLP (Findings)  ->  ACL, EMNLP",,,,152.262
+"ACL (Findings), COLING, EMNLP (Findings)  ->  EMNLP",,,,43.692
+"ACL (Findings), COLING, EMNLP (Findings)  ->  NeurIPS",,,,10.267
+"ACL (Findings), COLING, EMNLP, EMNLP (Findings)  ->  ACL",,,,53.639
+"ACL (Findings), COLING, ICLR  ->  ACL",,,,49.792
+"ACL (Findings), COLING, NeurIPS  ->  ACL",,,,43.556
+"ACL (Findings), COLING, NeurIPS  ->  EMNLP",,,,40.421
+"ACL (Findings), COLING, NeurIPS  ->  EMNLP (Findings)",,,,50.849
+"ACL (Findings), CVPR  ->  NeurIPS",,,,12.709
+"ACL (Findings), CVPR, EMNLP  ->  ACL",,,,40.657
+"ACL (Findings), CVPR, EMNLP  ->  EMNLP (Findings)",,,,40.114
+"ACL (Findings), CVPR, EMNLP  ->  ICLR",,,,21.744
+"ACL (Findings), CVPR, EMNLP  ->  ICLR, NeurIPS",,,,51.093
+"ACL (Findings), CVPR, EMNLP  ->  ICML",,,,19.923
+"ACL (Findings), CVPR, EMNLP  ->  NeurIPS",,,,14.952
+"ACL (Findings), CVPR, EMNLP (Findings)  ->  ACL",,,,42.944
+"ACL (Findings), CVPR, EMNLP (Findings)  ->  EMNLP",,,,41.089
+"ACL (Findings), CVPR, EMNLP (Findings)  ->  ICLR",,,,21.436
+"ACL (Findings), CVPR, EMNLP (Findings)  ->  NeurIPS",,,,15.459
+"ACL (Findings), CVPR, EMNLP, ICLR  ->  NeurIPS",,,,17.636
+"ACL (Findings), CVPR, EMNLP, NeurIPS  ->  ACL",,,,42.954
+"ACL (Findings), CVPR, EMNLP, NeurIPS  ->  ICLR",,,,25.646
+"ACL (Findings), CVPR, ICCV  ->  ICLR",,,,22.427
+"ACL (Findings), CVPR, ICCV  ->  NeurIPS",,,,15.169
+"ACL (Findings), CVPR, ICLR  ->  ACL",,,,32.541
+"ACL (Findings), CVPR, ICLR  ->  ICML",,,,23.043
+"ACL (Findings), CVPR, ICLR  ->  ICML, NeurIPS",,,,55.015
+"ACL (Findings), CVPR, ICLR  ->  NeurIPS",,,,16.5
+"ACL (Findings), CVPR, ICLR, ICML  ->  ACL",,,,37.069
+"ACL (Findings), CVPR, ICLR, ICML  ->  NeurIPS",,,,17.812
+"ACL (Findings), CVPR, ICLR, NeurIPS  ->  AAAI",,,,17.951
+"ACL (Findings), CVPR, ICLR, NeurIPS  ->  ACL",,,,33.941
+"ACL (Findings), CVPR, ICLR, NeurIPS  ->  EMNLP",,,,32.087
+"ACL (Findings), CVPR, ICLR, NeurIPS  ->  ICML",,,,24.875
+"ACL (Findings), CVPR, ICML  ->  AAAI",,,,18.013
+"ACL (Findings), CVPR, ICML  ->  ACL",,,,34.336
+"ACL (Findings), CVPR, ICML  ->  ICLR",,,,26.133
+"ACL (Findings), CVPR, ICML  ->  ICLR, NeurIPS",,,,62.018
+"ACL (Findings), CVPR, ICML  ->  NeurIPS",,,,16.455
+"ACL (Findings), CVPR, ICML, NeurIPS  ->  AAAI",,,,19.763
+"ACL (Findings), CVPR, ICML, NeurIPS  ->  ACL",,,,36.142
+"ACL (Findings), CVPR, ICML, NeurIPS  ->  ICLR",,,,28.287
+"ACL (Findings), CVPR, NeurIPS  ->  AAAI",,,,17.397
+"ACL (Findings), CVPR, NeurIPS  ->  ICLR",,,,22.595
+"ACL (Findings), CVPR, NeurIPS  ->  ICML",,,,19.869
+"ACL (Findings), EACL  ->  EMNLP",,,64.846,
+"ACL (Findings), ECCV  ->  NeurIPS",,,,13.167
+"ACL (Findings), EMNLP  ->  ACL",,,68.549,32.852
+"ACL (Findings), EMNLP (Findings)  ->  ACL",,,68.542,32.53
+"ACL (Findings), EMNLP (Findings)  ->  EMNLP",,,59.399,
+"ACL (Findings), EMNLP (Findings), ICASSP  ->  NeurIPS",,,,12.515
+"ACL (Findings), EMNLP (Findings), ICLR  ->  ACL",,,,44.382
+"ACL (Findings), EMNLP (Findings), ICLR  ->  ACL, EMNLP",,,,135.723
+"ACL (Findings), EMNLP (Findings), ICLR  ->  ACL, NeurIPS",,,,135.613
+"ACL (Findings), EMNLP (Findings), ICLR  ->  EMNLP",,,,42.096
+"ACL (Findings), EMNLP (Findings), ICLR  ->  NeurIPS",,,,14.554
+"ACL (Findings), EMNLP (Findings), ICLR, ICML  ->  ACL",,,,46.802
+"ACL (Findings), EMNLP (Findings), ICLR, ICML  ->  ACL, EMNLP",,,,149.932
+"ACL (Findings), EMNLP (Findings), ICLR, ICML  ->  ACL, NeurIPS",,,,162.352
+"ACL (Findings), EMNLP (Findings), ICLR, ICML  ->  EMNLP",,,,44.504
+"ACL (Findings), EMNLP (Findings), ICLR, ICML  ->  EMNLP, NeurIPS",,,,153.731
+"ACL (Findings), EMNLP (Findings), ICLR, ICML  ->  NeurIPS",,,,16.936
+"ACL (Findings), EMNLP (Findings), ICLR, ICML, NeurIPS  ->  ACL",,,,47.822
+"ACL (Findings), EMNLP (Findings), ICLR, ICML, NeurIPS  ->  EMNLP",,,,43.995
+"ACL (Findings), EMNLP (Findings), ICLR, NAACL  ->  ACL",,,,52.172
+"ACL (Findings), EMNLP (Findings), ICLR, NAACL  ->  ACL, EMNLP",,,,183.19
+"ACL (Findings), EMNLP (Findings), ICLR, NAACL  ->  EMNLP",,,,50.486
+"ACL (Findings), EMNLP (Findings), ICLR, NAACL  ->  NeurIPS",,,,15.457
+"ACL (Findings), EMNLP (Findings), ICLR, NeurIPS  ->  ACL",,,,46.482
+"ACL (Findings), EMNLP (Findings), ICLR, NeurIPS  ->  ACL, EMNLP",,,,141.183
+"ACL (Findings), EMNLP (Findings), ICLR, NeurIPS  ->  EMNLP",,,,43.255
+"ACL (Findings), EMNLP (Findings), ICLR, NeurIPS  ->  ICML",,,,20.052
+"ACL (Findings), EMNLP (Findings), ICML  ->  ACL",,,,42.135
+"ACL (Findings), EMNLP (Findings), ICML  ->  ACL, NeurIPS",,,,138.694
+"ACL (Findings), EMNLP (Findings), ICML  ->  EMNLP",,,,39.078
+"ACL (Findings), EMNLP (Findings), ICML  ->  ICLR",,,,22.579
+"ACL (Findings), EMNLP (Findings), ICML  ->  ICLR, NeurIPS",,,,50.948
+"ACL (Findings), EMNLP (Findings), ICML  ->  NeurIPS",,,,15.242
+"ACL (Findings), EMNLP (Findings), ICML, NeurIPS  ->  AAAI",,,,17.974
+"ACL (Findings), EMNLP (Findings), ICML, NeurIPS  ->  ACL",,,,45.391
+"ACL (Findings), EMNLP (Findings), ICML, NeurIPS  ->  ACL, EMNLP",,,,133.229
+"ACL (Findings), EMNLP (Findings), ICML, NeurIPS  ->  ACL, ICLR",,,,178.775
+"ACL (Findings), EMNLP (Findings), ICML, NeurIPS  ->  EMNLP",,,,40.116
+"ACL (Findings), EMNLP (Findings), ICML, NeurIPS  ->  ICLR",,,,25.087
+"ACL (Findings), EMNLP (Findings), KDD  ->  ACL",,,,45.268
+"ACL (Findings), EMNLP (Findings), KDD  ->  NeurIPS",,,,14.552
+"ACL (Findings), EMNLP (Findings), LREC/COLING  ->  ACL",,,,38.57
+"ACL (Findings), EMNLP (Findings), LREC/COLING  ->  EMNLP",,,,40.294
+"ACL (Findings), EMNLP (Findings), NAACL  ->  ACL",,,,46.327
+"ACL (Findings), EMNLP (Findings), NAACL  ->  ACL, EMNLP",,,,157.372
+"ACL (Findings), EMNLP (Findings), NAACL  ->  EMNLP",,,,46.402
+"ACL (Findings), EMNLP (Findings), NAACL  ->  NeurIPS",,,,11.416
+"ACL (Findings), EMNLP (Findings), NAACL (Findings)  ->  ACL",,,,45.064
+"ACL (Findings), EMNLP (Findings), NAACL (Findings)  ->  ACL, EMNLP",,,,145.178
+"ACL (Findings), EMNLP (Findings), NAACL (Findings)  ->  EMNLP",,,,42.676
+"ACL (Findings), EMNLP (Findings), NAACL (Findings)  ->  NeurIPS",,,,11.339
+"ACL (Findings), EMNLP (Findings), NAACL (Findings), NeurIPS  ->  ACL",,,,49.513
+"ACL (Findings), EMNLP (Findings), NAACL, NAACL (Findings)  ->  ACL",,,,54.786
+"ACL (Findings), EMNLP (Findings), NAACL, NeurIPS  ->  ACL",,,,51.178
+"ACL (Findings), EMNLP (Findings), NAACL, NeurIPS  ->  ACL, EMNLP",,,,173.397
+"ACL (Findings), EMNLP (Findings), NAACL, NeurIPS  ->  EMNLP",,,,48.427
+"ACL (Findings), EMNLP (Findings), NAACL, NeurIPS  ->  ICLR",,,,22.006
+"ACL (Findings), EMNLP (Findings), NeurIPS  ->  ACL",,,,40.908
+"ACL (Findings), EMNLP (Findings), NeurIPS  ->  EMNLP",,,,37.289
+"ACL (Findings), EMNLP (Findings), NeurIPS  ->  ICLR",,,,18.825
+"ACL (Findings), EMNLP, EMNLP (Findings)  ->  ACL",,,89.221,42.974
+"ACL (Findings), EMNLP, EMNLP (Findings)  ->  NeurIPS",,,,10.383
+"ACL (Findings), EMNLP, EMNLP (Findings), ICLR  ->  ACL",,,,49.624
+"ACL (Findings), EMNLP, EMNLP (Findings), ICLR  ->  ACL, NeurIPS",,,,150.606
+"ACL (Findings), EMNLP, EMNLP (Findings), ICLR  ->  NeurIPS",,,,14.955
+"ACL (Findings), EMNLP, EMNLP (Findings), ICLR, ICML  ->  ACL",,,,51.853
+"ACL (Findings), EMNLP, EMNLP (Findings), ICLR, ICML  ->  NeurIPS",,,,16.742
+"ACL (Findings), EMNLP, EMNLP (Findings), ICLR, NAACL  ->  ACL",,,,55.85
+"ACL (Findings), EMNLP, EMNLP (Findings), ICLR, NeurIPS  ->  ACL",,,,50.237
+"ACL (Findings), EMNLP, EMNLP (Findings), ICLR, NeurIPS  ->  ICML",,,,20.395
+"ACL (Findings), EMNLP, EMNLP (Findings), ICML  ->  ACL",,,,50.05
+"ACL (Findings), EMNLP, EMNLP (Findings), ICML  ->  ACL, ICLR",,,,198.693
+"ACL (Findings), EMNLP, EMNLP (Findings), ICML  ->  ACL, NeurIPS",,,,160.339
+"ACL (Findings), EMNLP, EMNLP (Findings), ICML  ->  ICLR",,,,25.715
+"ACL (Findings), EMNLP, EMNLP (Findings), ICML  ->  ICLR, NeurIPS",,,,57.358
+"ACL (Findings), EMNLP, EMNLP (Findings), ICML  ->  NeurIPS",,,,15.647
+"ACL (Findings), EMNLP, EMNLP (Findings), ICML, NeurIPS  ->  ACL",,,,51.118
+"ACL (Findings), EMNLP, EMNLP (Findings), ICML, NeurIPS  ->  ICLR",,,,27.513
+"ACL (Findings), EMNLP, EMNLP (Findings), NAACL  ->  ACL",,,,52.2
+"ACL (Findings), EMNLP, EMNLP (Findings), NAACL  ->  ACL, NeurIPS",,,,131.626
+"ACL (Findings), EMNLP, EMNLP (Findings), NAACL  ->  NeurIPS",,,,11.914
+"ACL (Findings), EMNLP, EMNLP (Findings), NAACL (Findings)  ->  ACL",,,,52.361
+"ACL (Findings), EMNLP, EMNLP (Findings), NAACL, NeurIPS  ->  ACL",,,,55.111
+"ACL (Findings), EMNLP, EMNLP (Findings), NeurIPS  ->  ACL",,,,48.159
+"ACL (Findings), EMNLP, EMNLP (Findings), NeurIPS  ->  ICLR",,,,21.837
+"ACL (Findings), EMNLP, ICASSP  ->  AAAI",,,,17.628
+"ACL (Findings), EMNLP, ICASSP  ->  ACL",,,,38.598
+"ACL (Findings), EMNLP, ICASSP  ->  NeurIPS",,,,11.196
+"ACL (Findings), EMNLP, ICCV  ->  NeurIPS",,,,14.758
+"ACL (Findings), EMNLP, ICLR  ->  ACL",,,,43.421
+"ACL (Findings), EMNLP, ICLR  ->  EMNLP (Findings)",,,,42.913
+"ACL (Findings), EMNLP, ICLR  ->  NeurIPS",,,,14.271
+"ACL (Findings), EMNLP, ICLR, ICML  ->  ACL",,,,45.565
+"ACL (Findings), EMNLP, ICLR, ICML  ->  ACL, NeurIPS",,,,153.068
+"ACL (Findings), EMNLP, ICLR, ICML  ->  EMNLP (Findings)",,,,44.238
+"ACL (Findings), EMNLP, ICLR, ICML  ->  NeurIPS",,,,16.696
+"ACL (Findings), EMNLP, ICLR, ICML, NeurIPS  ->  ACL",,,,45.735
+"ACL (Findings), EMNLP, ICLR, ICML, NeurIPS  ->  EMNLP (Findings)",,,,44.36
+"ACL (Findings), EMNLP, ICLR, NAACL  ->  ACL",,,,50.328
+"ACL (Findings), EMNLP, ICLR, NAACL  ->  ACL, EMNLP (Findings)",,,,193.814
+"ACL (Findings), EMNLP, ICLR, NAACL  ->  ACL, NeurIPS",,,,152.31
+"ACL (Findings), EMNLP, ICLR, NAACL  ->  EMNLP (Findings)",,,,51.03
+"ACL (Findings), EMNLP, ICLR, NAACL  ->  NeurIPS",,,,14.821
+"ACL (Findings), EMNLP, ICLR, NAACL (Findings)  ->  ACL",,,,52.996
+"ACL (Findings), EMNLP, ICLR, NAACL, NeurIPS  ->  ACL",,,,51.264
+"ACL (Findings), EMNLP, ICLR, NeurIPS  ->  ACL",,,,44.284
+"ACL (Findings), EMNLP, ICLR, NeurIPS  ->  EMNLP (Findings)",,,,44.969
+"ACL (Findings), EMNLP, ICLR, NeurIPS  ->  ICML",,,,20.675
+"ACL (Findings), EMNLP, ICML  ->  ACL",,,,42.271
+"ACL (Findings), EMNLP, ICML  ->  ACL, NeurIPS",,,,133.588
+"ACL (Findings), EMNLP, ICML  ->  EMNLP (Findings)",,,,41.005
+"ACL (Findings), EMNLP, ICML  ->  ICLR",,,,23.835
+"ACL (Findings), EMNLP, ICML  ->  ICLR, NeurIPS",,,,53.021
+"ACL (Findings), EMNLP, ICML  ->  NeurIPS",,,,15.217
+"ACL (Findings), EMNLP, ICML, NAACL  ->  ACL",,,,51.535
+"ACL (Findings), EMNLP, ICML, NAACL  ->  NeurIPS",,,,15.865
+"ACL (Findings), EMNLP, ICML, NeurIPS  ->  ACL",,,,43.793
+"ACL (Findings), EMNLP, ICML, NeurIPS  ->  ACL, ICLR",,,,178.224
+"ACL (Findings), EMNLP, ICML, NeurIPS  ->  EMNLP (Findings)",,,,42.164
+"ACL (Findings), EMNLP, ICML, NeurIPS  ->  ICLR",,,,26.151
+"ACL (Findings), EMNLP, KDD  ->  ACL",,,,43.791
+"ACL (Findings), EMNLP, KDD  ->  NeurIPS",,,,14.497
+"ACL (Findings), EMNLP, LREC/COLING  ->  ACL",,,,39.732
+"ACL (Findings), EMNLP, LREC/COLING  ->  EMNLP (Findings)",,,,43.575
+"ACL (Findings), EMNLP, NAACL  ->  ACL",,,,44.616
+"ACL (Findings), EMNLP, NAACL  ->  EMNLP (Findings)",,,,46.625
+"ACL (Findings), EMNLP, NAACL  ->  NeurIPS",,,,10.847
+"ACL (Findings), EMNLP, NAACL (Findings)  ->  ACL",,,,47.273
+"ACL (Findings), EMNLP, NAACL (Findings)  ->  EMNLP (Findings)",,,,48.166
+"ACL (Findings), EMNLP, NAACL (Findings)  ->  NeurIPS",,,,10.592
+"ACL (Findings), EMNLP, NAACL (Findings), NeurIPS  ->  ACL",,,,51.873
+"ACL (Findings), EMNLP, NAACL, NAACL (Findings)  ->  ACL",,,,54.882
+"ACL (Findings), EMNLP, NAACL, NeurIPS  ->  ACL",,,,48.323
+"ACL (Findings), EMNLP, NAACL, NeurIPS  ->  ACL, EMNLP (Findings)",,,,191.936
+"ACL (Findings), EMNLP, NAACL, NeurIPS  ->  EMNLP (Findings)",,,,51.213
+"ACL (Findings), EMNLP, NAACL, NeurIPS  ->  ICLR",,,,22.077
+"ACL (Findings), EMNLP, NeurIPS  ->  ACL",,,93.528,41.212
+"ACL (Findings), EMNLP, NeurIPS  ->  EMNLP (Findings)",,,,40.094
+"ACL (Findings), EMNLP, NeurIPS  ->  ICLR",,,,19.47
+"ACL (Findings), ICASSP, ICLR  ->  NeurIPS",,,,14.643
+"ACL (Findings), ICASSP, ICML  ->  NeurIPS",,,,14.497
+"ACL (Findings), ICASSP, NeurIPS  ->  AAAI",,,,18.85
+"ACL (Findings), ICASSP, NeurIPS  ->  ACL",,,,33.263
+"ACL (Findings), ICCV  ->  ICLR",,,,18.046
+"ACL (Findings), ICCV  ->  NeurIPS",,,,12.478
+"ACL (Findings), ICCV, ICLR  ->  AAAI",,,,18.465
+"ACL (Findings), ICCV, ICLR  ->  CVPR",,,,22.011
+"ACL (Findings), ICCV, ICLR  ->  ICML",,,,20.952
+"ACL (Findings), ICCV, ICLR  ->  NeurIPS",,,,15.278
+"ACL (Findings), ICCV, ICML  ->  ICLR",,,,24.476
+"ACL (Findings), ICCV, ICML  ->  NeurIPS",,,,16.47
+"ACL (Findings), ICCV, NeurIPS  ->  AAAI",,,,18.681
+"ACL (Findings), ICCV, NeurIPS  ->  CVPR",,,,21.531
+"ACL (Findings), ICCV, NeurIPS  ->  ICLR",,,,22.096
+"ACL (Findings), ICCV, NeurIPS  ->  ICML",,,,20.391
+"ACL (Findings), ICLR  ->  ACL",,,69.135,
+"ACL (Findings), ICLR  ->  NeurIPS",,,,12.648
+"ACL (Findings), ICLR, ICML  ->  ACL",,,,34.99
+"ACL (Findings), ICLR, ICML  ->  EMNLP",,,,32.237
+"ACL (Findings), ICLR, ICML  ->  NeurIPS",,,,16.109
+"ACL (Findings), ICLR, ICML, NAACL  ->  NeurIPS",,,,16.114
+"ACL (Findings), ICLR, ICML, NeurIPS  ->  ACL",,,,36.364
+"ACL (Findings), ICLR, ICML, NeurIPS  ->  EMNLP",,,,33.411
+"ACL (Findings), ICLR, IJCAI  ->  NeurIPS",,,,16.926
+"ACL (Findings), ICLR, KDD  ->  ACL",,,,41.749
+"ACL (Findings), ICLR, KDD  ->  NeurIPS",,,,15.933
+"ACL (Findings), ICLR, NAACL  ->  ACL",,,,42.808
+"ACL (Findings), ICLR, NAACL  ->  ACL, EMNLP",,,,133.999
+"ACL (Findings), ICLR, NAACL  ->  EMNLP",,,,40.98
+"ACL (Findings), ICLR, NAACL  ->  EMNLP (Findings)",,,,41.422
+"ACL (Findings), ICLR, NAACL  ->  NeurIPS",,,,14.206
+"ACL (Findings), ICLR, NAACL (Findings)  ->  ACL",,,,45.61
+"ACL (Findings), ICLR, NAACL (Findings)  ->  ACL, EMNLP",,,,140.28
+"ACL (Findings), ICLR, NAACL (Findings)  ->  ACL, NeurIPS",,,,133.269
+"ACL (Findings), ICLR, NAACL (Findings)  ->  EMNLP",,,,40.742
+"ACL (Findings), ICLR, NAACL (Findings)  ->  EMNLP (Findings)",,,,46.674
+"ACL (Findings), ICLR, NAACL (Findings)  ->  NeurIPS",,,,14.144
+"ACL (Findings), ICLR, NAACL (Findings), NeurIPS  ->  ACL",,,,47.003
+"ACL (Findings), ICLR, NAACL, NeurIPS  ->  ACL",,,,44.577
+"ACL (Findings), ICLR, NAACL, NeurIPS  ->  ACL, EMNLP",,,,142.405
+"ACL (Findings), ICLR, NAACL, NeurIPS  ->  EMNLP",,,,42.756
+"ACL (Findings), ICLR, NAACL, NeurIPS  ->  EMNLP (Findings)",,,,45.071
+"ACL (Findings), ICLR, NAACL, NeurIPS  ->  ICML",,,,19.877
+"ACL (Findings), ICLR, NeurIPS  ->  ACL",,,,33.874
+"ACL (Findings), ICLR, NeurIPS  ->  ICML",,,,19.563
+"ACL (Findings), ICME  ->  AAAI",,,,19.749
+"ACL (Findings), ICME  ->  NeurIPS",,,,10.509
+"ACL (Findings), ICML  ->  ICLR",,,,19.19
+"ACL (Findings), ICML  ->  NeurIPS",,,,13.105
+"ACL (Findings), ICML, IJCAI  ->  NeurIPS",,,,16.463
+"ACL (Findings), ICML, KDD  ->  NeurIPS",,,,16.122
+"ACL (Findings), ICML, NAACL  ->  ACL",,,,44.511
+"ACL (Findings), ICML, NAACL  ->  ACL, EMNLP",,,,141.556
+"ACL (Findings), ICML, NAACL  ->  ACL, NeurIPS",,,,142.604
+"ACL (Findings), ICML, NAACL  ->  EMNLP",,,,42.278
+"ACL (Findings), ICML, NAACL  ->  EMNLP (Findings)",,,,45.132
+"ACL (Findings), ICML, NAACL  ->  EMNLP, NeurIPS",,,,138.394
+"ACL (Findings), ICML, NAACL  ->  ICLR",,,,24.484
+"ACL (Findings), ICML, NAACL  ->  ICLR, NeurIPS",,,,52.567
+"ACL (Findings), ICML, NAACL  ->  NeurIPS",,,,14.829
+"ACL (Findings), ICML, NAACL, NeurIPS  ->  ACL",,,,47.972
+"ACL (Findings), ICML, NAACL, NeurIPS  ->  EMNLP",,,,45.231
+"ACL (Findings), ICML, NAACL, NeurIPS  ->  ICLR",,,,26.606
+"ACL (Findings), ICML, NeurIPS  ->  ACL",,,,33.342
+"ACL (Findings), ICML, NeurIPS  ->  ICLR",,,,23.59
+"ACL (Findings), IJCAI  ->  AAAI",,,,17.612
+"ACL (Findings), IJCAI  ->  NeurIPS",,,,11.749
+"ACL (Findings), IJCAI, NeurIPS  ->  AAAI",,,,22.443
+"ACL (Findings), IJCAI, NeurIPS  ->  ACL",,,,33.985
+"ACL (Findings), IJCAI, NeurIPS  ->  ICLR",,,,18.47
+"ACL (Findings), IROS  ->  NeurIPS",,,,11.642
+"ACL (Findings), KDD  ->  ACL",,,,32.537
+"ACL (Findings), KDD  ->  NeurIPS",,,,12.108
+"ACL (Findings), KDD, NeurIPS  ->  AAAI",,,,17.725
+"ACL (Findings), KDD, NeurIPS  ->  ACL",,,,37.725
+"ACL (Findings), KDD, NeurIPS  ->  EMNLP",,,,32.255
+"ACL (Findings), KDD, NeurIPS  ->  ICLR",,,,19.765
+"ACL (Findings), KDD, NeurIPS  ->  ICML",,,,19.166
+"ACL (Findings), NAACL  ->  ACL",,,75.691,33.769
+"ACL (Findings), NAACL  ->  EMNLP",,,71.194,34.195
+"ACL (Findings), NAACL (Findings)  ->  ACL",,,,36.553
+"ACL (Findings), NAACL (Findings)  ->  EMNLP",,,,34.06
+"ACL (Findings), NAACL (Findings), NeurIPS  ->  ACL",,,,44.565
+"ACL (Findings), NAACL (Findings), NeurIPS  ->  ACL, EMNLP",,,,136.543
+"ACL (Findings), NAACL (Findings), NeurIPS  ->  EMNLP",,,,40.515
+"ACL (Findings), NAACL (Findings), NeurIPS  ->  EMNLP (Findings)",,,,48.956
+"ACL (Findings), NAACL (Findings), NeurIPS  ->  ICLR",,,,22.148
+"ACL (Findings), NAACL, NAACL (Findings)  ->  ACL",,,,50.053
+"ACL (Findings), NAACL, NAACL (Findings)  ->  ACL, EMNLP",,,,165.502
+"ACL (Findings), NAACL, NAACL (Findings)  ->  ACL, EMNLP (Findings)",,,,199.363
+"ACL (Findings), NAACL, NAACL (Findings)  ->  EMNLP",,,,46.415
+"ACL (Findings), NAACL, NAACL (Findings)  ->  EMNLP (Findings)",,,,53.509
+"ACL (Findings), NAACL, NAACL (Findings)  ->  NeurIPS",,,,11.858
+"ACL (Findings), NAACL, NeurIPS  ->  ACL",,,,41.091
+"ACL (Findings), NAACL, NeurIPS  ->  EMNLP",,,,40.977
+"ACL (Findings), NAACL, NeurIPS  ->  EMNLP (Findings)",,,,43.334
+"ACL (Findings), NAACL, NeurIPS  ->  ICLR",,,,21.158
+"ACL (Findings), SIGIR  ->  ACL",,,,32.703
+"ACL (Findings), SIGIR  ->  EMNLP (Findings)",,,,42.459
+"ACL (Findings), WWW  ->  ACL",,,,35.338
+"ACL (Findings), WWW  ->  EMNLP",,,,32.578
+"ACL (Findings), WWW  ->  NeurIPS",,,,11.632
+"ACL (Findings), WWW (Companion Volume)  ->  EMNLP",,,,33.06
+"ACL (Findings), WWW (Companion Volume)  ->  NeurIPS",,,,11.174
+"ACL, ACL (Findings)  ->  EMNLP",,,59.621,
+"ACL, ACL (Findings), ACM Multimedia  ->  AAAI",,,,20.576
+"ACL, ACL (Findings), ACM Multimedia  ->  EMNLP",,,,37.864
+"ACL, ACL (Findings), ACM Multimedia  ->  EMNLP (Findings)",,,,41.186
+"ACL, ACL (Findings), ACM Multimedia  ->  NeurIPS",,,,13.369
+"ACL, ACL (Findings), ACM Multimedia, EMNLP  ->  NeurIPS",,,,14.673
+"ACL, ACL (Findings), ACM Multimedia, EMNLP (Findings)  ->  NeurIPS",,,,15.295
+"ACL, ACL (Findings), ACM Multimedia, ICLR  ->  NeurIPS",,,,17.748
+"ACL, ACL (Findings), ACM Multimedia, NeurIPS  ->  AAAI",,,,22.835
+"ACL, ACL (Findings), ACM Multimedia, NeurIPS  ->  EMNLP",,,,41.557
+"ACL, ACL (Findings), ACM Multimedia, NeurIPS  ->  EMNLP (Findings)",,,,47.118
+"ACL, ACL (Findings), ACM Multimedia, NeurIPS  ->  ICLR",,,,21.345
+"ACL, ACL (Findings), COLING  ->  EMNLP",,,,41.997
+"ACL, ACL (Findings), COLING  ->  EMNLP (Findings)",,,,47.097
+"ACL, ACL (Findings), COLING, EMNLP  ->  EMNLP (Findings)",,,,57.082
+"ACL, ACL (Findings), COLING, EMNLP (Findings)  ->  EMNLP",,,,50.901
+"ACL, ACL (Findings), CVPR  ->  AAAI",,,,17.494
+"ACL, ACL (Findings), CVPR  ->  EMNLP",,,,37.518
+"ACL, ACL (Findings), CVPR  ->  ICLR",,,,21.75
+"ACL, ACL (Findings), CVPR  ->  ICLR, NeurIPS",,,,49.872
+"ACL, ACL (Findings), CVPR  ->  ICML",,,,20.236
+"ACL, ACL (Findings), CVPR  ->  NeurIPS",,,,15.056
+"ACL, ACL (Findings), CVPR, EMNLP  ->  NeurIPS",,,,15.797
+"ACL, ACL (Findings), CVPR, ICLR  ->  ICML",,,,26.249
+"ACL, ACL (Findings), CVPR, ICLR  ->  NeurIPS",,,,17.21
+"ACL, ACL (Findings), CVPR, ICML  ->  ICLR",,,,28.213
+"ACL, ACL (Findings), CVPR, ICML  ->  NeurIPS",,,,17.321
+"ACL, ACL (Findings), CVPR, NeurIPS  ->  AAAI",,,,19.359
+"ACL, ACL (Findings), CVPR, NeurIPS  ->  EMNLP",,,,39.367
+"ACL, ACL (Findings), CVPR, NeurIPS  ->  ICLR",,,,24.862
+"ACL, ACL (Findings), CVPR, NeurIPS  ->  ICML",,,,23.281
+"ACL, ACL (Findings), EMNLP  ->  EMNLP (Findings)",,,84.358,42.128
+"ACL, ACL (Findings), EMNLP  ->  NeurIPS",,,,10.463
+"ACL, ACL (Findings), EMNLP (Findings)  ->  EMNLP",,,77.318,41.666
+"ACL, ACL (Findings), EMNLP (Findings)  ->  NeurIPS",,,,11.044
+"ACL, ACL (Findings), EMNLP (Findings), ICLR  ->  EMNLP",,,,47.069
+"ACL, ACL (Findings), EMNLP (Findings), ICLR  ->  EMNLP, NeurIPS",,,,147.033
+"ACL, ACL (Findings), EMNLP (Findings), ICLR  ->  NeurIPS",,,,15.243
+"ACL, ACL (Findings), EMNLP (Findings), ICLR, ICML  ->  EMNLP",,,,49.308
+"ACL, ACL (Findings), EMNLP (Findings), ICLR, ICML  ->  NeurIPS",,,,17.305
+"ACL, ACL (Findings), EMNLP (Findings), ICLR, NAACL  ->  EMNLP",,,,54.044
+"ACL, ACL (Findings), EMNLP (Findings), ICLR, NeurIPS  ->  EMNLP",,,,46.75
+"ACL, ACL (Findings), EMNLP (Findings), ICLR, NeurIPS  ->  ICML",,,,20.631
+"ACL, ACL (Findings), EMNLP (Findings), ICML  ->  AAAI",,,,17.341
+"ACL, ACL (Findings), EMNLP (Findings), ICML  ->  EMNLP",,,,46.418
+"ACL, ACL (Findings), EMNLP (Findings), ICML  ->  EMNLP, ICLR",,,,197.455
+"ACL, ACL (Findings), EMNLP (Findings), ICML  ->  EMNLP, NeurIPS",,,,153.058
+"ACL, ACL (Findings), EMNLP (Findings), ICML  ->  ICLR",,,,25.08
+"ACL, ACL (Findings), EMNLP (Findings), ICML  ->  ICLR, NeurIPS",,,,57.824
+"ACL, ACL (Findings), EMNLP (Findings), ICML  ->  NeurIPS",,,,16.42
+"ACL, ACL (Findings), EMNLP (Findings), ICML, NeurIPS  ->  EMNLP",,,,45.177
+"ACL, ACL (Findings), EMNLP (Findings), ICML, NeurIPS  ->  ICLR",,,,26.431
+"ACL, ACL (Findings), EMNLP (Findings), NAACL  ->  EMNLP",,,,52.285
+"ACL, ACL (Findings), EMNLP (Findings), NAACL  ->  EMNLP, NeurIPS",,,,135.699
+"ACL, ACL (Findings), EMNLP (Findings), NAACL  ->  ICLR",,,,18.304
+"ACL, ACL (Findings), EMNLP (Findings), NAACL  ->  NeurIPS",,,,12.612
+"ACL, ACL (Findings), EMNLP (Findings), NAACL (Findings)  ->  EMNLP",,,,49.586
+"ACL, ACL (Findings), EMNLP (Findings), NAACL (Findings)  ->  NAACL",,,,88.695
+"ACL, ACL (Findings), EMNLP (Findings), NAACL (Findings)  ->  NeurIPS",,,,12.459
+"ACL, ACL (Findings), EMNLP (Findings), NAACL, NeurIPS  ->  EMNLP",,,,52.149
+"ACL, ACL (Findings), EMNLP (Findings), NeurIPS  ->  EMNLP",,,,43.899
+"ACL, ACL (Findings), EMNLP (Findings), NeurIPS  ->  ICLR",,,,21.39
+"ACL, ACL (Findings), EMNLP, EMNLP (Findings)  ->  NeurIPS",,,,11.636
+"ACL, ACL (Findings), EMNLP, EMNLP (Findings), ICLR  ->  ICML",,,,19.037
+"ACL, ACL (Findings), EMNLP, EMNLP (Findings), ICLR  ->  NeurIPS",,,,15.14
+"ACL, ACL (Findings), EMNLP, EMNLP (Findings), ICML  ->  ICLR",,,,26.641
+"ACL, ACL (Findings), EMNLP, EMNLP (Findings), ICML  ->  NeurIPS",,,,15.981
+"ACL, ACL (Findings), EMNLP, EMNLP (Findings), NAACL  ->  ICLR",,,,18.92
+"ACL, ACL (Findings), EMNLP, EMNLP (Findings), NAACL  ->  NeurIPS",,,,12.579
+"ACL, ACL (Findings), EMNLP, EMNLP (Findings), NeurIPS  ->  ICLR",,,,22.78
+"ACL, ACL (Findings), EMNLP, ICLR  ->  EMNLP (Findings)",,,,49.044
+"ACL, ACL (Findings), EMNLP, ICLR  ->  NeurIPS",,,,14.555
+"ACL, ACL (Findings), EMNLP, ICLR, ICML  ->  EMNLP (Findings)",,,,50.344
+"ACL, ACL (Findings), EMNLP, ICLR, ICML  ->  NeurIPS",,,,16.758
+"ACL, ACL (Findings), EMNLP, ICLR, NAACL  ->  EMNLP (Findings)",,,,56.628
+"ACL, ACL (Findings), EMNLP, ICLR, NAACL  ->  NeurIPS",,,,15.097
+"ACL, ACL (Findings), EMNLP, ICLR, NeurIPS  ->  EMNLP (Findings)",,,,51.015
+"ACL, ACL (Findings), EMNLP, ICLR, NeurIPS  ->  ICML",,,,21.353
+"ACL, ACL (Findings), EMNLP, ICML  ->  EMNLP (Findings)",,,,48.551
+"ACL, ACL (Findings), EMNLP, ICML  ->  ICLR",,,,25.692
+"ACL, ACL (Findings), EMNLP, ICML  ->  ICLR, NeurIPS",,,,57.365
+"ACL, ACL (Findings), EMNLP, ICML  ->  NeurIPS",,,,15.765
+"ACL, ACL (Findings), EMNLP, ICML, NeurIPS  ->  EMNLP (Findings)",,,,49.216
+"ACL, ACL (Findings), EMNLP, ICML, NeurIPS  ->  ICLR",,,,27.311
+"ACL, ACL (Findings), EMNLP, NAACL  ->  EMNLP (Findings)",,,,54.551
+"ACL, ACL (Findings), EMNLP, NAACL  ->  ICLR",,,,18.226
+"ACL, ACL (Findings), EMNLP, NAACL  ->  NeurIPS",,,,11.748
+"ACL, ACL (Findings), EMNLP, NAACL (Findings)  ->  EMNLP (Findings)",,,,53.35
+"ACL, ACL (Findings), EMNLP, NAACL (Findings)  ->  ICLR",,,,18.697
+"ACL, ACL (Findings), EMNLP, NAACL (Findings)  ->  NAACL",,,,82.92
+"ACL, ACL (Findings), EMNLP, NAACL (Findings)  ->  NeurIPS",,,,11.622
+"ACL, ACL (Findings), EMNLP, NAACL, NeurIPS  ->  EMNLP (Findings)",,,,58.407
+"ACL, ACL (Findings), EMNLP, NAACL, NeurIPS  ->  ICLR",,,,23.42
+"ACL, ACL (Findings), EMNLP, NeurIPS  ->  EMNLP (Findings)",,,,46.852
+"ACL, ACL (Findings), EMNLP, NeurIPS  ->  ICLR",,,,20.921
+"ACL, ACL (Findings), ICASSP  ->  AAAI",,,,19.03
+"ACL, ACL (Findings), ICASSP  ->  EMNLP",,,,34.824
+"ACL, ACL (Findings), ICASSP  ->  NeurIPS",,,,11.737
+"ACL, ACL (Findings), ICCV  ->  NeurIPS",,,,14.141
+"ACL, ACL (Findings), ICLR  ->  EMNLP",,,,39.453
+"ACL, ACL (Findings), ICLR  ->  EMNLP (Findings)",,,,41.109
+"ACL, ACL (Findings), ICLR  ->  NeurIPS",,,,13.895
+"ACL, ACL (Findings), ICLR, ICML  ->  EMNLP",,,,41.98
+"ACL, ACL (Findings), ICLR, ICML  ->  EMNLP (Findings)",,,,42.862
+"ACL, ACL (Findings), ICLR, ICML  ->  EMNLP, NeurIPS",,,,145.153
+"ACL, ACL (Findings), ICLR, ICML  ->  NeurIPS",,,,16.742
+"ACL, ACL (Findings), ICLR, ICML, NeurIPS  ->  AAAI",,,,17.838
+"ACL, ACL (Findings), ICLR, ICML, NeurIPS  ->  EMNLP",,,,42.02
+"ACL, ACL (Findings), ICLR, ICML, NeurIPS  ->  EMNLP (Findings)",,,,44.302
+"ACL, ACL (Findings), ICLR, NAACL  ->  EMNLP",,,,48.18
+"ACL, ACL (Findings), ICLR, NAACL  ->  EMNLP (Findings)",,,,50.483
+"ACL, ACL (Findings), ICLR, NAACL  ->  EMNLP, EMNLP (Findings)",,,,182.421
+"ACL, ACL (Findings), ICLR, NAACL  ->  EMNLP, NeurIPS",,,,150.077
+"ACL, ACL (Findings), ICLR, NAACL  ->  NeurIPS",,,,14.793
+"ACL, ACL (Findings), ICLR, NAACL (Findings)  ->  EMNLP",,,,47.339
+"ACL, ACL (Findings), ICLR, NAACL (Findings)  ->  NeurIPS",,,,14.576
+"ACL, ACL (Findings), ICLR, NAACL, NeurIPS  ->  EMNLP",,,,49.17
+"ACL, ACL (Findings), ICLR, NeurIPS  ->  EMNLP",,,,41.328
+"ACL, ACL (Findings), ICLR, NeurIPS  ->  EMNLP (Findings)",,,,45.097
+"ACL, ACL (Findings), ICLR, NeurIPS  ->  ICML",,,,21.001
+"ACL, ACL (Findings), ICML  ->  EMNLP",,,,38.268
+"ACL, ACL (Findings), ICML  ->  EMNLP (Findings)",,,,40.026
+"ACL, ACL (Findings), ICML  ->  ICLR",,,,23.42
+"ACL, ACL (Findings), ICML  ->  ICLR, NeurIPS",,,,52.243
+"ACL, ACL (Findings), ICML  ->  NeurIPS",,,,15.24
+"ACL, ACL (Findings), ICML, NAACL  ->  EMNLP",,,,48.95
+"ACL, ACL (Findings), ICML, NAACL  ->  NeurIPS",,,,15.982
+"ACL, ACL (Findings), ICML, NeurIPS  ->  EMNLP",,,,39.585
+"ACL, ACL (Findings), ICML, NeurIPS  ->  EMNLP (Findings)",,,,43.125
+"ACL, ACL (Findings), ICML, NeurIPS  ->  ICLR",,,,25.728
+"ACL, ACL (Findings), IJCAI  ->  NeurIPS",,,,14.333
+"ACL, ACL (Findings), KDD  ->  EMNLP",,,,36.256
+"ACL, ACL (Findings), KDD  ->  EMNLP (Findings)",,,,42.773
+"ACL, ACL (Findings), KDD  ->  ICLR",,,,19.273
+"ACL, ACL (Findings), KDD  ->  NeurIPS",,,,14.038
+"ACL, ACL (Findings), LREC/COLING  ->  EMNLP",,,,42.783
+"ACL, ACL (Findings), LREC/COLING  ->  EMNLP (Findings)",,,,44.913
+"ACL, ACL (Findings), NAACL  ->  EMNLP",,,,45.179
+"ACL, ACL (Findings), NAACL  ->  EMNLP (Findings)",,,,47.137
+"ACL, ACL (Findings), NAACL  ->  NeurIPS",,,,11.015
+"ACL, ACL (Findings), NAACL (Findings)  ->  EMNLP",,,,44.049
+"ACL, ACL (Findings), NAACL (Findings)  ->  EMNLP (Findings)",,,,47.392
+"ACL, ACL (Findings), NAACL (Findings)  ->  NeurIPS",,,,10.856
+"ACL, ACL (Findings), NAACL (Findings), NeurIPS  ->  EMNLP",,,,47.159
+"ACL, ACL (Findings), NAACL (Findings), NeurIPS  ->  EMNLP (Findings)",,,,54.391
+"ACL, ACL (Findings), NAACL (Findings), NeurIPS  ->  ICLR",,,,23.359
+"ACL, ACL (Findings), NAACL, NAACL (Findings)  ->  EMNLP",,,,50.893
+"ACL, ACL (Findings), NAACL, NAACL (Findings)  ->  EMNLP (Findings)",,,,58.569
+"ACL, ACL (Findings), NAACL, NeurIPS  ->  EMNLP",,,,48.189
+"ACL, ACL (Findings), NAACL, NeurIPS  ->  EMNLP (Findings)",,,,53.971
+"ACL, ACL (Findings), NAACL, NeurIPS  ->  EMNLP, EMNLP (Findings)",,,,188.187
+"ACL, ACL (Findings), NAACL, NeurIPS  ->  ICLR",,,,22.953
+"ACL, ACL (Findings), NeurIPS  ->  EMNLP",,,75.082,37.287
+"ACL, ACL (Findings), NeurIPS  ->  EMNLP (Findings)",,,,39.796
+"ACL, ACL (Findings), NeurIPS  ->  ICLR",,,,18.875
+"ACL, ACM Multimedia  ->  NeurIPS",,,,10.536
+"ACL, ACM Multimedia, CVPR  ->  AAAI",,,,21.298
+"ACL, ACM Multimedia, CVPR  ->  AAAI, NeurIPS",,,,71.747
+"ACL, ACM Multimedia, CVPR  ->  ACL (Findings)",,,,40.502
+"ACL, ACM Multimedia, CVPR  ->  ICLR",,,,18.108
+"ACL, ACM Multimedia, CVPR  ->  ICML",,,,19.109
+"ACL, ACM Multimedia, CVPR  ->  NeurIPS",,,,14.86
+"ACL, ACM Multimedia, CVPR, NeurIPS  ->  AAAI",,,,23.902
+"ACL, ACM Multimedia, EMNLP  ->  AAAI",,,,20.472
+"ACL, ACM Multimedia, EMNLP  ->  ACL (Findings)",,,,49.908
+"ACL, ACM Multimedia, EMNLP  ->  EMNLP (Findings)",,,,40.936
+"ACL, ACM Multimedia, EMNLP  ->  NeurIPS",,,,13.844
+"ACL, ACM Multimedia, EMNLP (Findings)  ->  AAAI",,,,20.984
+"ACL, ACM Multimedia, EMNLP (Findings)  ->  ACL (Findings)",,,,54.96
+"ACL, ACM Multimedia, EMNLP (Findings)  ->  ACL (Findings), NeurIPS",,,,158.251
+"ACL, ACM Multimedia, EMNLP (Findings)  ->  EMNLP",,,,41.444
+"ACL, ACM Multimedia, EMNLP (Findings)  ->  NeurIPS",,,,14.263
+"ACL, ACM Multimedia, EMNLP (Findings), NeurIPS  ->  ACL (Findings)",,,,58.934
+"ACL, ACM Multimedia, EMNLP, ICLR  ->  NeurIPS",,,,17.158
+"ACL, ACM Multimedia, EMNLP, NeurIPS  ->  AAAI",,,,22.753
+"ACL, ACM Multimedia, EMNLP, NeurIPS  ->  ACL (Findings)",,,,52.895
+"ACL, ACM Multimedia, EMNLP, NeurIPS  ->  ICLR",,,,21.673
+"ACL, ACM Multimedia, ICASSP  ->  AAAI",,,,22.566
+"ACL, ACM Multimedia, ICASSP  ->  NeurIPS",,,,12.964
+"ACL, ACM Multimedia, ICCV  ->  NeurIPS",,,,15.101
+"ACL, ACM Multimedia, ICLR  ->  AAAI",,,,20.93
+"ACL, ACM Multimedia, ICLR  ->  AAAI, NeurIPS",,,,72.235
+"ACL, ACM Multimedia, ICLR  ->  ACL (Findings)",,,,44.03
+"ACL, ACM Multimedia, ICLR  ->  EMNLP",,,,36.331
+"ACL, ACM Multimedia, ICLR  ->  ICML",,,,21.963
+"ACL, ACM Multimedia, ICLR  ->  ICML, NeurIPS",,,,52.883
+"ACL, ACM Multimedia, ICLR  ->  NeurIPS",,,,16.196
+"ACL, ACM Multimedia, ICLR, ICML  ->  NeurIPS",,,,17.964
+"ACL, ACM Multimedia, ICLR, NeurIPS  ->  AAAI",,,,22.08
+"ACL, ACM Multimedia, ICLR, NeurIPS  ->  ACL (Findings)",,,,48.25
+"ACL, ACM Multimedia, ICLR, NeurIPS  ->  EMNLP",,,,38.489
+"ACL, ACM Multimedia, ICLR, NeurIPS  ->  ICML",,,,24.36
+"ACL, ACM Multimedia, ICML  ->  AAAI",,,,21.805
+"ACL, ACM Multimedia, ICML  ->  AAAI, NeurIPS",,,,75.73
+"ACL, ACM Multimedia, ICML  ->  ACL (Findings)",,,,45.53
+"ACL, ACM Multimedia, ICML  ->  CVPR",,,,19.793
+"ACL, ACM Multimedia, ICML  ->  EMNLP",,,,34.838
+"ACL, ACM Multimedia, ICML  ->  ICLR",,,,23.498
+"ACL, ACM Multimedia, ICML  ->  ICLR, NeurIPS",,,,56.242
+"ACL, ACM Multimedia, ICML  ->  NeurIPS",,,,16.38
+"ACL, ACM Multimedia, ICML, NeurIPS  ->  AAAI",,,,22.889
+"ACL, ACM Multimedia, ICML, NeurIPS  ->  ICLR",,,,25.771
+"ACL, ACM Multimedia, NeurIPS  ->  AAAI",,,,20.951
+"ACL, ACM Multimedia, NeurIPS  ->  ACL (Findings)",,,,44.692
+"ACL, ACM Multimedia, NeurIPS  ->  EMNLP",,,,35.111
+"ACL, ACM Multimedia, NeurIPS  ->  ICLR",,,,19.771
+"ACL, BIBM  ->  NeurIPS",,,,10.742
+"ACL, COLING  ->  ACL (Findings)",,,,40.627
+"ACL, COLING, EMNLP  ->  ACL (Findings)",,,,54.317
+"ACL, COLING, EMNLP  ->  EMNLP (Findings)",,,,51.374
+"ACL, COLING, EMNLP (Findings)  ->  ACL (Findings)",,,,53.423
+"ACL, COLING, EMNLP (Findings)  ->  ACL (Findings), EMNLP",,,,168.006
+"ACL, COLING, EMNLP (Findings)  ->  EMNLP",,,,45.056
+"ACL, COLING, EMNLP, EMNLP (Findings)  ->  ACL (Findings)",,,,60.353
+"ACL, COLING, ICLR  ->  ACL (Findings)",,,,55.754
+"ACL, COLING, NeurIPS  ->  ACL (Findings)",,,,50.385
+"ACL, COLING, NeurIPS  ->  EMNLP",,,,43.557
+"ACL, COLING, NeurIPS  ->  EMNLP (Findings)",,,,47.163
+"ACL, CVPR  ->  NeurIPS",,,,12.694
+"ACL, CVPR, EMNLP  ->  ACL (Findings)",,,,43.207
+"ACL, CVPR, EMNLP  ->  ICLR",,,,21.121
+"ACL, CVPR, EMNLP  ->  ICLR, NeurIPS",,,,48.604
+"ACL, CVPR, EMNLP  ->  ICML",,,,20.011
+"ACL, CVPR, EMNLP  ->  NeurIPS",,,,15.035
+"ACL, CVPR, EMNLP (Findings)  ->  AAAI",,,,17.525
+"ACL, CVPR, EMNLP (Findings)  ->  ACL (Findings)",,,,44.838
+"ACL, CVPR, EMNLP (Findings)  ->  EMNLP",,,,38.908
+"ACL, CVPR, EMNLP (Findings)  ->  ICLR",,,,20.83
+"ACL, CVPR, EMNLP (Findings)  ->  ICLR, NeurIPS",,,,50.135
+"ACL, CVPR, EMNLP (Findings)  ->  ICML",,,,19.854
+"ACL, CVPR, EMNLP (Findings)  ->  NeurIPS",,,,15.329
+"ACL, CVPR, EMNLP (Findings), ICLR  ->  NeurIPS",,,,18.064
+"ACL, CVPR, EMNLP (Findings), NeurIPS  ->  EMNLP",,,,41.288
+"ACL, CVPR, EMNLP (Findings), NeurIPS  ->  ICLR",,,,24.548
+"ACL, CVPR, EMNLP, EMNLP (Findings)  ->  NeurIPS",,,,16.267
+"ACL, CVPR, EMNLP, ICLR  ->  ICML",,,,25.648
+"ACL, CVPR, EMNLP, ICLR  ->  NeurIPS",,,,17.272
+"ACL, CVPR, EMNLP, ICML  ->  ICLR",,,,27.072
+"ACL, CVPR, EMNLP, ICML  ->  NeurIPS",,,,17.173
+"ACL, CVPR, EMNLP, NeurIPS  ->  ACL (Findings)",,,,45.397
+"ACL, CVPR, EMNLP, NeurIPS  ->  EMNLP (Findings)",,,,41.829
+"ACL, CVPR, EMNLP, NeurIPS  ->  ICLR",,,,24.263
+"ACL, CVPR, EMNLP, NeurIPS  ->  ICML",,,,22.856
+"ACL, CVPR, ICCV  ->  AAAI",,,,17.942
+"ACL, CVPR, ICCV  ->  ICLR",,,,22.314
+"ACL, CVPR, ICCV  ->  ICLR, NeurIPS",,,,50.965
+"ACL, CVPR, ICCV  ->  ICML",,,,20.062
+"ACL, CVPR, ICCV  ->  NeurIPS",,,,15.678
+"ACL, CVPR, ICCV, ICLR  ->  NeurIPS",,,,17.142
+"ACL, CVPR, ICCV, ICML  ->  NeurIPS",,,,17.736
+"ACL, CVPR, ICCV, NeurIPS  ->  ICLR",,,,24.397
+"ACL, CVPR, ICCV, NeurIPS  ->  ICML",,,,22.695
+"ACL, CVPR, ICLR  ->  ICML",,,,22.352
+"ACL, CVPR, ICLR  ->  ICML, NeurIPS",,,,52.326
+"ACL, CVPR, ICLR  ->  NeurIPS",,,,15.797
+"ACL, CVPR, ICLR, ICML  ->  ACL (Findings)",,,,39.824
+"ACL, CVPR, ICLR, ICML  ->  EMNLP",,,,32.813
+"ACL, CVPR, ICLR, ICML  ->  NeurIPS",,,,17.465
+"ACL, CVPR, ICLR, NeurIPS  ->  ICML",,,,24.712
+"ACL, CVPR, ICML  ->  ICLR",,,,25.269
+"ACL, CVPR, ICML  ->  ICLR, NeurIPS",,,,58.801
+"ACL, CVPR, ICML  ->  NeurIPS",,,,16.154
+"ACL, CVPR, ICML, NeurIPS  ->  AAAI",,,,18.14
+"ACL, CVPR, ICML, NeurIPS  ->  EMNLP",,,,32.561
+"ACL, CVPR, ICML, NeurIPS  ->  ICLR",,,,27.321
+"ACL, CVPR, NeurIPS  ->  ICLR",,,,21.595
+"ACL, CVPR, NeurIPS  ->  ICML",,,,19.532
+"ACL, EACL  ->  EMNLP",,,61.772,
+"ACL, ECCV  ->  NeurIPS",,,,12.332
+"ACL, EMNLP (Findings)  ->  EMNLP",,86.644,60.075,
+"ACL, EMNLP (Findings), ICCV  ->  NeurIPS",,,,15.487
+"ACL, EMNLP (Findings), ICLR  ->  ACL (Findings)",,,,48.465
+"ACL, EMNLP (Findings), ICLR  ->  EMNLP",,,,39.985
+"ACL, EMNLP (Findings), ICLR  ->  NeurIPS",,,,14.037
+"ACL, EMNLP (Findings), ICLR, ICML  ->  ACL (Findings)",,,,51.304
+"ACL, EMNLP (Findings), ICLR, ICML  ->  ACL (Findings), EMNLP",,,,156.294
+"ACL, EMNLP (Findings), ICLR, ICML  ->  ACL (Findings), NeurIPS",,,,167.138
+"ACL, EMNLP (Findings), ICLR, ICML  ->  EMNLP",,,,42.856
+"ACL, EMNLP (Findings), ICLR, ICML  ->  EMNLP, NeurIPS",,,,147.007
+"ACL, EMNLP (Findings), ICLR, ICML  ->  NeurIPS",,,,17.101
+"ACL, EMNLP (Findings), ICLR, ICML, NeurIPS  ->  ACL (Findings)",,,,51.915
+"ACL, EMNLP (Findings), ICLR, ICML, NeurIPS  ->  EMNLP",,,,41.663
+"ACL, EMNLP (Findings), ICLR, NAACL  ->  ACL (Findings)",,,,57.209
+"ACL, EMNLP (Findings), ICLR, NAACL  ->  ACL (Findings), EMNLP",,,,191.026
+"ACL, EMNLP (Findings), ICLR, NAACL  ->  EMNLP",,,,50.094
+"ACL, EMNLP (Findings), ICLR, NAACL  ->  NeurIPS",,,,14.934
+"ACL, EMNLP (Findings), ICLR, NeurIPS  ->  ACL (Findings)",,,,52.628
+"ACL, EMNLP (Findings), ICLR, NeurIPS  ->  EMNLP",,,,40.903
+"ACL, EMNLP (Findings), ICLR, NeurIPS  ->  ICML",,,,20.914
+"ACL, EMNLP (Findings), ICML  ->  ACL (Findings)",,,,46.251
+"ACL, EMNLP (Findings), ICML  ->  EMNLP",,,,39.289
+"ACL, EMNLP (Findings), ICML  ->  ICLR",,,,22.61
+"ACL, EMNLP (Findings), ICML  ->  ICLR, NeurIPS",,,,51.516
+"ACL, EMNLP (Findings), ICML  ->  NeurIPS",,,,15.3
+"ACL, EMNLP (Findings), ICML, NAACL  ->  EMNLP",,,,51.967
+"ACL, EMNLP (Findings), ICML, NeurIPS  ->  ACL (Findings)",,,,49.638
+"ACL, EMNLP (Findings), ICML, NeurIPS  ->  EMNLP",,,,40.024
+"ACL, EMNLP (Findings), ICML, NeurIPS  ->  ICLR",,,,25.271
+"ACL, EMNLP (Findings), KDD  ->  ACL (Findings)",,,,51.321
+"ACL, EMNLP (Findings), KDD  ->  NeurIPS",,,,13.803
+"ACL, EMNLP (Findings), LREC/COLING  ->  ACL (Findings)",,,,50.103
+"ACL, EMNLP (Findings), LREC/COLING  ->  EMNLP",,,,41.978
+"ACL, EMNLP (Findings), NAACL  ->  ACL (Findings)",,,,47.907
+"ACL, EMNLP (Findings), NAACL  ->  EMNLP",,,82.191,44.646
+"ACL, EMNLP (Findings), NAACL  ->  NeurIPS",,,,10.313
+"ACL, EMNLP (Findings), NAACL (Findings)  ->  ACL (Findings)",,,,55.591
+"ACL, EMNLP (Findings), NAACL (Findings)  ->  ACL (Findings), EMNLP",,,,170.311
+"ACL, EMNLP (Findings), NAACL (Findings)  ->  EMNLP",,,,47.115
+"ACL, EMNLP (Findings), NAACL (Findings)  ->  NAACL",,,,79.983
+"ACL, EMNLP (Findings), NAACL (Findings)  ->  NeurIPS",,,,10.884
+"ACL, EMNLP (Findings), NAACL (Findings), NeurIPS  ->  ACL (Findings)",,,,63.635
+"ACL, EMNLP (Findings), NAACL (Findings), NeurIPS  ->  EMNLP",,,,49.439
+"ACL, EMNLP (Findings), NAACL, NAACL (Findings)  ->  ACL (Findings)",,,,61.647
+"ACL, EMNLP (Findings), NAACL, NAACL (Findings)  ->  EMNLP",,,,52.379
+"ACL, EMNLP (Findings), NAACL, NeurIPS  ->  ACL (Findings)",,,,58.587
+"ACL, EMNLP (Findings), NAACL, NeurIPS  ->  ACL (Findings), EMNLP",,,,188.765
+"ACL, EMNLP (Findings), NAACL, NeurIPS  ->  EMNLP",,,,49.362
+"ACL, EMNLP (Findings), NAACL, NeurIPS  ->  ICLR",,,,22.197
+"ACL, EMNLP (Findings), NeurIPS  ->  ACL (Findings)",,,,47.119
+"ACL, EMNLP (Findings), NeurIPS  ->  EMNLP",,,78.053,38.346
+"ACL, EMNLP (Findings), NeurIPS  ->  ICLR",,,,19.151
+"ACL, EMNLP, EMNLP (Findings)  ->  ACL (Findings)",,,94.025,48.036
+"ACL, EMNLP, EMNLP (Findings)  ->  NeurIPS",,,,10.362
+"ACL, EMNLP, EMNLP (Findings), ICLR  ->  ACL (Findings)",,,,57.051
+"ACL, EMNLP, EMNLP (Findings), ICLR  ->  ACL (Findings), NeurIPS",,,,162.61
+"ACL, EMNLP, EMNLP (Findings), ICLR  ->  NeurIPS",,,,14.36
+"ACL, EMNLP, EMNLP (Findings), ICLR, ICML  ->  ACL (Findings)",,,,59.027
+"ACL, EMNLP, EMNLP (Findings), ICLR, ICML  ->  NeurIPS",,,,16.625
+"ACL, EMNLP, EMNLP (Findings), ICLR, NAACL  ->  ACL (Findings)",,,,61.72
+"ACL, EMNLP, EMNLP (Findings), ICLR, NeurIPS  ->  ACL (Findings)",,,,60.151
+"ACL, EMNLP, EMNLP (Findings), ICLR, NeurIPS  ->  ICML",,,,21.302
+"ACL, EMNLP, EMNLP (Findings), ICML  ->  ACL (Findings)",,,,54.644
+"ACL, EMNLP, EMNLP (Findings), ICML  ->  ACL (Findings), ICLR",,,,221.468
+"ACL, EMNLP, EMNLP (Findings), ICML  ->  ACL (Findings), NeurIPS",,,,164.402
+"ACL, EMNLP, EMNLP (Findings), ICML  ->  ICLR",,,,24.663
+"ACL, EMNLP, EMNLP (Findings), ICML  ->  ICLR, NeurIPS",,,,54.629
+"ACL, EMNLP, EMNLP (Findings), ICML  ->  NeurIPS",,,,15.586
+"ACL, EMNLP, EMNLP (Findings), ICML, NeurIPS  ->  ACL (Findings)",,,,56.029
+"ACL, EMNLP, EMNLP (Findings), ICML, NeurIPS  ->  ICLR",,,,26.307
+"ACL, EMNLP, EMNLP (Findings), NAACL  ->  ACL (Findings)",,,,56.103
+"ACL, EMNLP, EMNLP (Findings), NAACL  ->  NeurIPS",,,,11.402
+"ACL, EMNLP, EMNLP (Findings), NAACL (Findings)  ->  ACL (Findings)",,,,58.507
+"ACL, EMNLP, EMNLP (Findings), NAACL (Findings)  ->  NAACL",,,,88.919
+"ACL, EMNLP, EMNLP (Findings), NAACL (Findings)  ->  NeurIPS",,,,11.421
+"ACL, EMNLP, EMNLP (Findings), NAACL, NeurIPS  ->  ACL (Findings)",,,,61.894
+"ACL, EMNLP, EMNLP (Findings), NeurIPS  ->  ACL (Findings)",,,,53.943
+"ACL, EMNLP, EMNLP (Findings), NeurIPS  ->  ICLR",,,,20.428
+"ACL, EMNLP, ICASSP  ->  AAAI",,,,17.703
+"ACL, EMNLP, ICASSP  ->  ACL (Findings)",,,,45.354
+"ACL, EMNLP, ICASSP  ->  NeurIPS",,,,11.629
+"ACL, EMNLP, ICCV  ->  ICLR",,,,21.096
+"ACL, EMNLP, ICCV  ->  NeurIPS",,,,15.136
+"ACL, EMNLP, ICLR  ->  ACL (Findings)",,,,45.754
+"ACL, EMNLP, ICLR  ->  NeurIPS",,,,13.623
+"ACL, EMNLP, ICLR, ICML  ->  ACL (Findings)",,,,47.717
+"ACL, EMNLP, ICLR, ICML  ->  EMNLP (Findings)",,,,40.697
+"ACL, EMNLP, ICLR, ICML  ->  NeurIPS",,,,16.434
+"ACL, EMNLP, ICLR, ICML, NeurIPS  ->  ACL (Findings)",,,,48.657
+"ACL, EMNLP, ICLR, ICML, NeurIPS  ->  EMNLP (Findings)",,,,41.169
+"ACL, EMNLP, ICLR, NAACL  ->  ACL (Findings)",,,,55.577
+"ACL, EMNLP, ICLR, NAACL  ->  ACL (Findings), EMNLP (Findings)",,,,190.437
+"ACL, EMNLP, ICLR, NAACL  ->  ACL (Findings), NeurIPS",,,,157.958
+"ACL, EMNLP, ICLR, NAACL  ->  EMNLP (Findings)",,,,50.991
+"ACL, EMNLP, ICLR, NAACL  ->  ICML",,,,19.195
+"ACL, EMNLP, ICLR, NAACL  ->  NeurIPS",,,,14.196
+"ACL, EMNLP, ICLR, NAACL (Findings)  ->  ACL (Findings)",,,,60.612
+"ACL, EMNLP, ICLR, NAACL, NeurIPS  ->  ACL (Findings)",,,,59.105
+"ACL, EMNLP, ICLR, NeurIPS  ->  ACL (Findings)",,,,48.883
+"ACL, EMNLP, ICLR, NeurIPS  ->  EMNLP (Findings)",,,,41.458
+"ACL, EMNLP, ICLR, NeurIPS  ->  ICML",,,,21.452
+"ACL, EMNLP, ICML  ->  ACL (Findings)",,,,43.376
+"ACL, EMNLP, ICML  ->  ICLR",,,,23.355
+"ACL, EMNLP, ICML  ->  ICLR, NeurIPS",,,,51.14
+"ACL, EMNLP, ICML  ->  NeurIPS",,,,14.723
+"ACL, EMNLP, ICML, NAACL  ->  ACL (Findings)",,,,55.479
+"ACL, EMNLP, ICML, NAACL  ->  EMNLP (Findings)",,,,52.987
+"ACL, EMNLP, ICML, NAACL  ->  ICLR",,,,25.343
+"ACL, EMNLP, ICML, NAACL  ->  NeurIPS",,,,15.062
+"ACL, EMNLP, ICML, NeurIPS  ->  ACL (Findings)",,,,46.445
+"ACL, EMNLP, ICML, NeurIPS  ->  EMNLP (Findings)",,,,40.798
+"ACL, EMNLP, ICML, NeurIPS  ->  ICLR",,,,26.069
+"ACL, EMNLP, KDD  ->  ACL (Findings)",,,,48.688
+"ACL, EMNLP, KDD  ->  ICLR",,,,21.663
+"ACL, EMNLP, KDD  ->  NeurIPS",,,,13.519
+"ACL, EMNLP, LREC/COLING  ->  ACL (Findings)",,,,49.596
+"ACL, EMNLP, LREC/COLING  ->  EMNLP (Findings)",,,,43.623
+"ACL, EMNLP, NAACL  ->  ACL (Findings)",,,,47.305
+"ACL, EMNLP, NAACL  ->  EMNLP (Findings)",,,75.631,45.997
+"ACL, EMNLP, NAACL (Findings)  ->  ACL (Findings)",,,,51.754
+"ACL, EMNLP, NAACL (Findings)  ->  EMNLP (Findings)",,,,47.193
+"ACL, EMNLP, NAACL (Findings)  ->  NeurIPS",,,,10.395
+"ACL, EMNLP, NAACL (Findings), NeurIPS  ->  ACL (Findings)",,,,57.865
+"ACL, EMNLP, NAACL (Findings), NeurIPS  ->  EMNLP (Findings)",,,,51.85
+"ACL, EMNLP, NAACL, NAACL (Findings)  ->  ACL (Findings)",,,,59.336
+"ACL, EMNLP, NAACL, NAACL (Findings)  ->  EMNLP (Findings)",,,,58.019
+"ACL, EMNLP, NAACL, NeurIPS  ->  ACL (Findings)",,,,56.173
+"ACL, EMNLP, NAACL, NeurIPS  ->  ACL (Findings), EMNLP (Findings)",,,,198.525
+"ACL, EMNLP, NAACL, NeurIPS  ->  EMNLP (Findings)",,,,53.008
+"ACL, EMNLP, NAACL, NeurIPS  ->  ICLR",,,,22.258
+"ACL, EMNLP, NeurIPS  ->  ACL (Findings)",,,,43.181
+"ACL, EMNLP, NeurIPS  ->  EMNLP (Findings)",,,80.623,
+"ACL, EMNLP, NeurIPS  ->  ICLR",,,,18.481
+"ACL, ICASSP, ICLR  ->  AAAI",,,,18.798
+"ACL, ICASSP, ICLR  ->  NeurIPS",,,,13.723
+"ACL, ICASSP, ICML  ->  NeurIPS",,,,15.0
+"ACL, ICASSP, NeurIPS  ->  AAAI",,,,19.189
+"ACL, ICCV  ->  ICLR",,,,17.807
+"ACL, ICCV  ->  NeurIPS",,,,12.493
+"ACL, ICCV, ICLR  ->  AAAI",,,,17.417
+"ACL, ICCV, ICLR  ->  CVPR",,,,22.48
+"ACL, ICCV, ICLR  ->  CVPR, NeurIPS",,,,66.192
+"ACL, ICCV, ICLR  ->  ICML",,,,20.548
+"ACL, ICCV, ICLR  ->  NeurIPS",,,,15.343
+"ACL, ICCV, ICLR, ICML  ->  NeurIPS",,,,17.727
+"ACL, ICCV, ICLR, NeurIPS  ->  CVPR",,,,25.117
+"ACL, ICCV, ICLR, NeurIPS  ->  ICML",,,,23.742
+"ACL, ICCV, ICML  ->  AAAI",,,,18.759
+"ACL, ICCV, ICML  ->  CVPR",,,,24.202
+"ACL, ICCV, ICML  ->  CVPR, NeurIPS",,,,73.733
+"ACL, ICCV, ICML  ->  ICLR",,,,24.606
+"ACL, ICCV, ICML  ->  ICLR, NeurIPS",,,,58.116
+"ACL, ICCV, ICML  ->  NeurIPS",,,,16.433
+"ACL, ICCV, ICML, NeurIPS  ->  CVPR",,,,26.121
+"ACL, ICCV, ICML, NeurIPS  ->  ICLR",,,,26.543
+"ACL, ICCV, NeurIPS  ->  AAAI",,,,18.472
+"ACL, ICCV, NeurIPS  ->  CVPR",,,,22.513
+"ACL, ICCV, NeurIPS  ->  ICLR",,,,21.868
+"ACL, ICCV, NeurIPS  ->  ICML",,,,19.56
+"ACL, ICLR  ->  NeurIPS",,,19.966,11.725
+"ACL, ICLR, ICML  ->  NeurIPS",,,,15.456
+"ACL, ICLR, ICML, NAACL  ->  EMNLP",,,,47.219
+"ACL, ICLR, ICML, NAACL  ->  NeurIPS",,,,16.201
+"ACL, ICLR, ICML, NeurIPS  ->  EMNLP",,,,33.327
+"ACL, ICLR, IJCAI  ->  AAAI",,,,23.266
+"ACL, ICLR, IJCAI  ->  NeurIPS",,,,16.101
+"ACL, ICLR, KDD  ->  ACL (Findings)",,,,44.167
+"ACL, ICLR, KDD  ->  EMNLP",,,,36.967
+"ACL, ICLR, KDD  ->  ICML",,,,20.726
+"ACL, ICLR, KDD  ->  NeurIPS",,,,14.956
+"ACL, ICLR, NAACL  ->  ACL (Findings)",,,,46.454
+"ACL, ICLR, NAACL  ->  EMNLP",,,,40.271
+"ACL, ICLR, NAACL  ->  EMNLP (Findings)",,,,40.992
+"ACL, ICLR, NAACL  ->  NeurIPS",,,,13.529
+"ACL, ICLR, NAACL (Findings)  ->  ACL (Findings)",,,,51.137
+"ACL, ICLR, NAACL (Findings)  ->  EMNLP",,,,39.939
+"ACL, ICLR, NAACL (Findings)  ->  EMNLP (Findings)",,,,42.62
+"ACL, ICLR, NAACL (Findings)  ->  NeurIPS",,,,13.78
+"ACL, ICLR, NAACL (Findings), NeurIPS  ->  ACL (Findings)",,,,54.089
+"ACL, ICLR, NAACL, NeurIPS  ->  ACL (Findings)",,,,50.793
+"ACL, ICLR, NAACL, NeurIPS  ->  EMNLP",,,,42.255
+"ACL, ICLR, NAACL, NeurIPS  ->  EMNLP (Findings)",,,,45.25
+"ACL, ICLR, NAACL, NeurIPS  ->  ICML",,,,19.603
+"ACL, ICLR, NeurIPS  ->  ICML",,,,19.477
+"ACL, ICME  ->  AAAI",,,,17.335
+"ACL, ICME  ->  NeurIPS",,,,11.074
+"ACL, ICML  ->  ICLR",,,,19.583
+"ACL, ICML  ->  NeurIPS",,,20.72,12.89
+"ACL, ICML, IJCAI  ->  NeurIPS",,,,16.297
+"ACL, ICML, KDD  ->  ICLR",,,,22.743
+"ACL, ICML, KDD  ->  NeurIPS",,,,16.177
+"ACL, ICML, NAACL  ->  ACL (Findings)",,,,50.202
+"ACL, ICML, NAACL  ->  EMNLP",,,,44.295
+"ACL, ICML, NAACL  ->  EMNLP (Findings)",,,,45.164
+"ACL, ICML, NAACL  ->  EMNLP, NeurIPS",,,,137.655
+"ACL, ICML, NAACL  ->  ICLR",,,,23.773
+"ACL, ICML, NAACL  ->  ICLR, NeurIPS",,,,51.316
+"ACL, ICML, NAACL  ->  NeurIPS",,,,14.719
+"ACL, ICML, NAACL (Findings)  ->  NeurIPS",,,,14.867
+"ACL, ICML, NAACL, NeurIPS  ->  ACL (Findings)",,,,54.512
+"ACL, ICML, NAACL, NeurIPS  ->  EMNLP",,,,45.327
+"ACL, ICML, NAACL, NeurIPS  ->  ICLR",,,,26.167
+"ACL, ICML, NeurIPS  ->  ICLR",,,,23.481
+"ACL, IJCAI  ->  AAAI",,38.795,,18.448
+"ACL, IJCAI  ->  NeurIPS",,,,11.655
+"ACL, IJCAI, NeurIPS  ->  AAAI",,,,22.833
+"ACL, IJCAI, NeurIPS  ->  ICLR",,,,18.844
+"ACL, IROS  ->  NeurIPS",,,,10.906
+"ACL, KDD  ->  NeurIPS",,,,11.137
+"ACL, KDD, NeurIPS  ->  AAAI",,,,18.756
+"ACL, KDD, NeurIPS  ->  ACL (Findings)",,,,42.597
+"ACL, KDD, NeurIPS  ->  ICLR",,,,19.803
+"ACL, KDD, NeurIPS  ->  ICML",,,,19.521
+"ACL, NAACL  ->  EMNLP",,97.726,62.766,34.133
+"ACL, NAACL (Findings)  ->  ACL (Findings)",,,,39.835
+"ACL, NAACL (Findings)  ->  EMNLP",,,,33.904
+"ACL, NAACL (Findings), NeurIPS  ->  ACL (Findings)",,,,49.888
+"ACL, NAACL (Findings), NeurIPS  ->  EMNLP",,,,40.658
+"ACL, NAACL (Findings), NeurIPS  ->  EMNLP (Findings)",,,,42.641
+"ACL, NAACL (Findings), NeurIPS  ->  ICLR",,,,21.545
+"ACL, NAACL, NAACL (Findings)  ->  ACL (Findings)",,,,53.447
+"ACL, NAACL, NAACL (Findings)  ->  ACL (Findings), EMNLP",,,,168.058
+"ACL, NAACL, NAACL (Findings)  ->  ACL (Findings), EMNLP (Findings)",,,,189.419
+"ACL, NAACL, NAACL (Findings)  ->  EMNLP",,,,45.842
+"ACL, NAACL, NAACL (Findings)  ->  EMNLP (Findings)",,,,50.779
+"ACL, NAACL, NAACL (Findings)  ->  EMNLP, EMNLP (Findings)",,,,177.837
+"ACL, NAACL, NAACL (Findings)  ->  ICLR",,,,18.285
+"ACL, NAACL, NAACL (Findings)  ->  NeurIPS",,,,10.92
+"ACL, NAACL, NeurIPS  ->  ACL (Findings)",,,,46.928
+"ACL, NAACL, NeurIPS  ->  EMNLP",,,,40.258
+"ACL, NAACL, NeurIPS  ->  EMNLP (Findings)",,,,43.231
+"ACL, NAACL, NeurIPS  ->  ICLR",,,,21.206
+"ACL, WWW  ->  NeurIPS",,,,10.375
+"ACM Multimedia, CVPR, ECCV  ->  AAAI",,,,20.16
+"ACM Multimedia, CVPR, ECCV  ->  NeurIPS",,,,12.35
+"ACM Multimedia, CVPR, ECCV, NeurIPS  ->  AAAI",,,,23.533
+"ACM Multimedia, CVPR, EMNLP  ->  AAAI",,,,20.708
+"ACM Multimedia, CVPR, EMNLP  ->  NeurIPS",,,,14.92
+"ACM Multimedia, CVPR, EMNLP (Findings)  ->  NeurIPS",,,,15.161
+"ACM Multimedia, CVPR, ICASSP  ->  AAAI",,,,22.643
+"ACM Multimedia, CVPR, ICASSP  ->  NeurIPS",,,,12.041
+"ACM Multimedia, CVPR, ICASSP, ICLR  ->  NeurIPS",,,,17.002
+"ACM Multimedia, CVPR, ICASSP, NeurIPS  ->  AAAI",,,,25.178
+"ACM Multimedia, CVPR, ICASSP, NeurIPS  ->  ICLR",,,,18.1
+"ACM Multimedia, CVPR, ICCV  ->  AAAI",,,,19.982
+"ACM Multimedia, CVPR, ICCV  ->  NeurIPS",,,,12.337
+"ACM Multimedia, CVPR, ICCV, ICLR  ->  AAAI",,,,22.41
+"ACM Multimedia, CVPR, ICCV, ICLR  ->  NeurIPS",,,,16.325
+"ACM Multimedia, CVPR, ICCV, ICML  ->  AAAI",,,,24.62
+"ACM Multimedia, CVPR, ICCV, ICML  ->  NeurIPS",,,,15.698
+"ACM Multimedia, CVPR, ICCV, NeurIPS  ->  AAAI",,,,22.283
+"ACM Multimedia, CVPR, ICCV, NeurIPS  ->  ICLR",,,,18.675
+"ACM Multimedia, CVPR, ICLR  ->  AAAI",,,,21.558
+"ACM Multimedia, CVPR, ICLR  ->  AAAI, NeurIPS",,,,70.945
+"ACM Multimedia, CVPR, ICLR  ->  ICML",,,,19.737
+"ACM Multimedia, CVPR, ICLR  ->  NeurIPS",,,,15.381
+"ACM Multimedia, CVPR, ICLR, ICML  ->  AAAI",,,,24.366
+"ACM Multimedia, CVPR, ICLR, ICML  ->  AAAI, NeurIPS",,,,85.636
+"ACM Multimedia, CVPR, ICLR, ICML  ->  NeurIPS",,,,16.926
+"ACM Multimedia, CVPR, ICLR, ICML, NeurIPS  ->  AAAI",,,,25.048
+"ACM Multimedia, CVPR, ICLR, NeurIPS  ->  AAAI",,,,22.834
+"ACM Multimedia, CVPR, ICLR, NeurIPS  ->  ICML",,,,21.719
+"ACM Multimedia, CVPR, ICME  ->  AAAI",,,,22.841
+"ACM Multimedia, CVPR, ICME  ->  NeurIPS",,,,11.633
+"ACM Multimedia, CVPR, ICME, NeurIPS  ->  AAAI",,,,25.91
+"ACM Multimedia, CVPR, ICML  ->  AAAI",,,,23.71
+"ACM Multimedia, CVPR, ICML  ->  AAAI, NeurIPS",,,,73.913
+"ACM Multimedia, CVPR, ICML  ->  ICLR",,,,19.032
+"ACM Multimedia, CVPR, ICML  ->  NeurIPS",,,,14.884
+"ACM Multimedia, CVPR, ICML, IJCAI  ->  AAAI",,,,28.381
+"ACM Multimedia, CVPR, ICML, NeurIPS  ->  AAAI",,,,24.585
+"ACM Multimedia, CVPR, ICML, NeurIPS  ->  ICLR",,,,21.643
+"ACM Multimedia, CVPR, IJCAI  ->  AAAI",,,,24.722
+"ACM Multimedia, CVPR, IJCAI  ->  AAAI, NeurIPS",,,,72.995
+"ACM Multimedia, CVPR, IJCAI  ->  NeurIPS",,,,13.541
+"ACM Multimedia, CVPR, IJCAI, NeurIPS  ->  AAAI",,,,26.688
+"ACM Multimedia, CVPR, NeurIPS  ->  AAAI",,,29.89,20.995
+"ACM Multimedia, ECCV  ->  CVPR",,49.028,31.705,21.198
+"ACM Multimedia, ECCV, ICLR  ->  CVPR",,,,28.331
+"ACM Multimedia, ECCV, ICLR  ->  NeurIPS",,,,15.195
+"ACM Multimedia, ECCV, ICML  ->  CVPR",,,,27.969
+"ACM Multimedia, ECCV, ICML  ->  NeurIPS",,,,15.233
+"ACM Multimedia, ECCV, NeurIPS  ->  AAAI",,,,21.666
+"ACM Multimedia, ECCV, NeurIPS  ->  CVPR",,,,26.481
+"ACM Multimedia, EMNLP  ->  NeurIPS",,,,10.917
+"ACM Multimedia, EMNLP (Findings)  ->  NeurIPS",,,,11.284
+"ACM Multimedia, EMNLP (Findings), ICLR  ->  AAAI",,,,21.646
+"ACM Multimedia, EMNLP (Findings), ICLR  ->  NeurIPS",,,,16.547
+"ACM Multimedia, EMNLP (Findings), ICML  ->  AAAI",,,,23.271
+"ACM Multimedia, EMNLP (Findings), ICML  ->  NeurIPS",,,,16.234
+"ACM Multimedia, EMNLP (Findings), NeurIPS  ->  AAAI",,,,21.217
+"ACM Multimedia, EMNLP (Findings), NeurIPS  ->  ACL",,,,36.074
+"ACM Multimedia, EMNLP (Findings), NeurIPS  ->  ACL (Findings)",,,,43.434
+"ACM Multimedia, EMNLP (Findings), NeurIPS  ->  EMNLP",,,,33.873
+"ACM Multimedia, EMNLP (Findings), NeurIPS  ->  ICLR",,,,18.647
+"ACM Multimedia, EMNLP, EMNLP (Findings)  ->  AAAI",,,,19.721
+"ACM Multimedia, EMNLP, EMNLP (Findings)  ->  ACL",,,,41.666
+"ACM Multimedia, EMNLP, EMNLP (Findings)  ->  ACL (Findings)",,,,48.507
+"ACM Multimedia, EMNLP, EMNLP (Findings)  ->  NeurIPS",,,,13.464
+"ACM Multimedia, EMNLP, ICCV  ->  NeurIPS",,,,15.296
+"ACM Multimedia, EMNLP, ICLR  ->  AAAI",,,,20.125
+"ACM Multimedia, EMNLP, ICLR  ->  ACL",,,,39.724
+"ACM Multimedia, EMNLP, ICLR  ->  ACL (Findings)",,,,41.844
+"ACM Multimedia, EMNLP, ICLR  ->  ACL, NeurIPS",,,,136.628
+"ACM Multimedia, EMNLP, ICLR  ->  ICML",,,,21.975
+"ACM Multimedia, EMNLP, ICLR  ->  NeurIPS",,,,15.606
+"ACM Multimedia, EMNLP, ICLR, NeurIPS  ->  ACL",,,,43.674
+"ACM Multimedia, EMNLP, ICML  ->  AAAI",,,,21.042
+"ACM Multimedia, EMNLP, ICML  ->  ACL",,,,38.652
+"ACM Multimedia, EMNLP, ICML  ->  ICLR",,,,23.857
+"ACM Multimedia, EMNLP, ICML  ->  NeurIPS",,,,15.907
+"ACM Multimedia, EMNLP, NeurIPS  ->  AAAI",,,,20.764
+"ACM Multimedia, EMNLP, NeurIPS  ->  ACL",,,,37.324
+"ACM Multimedia, EMNLP, NeurIPS  ->  ACL (Findings)",,,,40.137
+"ACM Multimedia, EMNLP, NeurIPS  ->  ICLR",,,,18.522
+"ACM Multimedia, ICASSP, ICCV  ->  AAAI",,,,21.875
+"ACM Multimedia, ICASSP, ICCV  ->  CVPR",,,,23.154
+"ACM Multimedia, ICASSP, ICCV  ->  NeurIPS",,,,11.679
+"ACM Multimedia, ICASSP, ICLR  ->  AAAI",,,,21.762
+"ACM Multimedia, ICASSP, ICLR  ->  CVPR",,,,21.637
+"ACM Multimedia, ICASSP, ICLR  ->  NeurIPS",,,,15.061
+"ACM Multimedia, ICASSP, ICLR, NeurIPS  ->  AAAI",,,,23.016
+"ACM Multimedia, ICASSP, ICLR, NeurIPS  ->  CVPR",,,,24.426
+"ACM Multimedia, ICASSP, ICME  ->  AAAI",,,,18.655
+"ACM Multimedia, ICASSP, ICML  ->  AAAI",,,,24.228
+"ACM Multimedia, ICASSP, ICML  ->  AAAI, NeurIPS",,,,74.359
+"ACM Multimedia, ICASSP, ICML  ->  CVPR",,,,21.054
+"ACM Multimedia, ICASSP, ICML  ->  ICLR",,,,18.092
+"ACM Multimedia, ICASSP, ICML  ->  NeurIPS",,,,13.631
+"ACM Multimedia, ICASSP, ICML, NeurIPS  ->  AAAI",,,,27.006
+"ACM Multimedia, ICASSP, IJCAI  ->  AAAI",,,,24.522
+"ACM Multimedia, ICASSP, IJCAI  ->  NeurIPS",,,,11.188
+"ACM Multimedia, ICASSP, NeurIPS  ->  AAAI",,,,21.835
+"ACM Multimedia, ICASSP, NeurIPS  ->  CVPR",,,,19.81
+"ACM Multimedia, ICCV  ->  CVPR",,,28.534,19.825
+"ACM Multimedia, ICCV, ICLR  ->  AAAI",,,,20.865
+"ACM Multimedia, ICCV, ICLR  ->  CVPR",,,,24.869
+"ACM Multimedia, ICCV, ICLR  ->  CVPR, NeurIPS",,,,69.733
+"ACM Multimedia, ICCV, ICLR  ->  NeurIPS",,,,14.897
+"ACM Multimedia, ICCV, ICLR, ICML  ->  NeurIPS",,,,17.475
+"ACM Multimedia, ICCV, ICLR, NeurIPS  ->  AAAI",,,,22.602
+"ACM Multimedia, ICCV, ICLR, NeurIPS  ->  CVPR",,,,27.251
+"ACM Multimedia, ICCV, ICLR, NeurIPS  ->  ICML",,,,20.22
+"ACM Multimedia, ICCV, ICME  ->  AAAI",,,,23.056
+"ACM Multimedia, ICCV, ICME  ->  CVPR",,,,23.85
+"ACM Multimedia, ICCV, ICML  ->  AAAI",,,,22.779
+"ACM Multimedia, ICCV, ICML  ->  AAAI, CVPR",,,,105.272
+"ACM Multimedia, ICCV, ICML  ->  AAAI, NeurIPS",,,,73.674
+"ACM Multimedia, ICCV, ICML  ->  CVPR",,,,26.59
+"ACM Multimedia, ICCV, ICML  ->  CVPR, NeurIPS",,,,71.697
+"ACM Multimedia, ICCV, ICML  ->  ICLR",,,,19.005
+"ACM Multimedia, ICCV, ICML  ->  NeurIPS",,,,15.038
+"ACM Multimedia, ICCV, ICML, NeurIPS  ->  AAAI",,,,24.254
+"ACM Multimedia, ICCV, ICML, NeurIPS  ->  CVPR",,,,27.757
+"ACM Multimedia, ICCV, ICML, NeurIPS  ->  ICLR",,,,22.085
+"ACM Multimedia, ICCV, IJCAI  ->  AAAI",,,,24.567
+"ACM Multimedia, ICCV, IJCAI  ->  CVPR",,,,24.438
+"ACM Multimedia, ICCV, IJCAI  ->  NeurIPS",,,,12.537
+"ACM Multimedia, ICCV, NeurIPS  ->  AAAI",,,31.041,20.723
+"ACM Multimedia, ICCV, NeurIPS  ->  CVPR",,,38.633,24.73
+"ACM Multimedia, ICLR  ->  AAAI",,,,17.54
+"ACM Multimedia, ICLR  ->  CVPR",,,31.95,
+"ACM Multimedia, ICLR  ->  NeurIPS",,,20.797,12.87
+"ACM Multimedia, ICLR, ICME  ->  NeurIPS",,,,15.001
+"ACM Multimedia, ICLR, ICML  ->  AAAI",,,,21.556
+"ACM Multimedia, ICLR, ICML  ->  AAAI, NeurIPS",,,,74.058
+"ACM Multimedia, ICLR, ICML  ->  CVPR",,,,22.464
+"ACM Multimedia, ICLR, ICML  ->  NeurIPS",,,,15.794
+"ACM Multimedia, ICLR, ICML, NeurIPS  ->  AAAI",,,,23.213
+"ACM Multimedia, ICLR, ICML, NeurIPS  ->  CVPR",,,,24.074
+"ACM Multimedia, ICLR, IJCAI  ->  AAAI",,,,26.284
+"ACM Multimedia, ICLR, IJCAI  ->  AAAI, NeurIPS",,,,90.81
+"ACM Multimedia, ICLR, IJCAI  ->  CVPR",,,,22.873
+"ACM Multimedia, ICLR, IJCAI  ->  ICML",,,,22.924
+"ACM Multimedia, ICLR, IJCAI  ->  NeurIPS",,,,15.775
+"ACM Multimedia, ICLR, IJCAI, NeurIPS  ->  AAAI",,,,28.499
+"ACM Multimedia, ICLR, NeurIPS  ->  AAAI",,,,20.495
+"ACM Multimedia, ICLR, NeurIPS  ->  CVPR",,,,22.027
+"ACM Multimedia, ICLR, NeurIPS  ->  ICML",,,,19.873
+"ACM Multimedia, ICME, IJCAI  ->  AAAI",,,,24.452
+"ACM Multimedia, ICME, NeurIPS  ->  AAAI",,,,23.954
+"ACM Multimedia, ICME, NeurIPS  ->  CVPR",,,,23.589
+"ACM Multimedia, ICML  ->  AAAI",,,,18.86
+"ACM Multimedia, ICML  ->  NeurIPS",,,,12.435
+"ACM Multimedia, ICML, IJCAI  ->  AAAI",,,,26.003
+"ACM Multimedia, ICML, IJCAI  ->  AAAI, NeurIPS",,,,80.724
+"ACM Multimedia, ICML, IJCAI  ->  CVPR",,,,20.957
+"ACM Multimedia, ICML, IJCAI  ->  NeurIPS",,,,14.762
+"ACM Multimedia, ICML, IJCAI, NeurIPS  ->  AAAI",,,,27.071
+"ACM Multimedia, ICML, NeurIPS  ->  AAAI",,,,21.979
+"ACM Multimedia, ICML, NeurIPS  ->  CVPR",,,,21.387
+"ACM Multimedia, ICML, NeurIPS  ->  ICLR",,,,19.228
+"ACM Multimedia, IJCAI  ->  AAAI",,39.702,,19.992
+"ACM Multimedia, IJCAI, NeurIPS  ->  AAAI",,,,24.103
+"ACM Multimedia, IJCAI, NeurIPS  ->  CVPR",,,,19.96
+"ACM Multimedia, IJCNN, NeurIPS  ->  AAAI",,,,21.915
+"ACM Multimedia, INTERSPEECH  ->  ICASSP",,,,24.934
+"ACM Multimedia, KDD  ->  AAAI",,,,18.255
+"ACM Multimedia, KDD  ->  NeurIPS",,,,10.939
+"ACM Multimedia, KDD, NeurIPS  ->  AAAI",,,,23.056
+"ACM Multimedia, NAACL  ->  NeurIPS",,,,12.263
+"ACM Multimedia, NeurIPS  ->  CVPR",,,29.639,
+"ACM Multimedia, SIGIR  ->  AAAI",,,,18.242
+"ACM Multimedia, WWW  ->  AAAI",,,,19.796
+"ACM Multimedia, WWW  ->  NeurIPS",,,,10.585
+"AISTATS, ICLR  ->  ICML",,,41.58,21.978
+"AISTATS, ICLR  ->  NeurIPS",,53.098,25.206,12.598
+"AISTATS, ICLR, ICML  ->  NeurIPS",,,31.464,14.332
+"AISTATS, ICLR, NeurIPS  ->  ICML",,,51.904,25.003
+"AISTATS, ICML  ->  NeurIPS",117.877,48.236,23.24,11.799
+"AISTATS, ICML, NeurIPS  ->  ICLR",,,,18.696
+ASRU  ->  INTERSPEECH,73.227,,,
+"ASRU, ICASSP  ->  INTERSPEECH",105.29,,73.802,75.557
+"ASRU, INTERSPEECH  ->  ICASSP",50.245,,36.224,23.165
+"BIBM, EMNLP  ->  NeurIPS",,,,10.51
+"BIBM, ICCV  ->  NeurIPS",,,,10.855
+"BIBM, ICLR  ->  NeurIPS",,,,11.942
+"BIBM, ICML  ->  NeurIPS",,,,11.335
+"BMVC, ECCV  ->  CVPR",,50.54,,
+"BMVC, ICCV  ->  CVPR",,,27.644,
+"BMVC, NeurIPS  ->  CVPR",,,33.268,20.326
+"CHI Extended Abstracts, Conference on Designing Interactive Systems  ->  CHI",,,,53.684
+"CIKM, CVPR  ->  NeurIPS",,,,11.968
+"CIKM, ICLR  ->  NeurIPS",,,,12.279
+"CIKM, ICLR, ICML  ->  NeurIPS",,,,15.927
+"CIKM, ICLR, NeurIPS  ->  ICML",,,,20.533
+"CIKM, ICML  ->  NeurIPS",,,,12.295
+"CIKM, ICML, NeurIPS  ->  AAAI",,,,18.146
+"CIKM, ICML, NeurIPS  ->  ICLR",,,,20.165
+"CIKM, IJCAI  ->  AAAI",,,,17.451
+CLEF  ->  CLEF (Working Notes),357.765,477.903,372.674,332.187
+"CLEF  ->  CLEF (Working Notes), ECIR",,,1672.832,1683.176
+CLEF  ->  ECIR,,,484.262,422.066
+"CLEF (Working Notes), ECIR  ->  CLEF",,,1672.832,1683.176
+"CLEF, CLEF (Working Notes)  ->  ECIR",,,594.634,460.808
+"CLEF, ECIR  ->  CLEF (Working Notes)",,,457.613,362.679
+"COLING, EMNLP  ->  ACL",,,,35.863
+"COLING, EMNLP (Findings)  ->  ACL",,,,35.399
+"COLING, EMNLP (Findings)  ->  ACL (Findings)",,,,41.073
+"COLING, EMNLP (Findings)  ->  EMNLP",,,,33.937
+"COLING, EMNLP (Findings), NeurIPS  ->  ACL",,,,43.935
+"COLING, EMNLP (Findings), NeurIPS  ->  ACL (Findings)",,,,54.794
+"COLING, EMNLP (Findings), NeurIPS  ->  EMNLP",,,,43.461
+"COLING, EMNLP, EMNLP (Findings)  ->  ACL",,,,46.997
+"COLING, EMNLP, EMNLP (Findings)  ->  ACL (Findings)",,,,52.879
+"COLING, EMNLP, EMNLP (Findings)  ->  ACL, ACL (Findings)",,,,165.407
+"COLING, EMNLP, NeurIPS  ->  ACL",,,,45.584
+"COLING, EMNLP, NeurIPS  ->  ACL (Findings)",,,,48.934
+"COLING, EMNLP, NeurIPS  ->  EMNLP (Findings)",,,,48.825
+"COLING, ICLR  ->  ACL",,,,35.371
+"COLING, ICLR  ->  ACL (Findings)",,,,39.606
+"COLING, ICLR  ->  NeurIPS",,,,11.791
+"COLING, ICML  ->  ACL",,,,33.25
+"COLING, ICML  ->  ICLR",,,,18.148
+"COLING, ICML  ->  NeurIPS",,,,13.299
+"COLING, NAACL  ->  ACL",,,,42.254
+"COLING, NAACL  ->  ACL (Findings)",,,,46.208
+"COLING, NAACL  ->  EMNLP",,,,37.258
+"COLING, NAACL  ->  EMNLP (Findings)",,,,43.606
+"COLING, NeurIPS  ->  ACL",,,,32.159
+"COLT, ICML  ->  NeurIPS",,,28.173,14.589
+CSEDU (Selected Papers)  ->  CSEDU,,737.07,,
+"CVPR Workshops, ECCV  ->  CVPR",,45.15,,20.552
+"CVPR Workshops, ICCV  ->  CVPR",,,29.345,20.103
+"CVPR Workshops, ICCV, NeurIPS  ->  CVPR",,,,25.358
+"CVPR Workshops, ICLR  ->  CVPR",,,,21.13
+"CVPR Workshops, ICLR  ->  NeurIPS",,,,11.247
+"CVPR Workshops, ICLR, NeurIPS  ->  CVPR",,,,24.483
+"CVPR Workshops, ICML  ->  NeurIPS",,,,11.203
+"CVPR Workshops, NeurIPS  ->  CVPR",,,28.899,
+"CVPR, CVPR Workshops, ICCV  ->  NeurIPS",,,,11.97
+"CVPR, CVPR Workshops, ICLR  ->  NeurIPS",,,,13.032
+"CVPR, ECCV Workshops  ->  ECCV",,77.95,,53.291
+"CVPR, ECCV, ICASSP  ->  NeurIPS",,,,12.641
+"CVPR, ECCV, ICLR  ->  NeurIPS",,,,13.374
+"CVPR, ECCV, ICLR, ICML  ->  NeurIPS",,,,16.322
+"CVPR, ECCV, ICML  ->  ICLR",,,,20.359
+"CVPR, ECCV, ICML  ->  NeurIPS",,,,14.312
+"CVPR, ECCV, ICML, NeurIPS  ->  AAAI",,,,17.462
+"CVPR, ECCV, ICML, NeurIPS  ->  ICLR",,,,23.218
+"CVPR, ECCV, WACV  ->  NeurIPS",,,,10.292
+"CVPR, EMNLP  ->  NeurIPS",,,,12.093
+"CVPR, EMNLP (Findings)  ->  NeurIPS",,,,12.598
+"CVPR, EMNLP (Findings), ICCV  ->  NeurIPS",,,,15.847
+"CVPR, EMNLP (Findings), ICLR  ->  EMNLP",,,,32.007
+"CVPR, EMNLP (Findings), ICLR  ->  ICML",,,,22.99
+"CVPR, EMNLP (Findings), ICLR  ->  ICML, NeurIPS",,,,56.583
+"CVPR, EMNLP (Findings), ICLR  ->  NeurIPS",,,,17.056
+"CVPR, EMNLP (Findings), ICLR, ICML  ->  NeurIPS",,,,18.362
+"CVPR, EMNLP (Findings), ICLR, NeurIPS  ->  ACL",,,,33.314
+"CVPR, EMNLP (Findings), ICLR, NeurIPS  ->  EMNLP",,,,34.339
+"CVPR, EMNLP (Findings), ICLR, NeurIPS  ->  ICML",,,,24.751
+"CVPR, EMNLP (Findings), ICML  ->  AAAI",,,,18.048
+"CVPR, EMNLP (Findings), ICML  ->  ICLR",,,,23.425
+"CVPR, EMNLP (Findings), ICML  ->  ICLR, NeurIPS",,,,57.31
+"CVPR, EMNLP (Findings), ICML  ->  NeurIPS",,,,16.416
+"CVPR, EMNLP (Findings), ICML, NeurIPS  ->  AAAI",,,,18.694
+"CVPR, EMNLP (Findings), ICML, NeurIPS  ->  ICLR",,,,26.202
+"CVPR, EMNLP (Findings), NeurIPS  ->  ICLR",,,,21.231
+"CVPR, EMNLP (Findings), NeurIPS  ->  ICML",,,,20.055
+"CVPR, EMNLP, EMNLP (Findings)  ->  ACL",,,,39.542
+"CVPR, EMNLP, EMNLP (Findings)  ->  ACL (Findings)",,,,43.599
+"CVPR, EMNLP, EMNLP (Findings)  ->  ICLR",,,,21.543
+"CVPR, EMNLP, EMNLP (Findings)  ->  ICLR, NeurIPS",,,,52.52
+"CVPR, EMNLP, EMNLP (Findings)  ->  ICML",,,,20.582
+"CVPR, EMNLP, EMNLP (Findings)  ->  NeurIPS",,,,15.164
+"CVPR, EMNLP, EMNLP (Findings), ICLR  ->  NeurIPS",,,,18.298
+"CVPR, EMNLP, EMNLP (Findings), NeurIPS  ->  ACL",,,,42.417
+"CVPR, EMNLP, EMNLP (Findings), NeurIPS  ->  ICLR",,,,25.995
+"CVPR, EMNLP, ICCV  ->  ICLR",,,,21.837
+"CVPR, EMNLP, ICCV  ->  ICLR, NeurIPS",,,,51.915
+"CVPR, EMNLP, ICCV  ->  ICML",,,,20.89
+"CVPR, EMNLP, ICCV  ->  NeurIPS",,,,15.771
+"CVPR, EMNLP, ICCV, ICLR  ->  NeurIPS",,,,17.843
+"CVPR, EMNLP, ICCV, NeurIPS  ->  ICLR",,,,24.706
+"CVPR, EMNLP, ICLR  ->  ICML",,,,22.345
+"CVPR, EMNLP, ICLR  ->  ICML, NeurIPS",,,,52.17
+"CVPR, EMNLP, ICLR  ->  NeurIPS",,,,15.846
+"CVPR, EMNLP, ICLR, ICML  ->  ACL",,,,36.387
+"CVPR, EMNLP, ICLR, ICML  ->  NeurIPS",,,,17.418
+"CVPR, EMNLP, ICLR, NeurIPS  ->  ACL",,,,34.553
+"CVPR, EMNLP, ICLR, NeurIPS  ->  ICML",,,,24.562
+"CVPR, EMNLP, ICML  ->  ACL",,,,32.171
+"CVPR, EMNLP, ICML  ->  ICLR",,,,23.936
+"CVPR, EMNLP, ICML  ->  ICLR, NeurIPS",,,,55.547
+"CVPR, EMNLP, ICML  ->  NeurIPS",,,,15.636
+"CVPR, EMNLP, ICML, NeurIPS  ->  ACL",,,,35.334
+"CVPR, EMNLP, ICML, NeurIPS  ->  ICLR",,,,26.663
+"CVPR, EMNLP, NeurIPS  ->  ICLR",,,,21.299
+"CVPR, EMNLP, NeurIPS  ->  ICML",,,,19.621
+"CVPR, ICASSP, ICCV  ->  AAAI",,,,20.737
+"CVPR, ICASSP, ICCV  ->  NeurIPS",,,,13.06
+"CVPR, ICASSP, ICCV, ICLR  ->  NeurIPS",,,,16.743
+"CVPR, ICASSP, ICCV, NeurIPS  ->  AAAI",,,,23.339
+"CVPR, ICASSP, ICCV, NeurIPS  ->  ICLR",,,,19.991
+"CVPR, ICASSP, ICLR  ->  AAAI",,,,19.539
+"CVPR, ICASSP, ICLR  ->  NeurIPS",,,,15.032
+"CVPR, ICASSP, ICLR, ICML  ->  NeurIPS",,,,16.912
+"CVPR, ICASSP, ICLR, NeurIPS  ->  AAAI",,,,21.12
+"CVPR, ICASSP, ICLR, NeurIPS  ->  ICML",,,,20.464
+"CVPR, ICASSP, ICME  ->  AAAI",,,,21.418
+"CVPR, ICASSP, ICME  ->  ACM Multimedia",,,,37.172
+"CVPR, ICASSP, ICME  ->  NeurIPS",,,,11.032
+"CVPR, ICASSP, ICML  ->  AAAI",,,,21.378
+"CVPR, ICASSP, ICML  ->  ICLR",,,,19.309
+"CVPR, ICASSP, ICML  ->  NeurIPS",,,,14.355
+"CVPR, ICASSP, ICML, NeurIPS  ->  AAAI",,,,23.125
+"CVPR, ICASSP, ICML, NeurIPS  ->  ICLR",,,,22.75
+"CVPR, ICASSP, IJCAI  ->  AAAI",,,,25.152
+"CVPR, ICASSP, IJCAI  ->  NeurIPS",,,,13.404
+"CVPR, ICASSP, NeurIPS  ->  AAAI",,,,19.57
+"CVPR, ICCV, ICCVW  ->  NeurIPS",,,,11.883
+"CVPR, ICCV, ICLR  ->  NeurIPS",,,25.645,14.042
+"CVPR, ICCV, ICLR, ICML  ->  NeurIPS",,,,16.986
+"CVPR, ICCV, ICLR, ICML, NeurIPS  ->  AAAI",,,,18.271
+"CVPR, ICCV, ICME  ->  AAAI",,,,21.95
+"CVPR, ICCV, ICME  ->  NeurIPS",,,,12.728
+"CVPR, ICCV, ICML  ->  ICLR",,,,20.084
+"CVPR, ICCV, ICML  ->  NeurIPS",,,26.939,14.776
+"CVPR, ICCV, ICML, NeurIPS  ->  AAAI",,,,17.874
+"CVPR, ICCV, ICML, NeurIPS  ->  ICLR",,,,23.089
+"CVPR, ICCV, ICRA  ->  NeurIPS",,,,12.494
+"CVPR, ICCV, IJCAI  ->  AAAI",,,,23.335
+"CVPR, ICCV, IJCAI  ->  ACM Multimedia",,,,33.977
+"CVPR, ICCV, IJCAI  ->  NeurIPS",,,,13.104
+"CVPR, ICCV, IJCAI, NeurIPS  ->  AAAI",,,,25.794
+"CVPR, ICCV, IROS  ->  NeurIPS",,,,12.512
+"CVPR, ICCV, WACV  ->  NeurIPS",,,,10.949
+"CVPR, ICCVW  ->  ICCV",,,,38.161
+"CVPR, ICCVW, NeurIPS  ->  ICCV",,,,50.566
+"CVPR, ICLR  ->  NeurIPS",,,21.52,11.988
+"CVPR, ICLR, ICME  ->  AAAI",,,,21.763
+"CVPR, ICLR, ICME  ->  NeurIPS",,,,14.996
+"CVPR, ICLR, ICML  ->  NeurIPS",,,29.728,15.537
+"CVPR, ICLR, ICML, IJCAI  ->  AAAI",,,,25.803
+"CVPR, ICLR, ICML, IJCAI  ->  NeurIPS",,,,17.534
+"CVPR, ICLR, ICRA  ->  NeurIPS",,,,14.626
+"CVPR, ICLR, IJCAI  ->  AAAI",,,,24.285
+"CVPR, ICLR, IJCAI  ->  AAAI, NeurIPS",,,,81.767
+"CVPR, ICLR, IJCAI  ->  ICML",,,,23.295
+"CVPR, ICLR, IJCAI  ->  ICML, NeurIPS",,,,54.748
+"CVPR, ICLR, IJCAI  ->  NeurIPS",,,,15.885
+"CVPR, ICLR, IJCAI, NeurIPS  ->  AAAI",,,,25.483
+"CVPR, ICLR, IJCAI, NeurIPS  ->  ICML",,,,25.713
+"CVPR, ICLR, IROS  ->  NeurIPS",,,,15.202
+"CVPR, ICLR, KDD  ->  NeurIPS",,,,16.021
+"CVPR, ICLR, NAACL  ->  NeurIPS",,,,15.661
+"CVPR, ICLR, WACV  ->  NeurIPS",,,,12.987
+"CVPR, ICME, ICML  ->  AAAI",,,,22.608
+"CVPR, ICME, ICML  ->  NeurIPS",,,,14.21
+"CVPR, ICME, NeurIPS  ->  AAAI",,,,22.198
+"CVPR, ICME, NeurIPS  ->  ACM Multimedia",,,,36.402
+"CVPR, ICML  ->  NeurIPS",,41.905,23.737,12.672
+"CVPR, ICML, ICRA  ->  ICLR",,,,22.526
+"CVPR, ICML, ICRA  ->  NeurIPS",,,,15.215
+"CVPR, ICML, IJCAI  ->  AAAI",,,,25.527
+"CVPR, ICML, IJCAI  ->  AAAI, NeurIPS",,,,81.694
+"CVPR, ICML, IJCAI  ->  ICLR",,,,19.734
+"CVPR, ICML, IJCAI  ->  NeurIPS",,,,15.475
+"CVPR, ICML, IJCAI, NeurIPS  ->  AAAI",,,,26.135
+"CVPR, ICML, IJCAI, NeurIPS  ->  ICLR",,,,22.359
+"CVPR, ICML, IROS  ->  NeurIPS",,,,15.815
+"CVPR, ICML, KDD  ->  NeurIPS",,,,16.717
+"CVPR, ICML, NeurIPS  ->  ICLR",,,47.136,20.705
+"CVPR, ICML, WACV  ->  NeurIPS",,,,14.02
+"CVPR, ICRA, IROS  ->  NeurIPS",,,,10.464
+"CVPR, IJCAI  ->  AAAI",,,,19.622
+"CVPR, IJCAI  ->  NeurIPS",,,,11.352
+"CVPR, IJCAI, NeurIPS  ->  AAAI",,,33.731,23.342
+"CVPR, IJCNN, NeurIPS  ->  AAAI",,,,19.454
+"CVPR, KDD  ->  AAAI",,,,17.65
+"CVPR, KDD  ->  NeurIPS",,,,12.202
+"CVPR, KDD, NeurIPS  ->  AAAI",,,,21.249
+"CVPR, KDD, NeurIPS  ->  ICLR",,,,20.43
+"CVPR, KDD, NeurIPS  ->  ICML",,,,23.562
+"CVPR, NAACL  ->  ICLR",,,,19.07
+"CVPR, NAACL  ->  NeurIPS",,,,12.885
+"CVPR, NAACL (Findings)  ->  NeurIPS",,,,12.221
+"CVPR, NAACL, NeurIPS  ->  ICLR",,,,23.179
+"CVPR, NeurIPS, PRCV  ->  AAAI",,,,20.774
+"CVPR, SMC  ->  NeurIPS",,,,10.328
+"CVPR, WWW  ->  AAAI",,,,19.416
+"CVPR, WWW  ->  NeurIPS",,,,13.125
+"ECAI, ICLR  ->  NeurIPS",,,,11.665
+"ECAI, ICML  ->  NeurIPS",,,,11.369
+"ECCV, ECCV Workshops  ->  CVPR",,46.945,,19.031
+"ECCV, EMNLP  ->  NeurIPS",,,,11.079
+"ECCV, EMNLP (Findings)  ->  NeurIPS",,,,12.281
+"ECCV, ICASSP, NeurIPS  ->  CVPR",,,,22.101
+"ECCV, ICLR  ->  CVPR",,,33.426,22.198
+"ECCV, ICLR  ->  NeurIPS",,,19.777,11.551
+"ECCV, ICLR, ICML  ->  CVPR",,,,25.124
+"ECCV, ICLR, ICML  ->  CVPR, NeurIPS",,,,70.44
+"ECCV, ICLR, ICML  ->  NeurIPS",,,,15.459
+"ECCV, ICLR, ICML, NeurIPS  ->  CVPR",,,,26.527
+"ECCV, ICLR, NeurIPS  ->  CVPR",,,,25.701
+"ECCV, ICME  ->  CVPR",,,,20.019
+"ECCV, ICML  ->  CVPR",,,,20.716
+"ECCV, ICML  ->  NeurIPS",,,,12.268
+"ECCV, ICML, NeurIPS  ->  CVPR",,,,24.169
+"ECCV, ICML, NeurIPS  ->  ICLR",,,,21.154
+"ECCV, IJCAI  ->  AAAI",,,,18.368
+"ECCV, IJCAI  ->  CVPR",,,,20.498
+"ECCV, IJCAI  ->  NeurIPS",,,,11.103
+"ECCV, IROS  ->  CVPR",,,,19.27
+"ECCV, NeurIPS  ->  CVPR",,51.709,31.106,20.788
+"ECCV, NeurIPS, WACV  ->  CVPR",,,,25.401
+"ECCV, WACV  ->  CVPR",,,,19.811
+ECOC  ->  OFC,59.875,,,
+"ECOC, ICTON  ->  OFC",77.187,83.045,,
+"EMNLP (Findings), ICASSP, NeurIPS  ->  AAAI",,,,17.439
+"EMNLP (Findings), ICASSP, NeurIPS  ->  ACL (Findings)",,,,41.065
+"EMNLP (Findings), ICCV  ->  NeurIPS",,,,12.904
+"EMNLP (Findings), ICCV, ICLR  ->  NeurIPS",,,,17.142
+"EMNLP (Findings), ICCV, ICML  ->  NeurIPS",,,,16.595
+"EMNLP (Findings), ICCV, NeurIPS  ->  AAAI",,,,17.337
+"EMNLP (Findings), ICCV, NeurIPS  ->  CVPR",,,,20.745
+"EMNLP (Findings), ICCV, NeurIPS  ->  EMNLP",,,,32.184
+"EMNLP (Findings), ICCV, NeurIPS  ->  ICLR",,,,22.015
+"EMNLP (Findings), ICCV, NeurIPS  ->  ICML",,,,19.62
+"EMNLP (Findings), ICLR  ->  NeurIPS",,,19.97,12.632
+"EMNLP (Findings), ICLR, ICML  ->  ACL",,,,33.494
+"EMNLP (Findings), ICLR, ICML  ->  EMNLP",,,,33.23
+"EMNLP (Findings), ICLR, ICML  ->  NeurIPS",,,,16.111
+"EMNLP (Findings), ICLR, ICML, NeurIPS  ->  ACL",,,,35.552
+"EMNLP (Findings), ICLR, ICML, NeurIPS  ->  EMNLP",,,,34.492
+"EMNLP (Findings), ICLR, KDD  ->  NeurIPS",,,,15.998
+"EMNLP (Findings), ICLR, NAACL  ->  ACL",,,,45.066
+"EMNLP (Findings), ICLR, NAACL  ->  ACL (Findings)",,,,49.417
+"EMNLP (Findings), ICLR, NAACL  ->  ACL, ACL (Findings)",,,,150.35
+"EMNLP (Findings), ICLR, NAACL  ->  ACL, EMNLP",,,,146.674
+"EMNLP (Findings), ICLR, NAACL  ->  ACL, NeurIPS",,,,134.917
+"EMNLP (Findings), ICLR, NAACL  ->  EMNLP",,,,44.094
+"EMNLP (Findings), ICLR, NAACL  ->  EMNLP, NeurIPS",,,,134.445
+"EMNLP (Findings), ICLR, NAACL  ->  NeurIPS",,,,14.395
+"EMNLP (Findings), ICLR, NAACL (Findings)  ->  ACL",,,,45.591
+"EMNLP (Findings), ICLR, NAACL (Findings)  ->  ACL (Findings)",,,,55.977
+"EMNLP (Findings), ICLR, NAACL (Findings)  ->  EMNLP",,,,44.283
+"EMNLP (Findings), ICLR, NAACL (Findings)  ->  NeurIPS",,,,14.285
+"EMNLP (Findings), ICLR, NAACL, NeurIPS  ->  ACL",,,,46.756
+"EMNLP (Findings), ICLR, NAACL, NeurIPS  ->  ACL (Findings)",,,,53.065
+"EMNLP (Findings), ICLR, NAACL, NeurIPS  ->  EMNLP",,,,45.267
+"EMNLP (Findings), ICLR, NeurIPS  ->  ACL",,,,33.422
+"EMNLP (Findings), ICLR, NeurIPS  ->  EMNLP",,,,32.561
+"EMNLP (Findings), ICLR, NeurIPS  ->  ICML",,,,19.661
+"EMNLP (Findings), ICML  ->  ICLR",,,,17.855
+"EMNLP (Findings), ICML  ->  NeurIPS",,,20.177,13.073
+"EMNLP (Findings), ICML, IJCAI  ->  NeurIPS",,,,16.593
+"EMNLP (Findings), ICML, KDD  ->  NeurIPS",,,,16.339
+"EMNLP (Findings), ICML, NAACL  ->  ACL",,,,44.564
+"EMNLP (Findings), ICML, NAACL  ->  ACL (Findings)",,,,50.226
+"EMNLP (Findings), ICML, NAACL  ->  ACL, EMNLP",,,,150.461
+"EMNLP (Findings), ICML, NAACL  ->  EMNLP",,,,45.737
+"EMNLP (Findings), ICML, NAACL  ->  ICLR",,,,21.907
+"EMNLP (Findings), ICML, NAACL  ->  NeurIPS",,,,14.672
+"EMNLP (Findings), ICML, NeurIPS  ->  ICLR",,,,22.005
+"EMNLP (Findings), IJCAI  ->  AAAI",,,,17.376
+"EMNLP (Findings), IJCAI  ->  NeurIPS",,,,11.456
+"EMNLP (Findings), IJCAI, NeurIPS  ->  AAAI",,,,21.168
+"EMNLP (Findings), IJCAI, NeurIPS  ->  ICML",,,,19.762
+"EMNLP (Findings), KDD  ->  NeurIPS",,,,11.34
+"EMNLP (Findings), KDD, NeurIPS  ->  ACL",,,,36.994
+"EMNLP (Findings), KDD, NeurIPS  ->  ACL (Findings)",,,,44.217
+"EMNLP (Findings), KDD, NeurIPS  ->  EMNLP",,,,35.081
+"EMNLP (Findings), KDD, NeurIPS  ->  ICLR",,,,21.687
+"EMNLP (Findings), KDD, NeurIPS  ->  ICML",,,,20.305
+"EMNLP (Findings), NAACL  ->  ACL",,,69.83,34.587
+"EMNLP (Findings), NAACL  ->  EMNLP",,,66.574,34.5
+"EMNLP (Findings), NAACL (Findings)  ->  ACL",,,,34.756
+"EMNLP (Findings), NAACL (Findings)  ->  ACL (Findings)",,,,42.875
+"EMNLP (Findings), NAACL (Findings)  ->  EMNLP",,,,36.043
+"EMNLP (Findings), NAACL (Findings), NeurIPS  ->  ACL",,,,43.475
+"EMNLP (Findings), NAACL (Findings), NeurIPS  ->  ACL (Findings)",,,,55.875
+"EMNLP (Findings), NAACL (Findings), NeurIPS  ->  ACL, ACL (Findings)",,,,161.334
+"EMNLP (Findings), NAACL (Findings), NeurIPS  ->  ACL, EMNLP",,,,139.645
+"EMNLP (Findings), NAACL (Findings), NeurIPS  ->  EMNLP",,,,42.882
+"EMNLP (Findings), NAACL (Findings), NeurIPS  ->  ICLR",,,,21.287
+"EMNLP (Findings), NAACL, NAACL (Findings)  ->  ACL",,,,49.031
+"EMNLP (Findings), NAACL, NAACL (Findings)  ->  ACL (Findings)",,,,55.171
+"EMNLP (Findings), NAACL, NAACL (Findings)  ->  ACL, ACL (Findings)",,,,176.265
+"EMNLP (Findings), NAACL, NAACL (Findings)  ->  ACL, EMNLP",,,,166.856
+"EMNLP (Findings), NAACL, NAACL (Findings)  ->  EMNLP",,,,47.342
+"EMNLP (Findings), NAACL, NeurIPS  ->  ACL",,,,42.07
+"EMNLP (Findings), NAACL, NeurIPS  ->  ACL (Findings)",,,,48.16
+"EMNLP (Findings), NAACL, NeurIPS  ->  ACL, EMNLP",,,,134.922
+"EMNLP (Findings), NAACL, NeurIPS  ->  EMNLP",,,,42.542
+"EMNLP (Findings), NAACL, NeurIPS  ->  ICLR",,,,19.972
+"EMNLP (Findings), WWW (Companion Volume)  ->  EMNLP",,,,32.188
+"EMNLP, EMNLP (Findings)  ->  ACL",,93.799,,
+"EMNLP, EMNLP (Findings), ICCV  ->  NeurIPS",,,,16.35
+"EMNLP, EMNLP (Findings), ICLR  ->  ACL",,,,40.876
+"EMNLP, EMNLP (Findings), ICLR  ->  ACL (Findings)",,,,46.994
+"EMNLP, EMNLP (Findings), ICLR  ->  NeurIPS",,,,13.98
+"EMNLP, EMNLP (Findings), ICLR, ICML  ->  ACL",,,,43.197
+"EMNLP, EMNLP (Findings), ICLR, ICML  ->  ACL (Findings)",,,,49.174
+"EMNLP, EMNLP (Findings), ICLR, ICML  ->  ACL (Findings), NeurIPS",,,,154.985
+"EMNLP, EMNLP (Findings), ICLR, ICML  ->  ACL, ACL (Findings)",,,,148.695
+"EMNLP, EMNLP (Findings), ICLR, ICML  ->  ACL, NeurIPS",,,,143.962
+"EMNLP, EMNLP (Findings), ICLR, ICML  ->  NeurIPS",,,,16.723
+"EMNLP, EMNLP (Findings), ICLR, ICML, NeurIPS  ->  ACL",,,,42.943
+"EMNLP, EMNLP (Findings), ICLR, ICML, NeurIPS  ->  ACL (Findings)",,,,49.227
+"EMNLP, EMNLP (Findings), ICLR, NAACL  ->  ACL",,,,51.199
+"EMNLP, EMNLP (Findings), ICLR, NAACL  ->  ACL (Findings)",,,,56.581
+"EMNLP, EMNLP (Findings), ICLR, NAACL  ->  ACL, ACL (Findings)",,,,184.278
+"EMNLP, EMNLP (Findings), ICLR, NAACL  ->  NeurIPS",,,,14.778
+"EMNLP, EMNLP (Findings), ICLR, NeurIPS  ->  ACL",,,,41.985
+"EMNLP, EMNLP (Findings), ICLR, NeurIPS  ->  ACL (Findings)",,,,50.27
+"EMNLP, EMNLP (Findings), ICLR, NeurIPS  ->  ICML",,,,20.827
+"EMNLP, EMNLP (Findings), ICML  ->  ACL",,,,38.986
+"EMNLP, EMNLP (Findings), ICML  ->  ACL (Findings)",,,,42.564
+"EMNLP, EMNLP (Findings), ICML  ->  ICLR",,,,22.258
+"EMNLP, EMNLP (Findings), ICML  ->  ICLR, NeurIPS",,,,49.595
+"EMNLP, EMNLP (Findings), ICML  ->  NeurIPS",,,,14.739
+"EMNLP, EMNLP (Findings), ICML, NAACL  ->  ACL",,,,50.634
+"EMNLP, EMNLP (Findings), ICML, NeurIPS  ->  ACL",,,,41.228
+"EMNLP, EMNLP (Findings), ICML, NeurIPS  ->  ACL (Findings)",,,,45.189
+"EMNLP, EMNLP (Findings), ICML, NeurIPS  ->  ICLR",,,,25.256
+"EMNLP, EMNLP (Findings), KDD  ->  NeurIPS",,,,13.893
+"EMNLP, EMNLP (Findings), LREC/COLING  ->  ACL",,,,39.548
+"EMNLP, EMNLP (Findings), LREC/COLING  ->  ACL (Findings)",,,,49.311
+"EMNLP, EMNLP (Findings), NAACL  ->  ACL",,,86.211,44.759
+"EMNLP, EMNLP (Findings), NAACL  ->  ACL (Findings)",,,,48.105
+"EMNLP, EMNLP (Findings), NAACL  ->  NeurIPS",,,,10.454
+"EMNLP, EMNLP (Findings), NAACL (Findings)  ->  ACL",,,,45.432
+"EMNLP, EMNLP (Findings), NAACL (Findings)  ->  ACL (Findings)",,,,50.764
+"EMNLP, EMNLP (Findings), NAACL (Findings)  ->  ACL, ACL (Findings)",,,,155.007
+"EMNLP, EMNLP (Findings), NAACL (Findings)  ->  NeurIPS",,,,10.352
+"EMNLP, EMNLP (Findings), NAACL (Findings), NeurIPS  ->  ACL",,,,50.123
+"EMNLP, EMNLP (Findings), NAACL, NAACL (Findings)  ->  ACL",,,,54.248
+"EMNLP, EMNLP (Findings), NAACL, NeurIPS  ->  ACL",,,,48.815
+"EMNLP, EMNLP (Findings), NAACL, NeurIPS  ->  ACL (Findings)",,,,54.823
+"EMNLP, EMNLP (Findings), NAACL, NeurIPS  ->  ACL, ACL (Findings)",,,,176.193
+"EMNLP, EMNLP (Findings), NAACL, NeurIPS  ->  ICLR",,,,21.252
+"EMNLP, EMNLP (Findings), NeurIPS  ->  ACL",,,84.182,38.837
+"EMNLP, EMNLP (Findings), NeurIPS  ->  ACL (Findings)",,,,43.501
+"EMNLP, EMNLP (Findings), NeurIPS  ->  ICLR",,,,18.897
+"EMNLP, ICASSP, ICLR  ->  NeurIPS",,,,15.053
+"EMNLP, ICASSP, ICML  ->  NeurIPS",,,,14.129
+"EMNLP, ICASSP, NeurIPS  ->  AAAI",,,,18.635
+"EMNLP, ICASSP, NeurIPS  ->  ACL",,,,32.786
+"EMNLP, ICCV  ->  NeurIPS",,,,12.985
+"EMNLP, ICCV, ICLR  ->  CVPR",,,,21.228
+"EMNLP, ICCV, ICLR  ->  ICML",,,,21.176
+"EMNLP, ICCV, ICLR  ->  NeurIPS",,,,15.958
+"EMNLP, ICCV, ICLR, ICML  ->  NeurIPS",,,,17.927
+"EMNLP, ICCV, ICLR, NeurIPS  ->  CVPR",,,,23.735
+"EMNLP, ICCV, ICLR, NeurIPS  ->  ICML",,,,23.789
+"EMNLP, ICCV, ICML  ->  CVPR",,,,23.315
+"EMNLP, ICCV, ICML  ->  ICLR",,,,24.313
+"EMNLP, ICCV, ICML  ->  ICLR, NeurIPS",,,,58.071
+"EMNLP, ICCV, ICML  ->  NeurIPS",,,,16.665
+"EMNLP, ICCV, ICML, NeurIPS  ->  ICLR",,,,26.153
+"EMNLP, ICCV, NeurIPS  ->  CVPR",,,,19.77
+"EMNLP, ICCV, NeurIPS  ->  ICLR",,,,20.578
+"EMNLP, ICLR  ->  NeurIPS",,,19.449,11.949
+"EMNLP, ICLR, ICML  ->  NeurIPS",,,,15.439
+"EMNLP, ICLR, ICML, NAACL  ->  ACL",,,,45.694
+"EMNLP, ICLR, ICML, NAACL  ->  NeurIPS",,,,15.67
+"EMNLP, ICLR, ICML, NeurIPS  ->  ACL",,,,34.073
+"EMNLP, ICLR, IJCAI  ->  NeurIPS",,,,15.624
+"EMNLP, ICLR, KDD  ->  ACL",,,,38.935
+"EMNLP, ICLR, KDD  ->  NeurIPS",,,,14.701
+"EMNLP, ICLR, NAACL  ->  ACL",,,,42.278
+"EMNLP, ICLR, NAACL  ->  ACL (Findings)",,,,46.687
+"EMNLP, ICLR, NAACL  ->  EMNLP (Findings)",,,,42.106
+"EMNLP, ICLR, NAACL  ->  NeurIPS",,,,13.409
+"EMNLP, ICLR, NAACL (Findings)  ->  ACL",,,,42.866
+"EMNLP, ICLR, NAACL (Findings)  ->  ACL (Findings)",,,,49.026
+"EMNLP, ICLR, NAACL (Findings)  ->  ACL, ACL (Findings)",,,,151.516
+"EMNLP, ICLR, NAACL (Findings)  ->  EMNLP (Findings)",,,,44.431
+"EMNLP, ICLR, NAACL (Findings)  ->  NeurIPS",,,,13.449
+"EMNLP, ICLR, NAACL, NeurIPS  ->  ACL",,,,44.759
+"EMNLP, ICLR, NAACL, NeurIPS  ->  ACL (Findings)",,,,51.605
+"EMNLP, ICLR, NAACL, NeurIPS  ->  ACL, ACL (Findings)",,,,154.274
+"EMNLP, ICLR, NAACL, NeurIPS  ->  EMNLP (Findings)",,,,46.405
+"EMNLP, ICLR, NAACL, NeurIPS  ->  ICML",,,,20.755
+"EMNLP, ICLR, NeurIPS  ->  ICML",,,,20.031
+"EMNLP, ICME  ->  NeurIPS",,,,10.651
+"EMNLP, ICML  ->  ICLR",,,,18.922
+"EMNLP, ICML  ->  NeurIPS",,,20.93,12.546
+"EMNLP, ICML, KDD  ->  NeurIPS",,,,15.832
+"EMNLP, ICML, NAACL  ->  ACL",,,,42.437
+"EMNLP, ICML, NAACL  ->  ACL (Findings)",,,,45.685
+"EMNLP, ICML, NAACL  ->  EMNLP (Findings)",,,,44.409
+"EMNLP, ICML, NAACL  ->  ICLR",,,,23.536
+"EMNLP, ICML, NAACL  ->  ICLR, NeurIPS",,,,49.141
+"EMNLP, ICML, NAACL  ->  NeurIPS",,,,14.077
+"EMNLP, ICML, NAACL (Findings)  ->  ICLR",,,,24.916
+"EMNLP, ICML, NAACL (Findings)  ->  NeurIPS",,,,14.133
+"EMNLP, ICML, NAACL, NeurIPS  ->  ACL",,,,45.407
+"EMNLP, ICML, NAACL, NeurIPS  ->  ACL (Findings)",,,,51.488
+"EMNLP, ICML, NAACL, NeurIPS  ->  ICLR",,,,26.201
+"EMNLP, ICML, NeurIPS  ->  ICLR",,,,23.287
+"EMNLP, ICRA  ->  NeurIPS",,,,12.159
+"EMNLP, IJCAI  ->  NeurIPS",,,,11.157
+"EMNLP, IJCAI, NeurIPS  ->  AAAI",,,,21.973
+"EMNLP, IJCAI, NeurIPS  ->  ICLR",,,,18.263
+"EMNLP, IROS  ->  NeurIPS",,,,11.868
+"EMNLP, KDD  ->  NeurIPS",,,,11.236
+"EMNLP, KDD, NeurIPS  ->  AAAI",,,,19.87
+"EMNLP, KDD, NeurIPS  ->  ACL",,,,36.369
+"EMNLP, KDD, NeurIPS  ->  ACL (Findings)",,,,43.363
+"EMNLP, KDD, NeurIPS  ->  ICLR",,,,22.005
+"EMNLP, KDD, NeurIPS  ->  ICML",,,,20.878
+"EMNLP, NAACL  ->  ACL",,89.867,,32.778
+"EMNLP, NAACL (Findings)  ->  ACL",,,,33.922
+"EMNLP, NAACL (Findings), NeurIPS  ->  ACL",,,,43.739
+"EMNLP, NAACL (Findings), NeurIPS  ->  ACL (Findings)",,,,48.791
+"EMNLP, NAACL (Findings), NeurIPS  ->  EMNLP (Findings)",,,,45.246
+"EMNLP, NAACL (Findings), NeurIPS  ->  ICLR",,,,21.075
+"EMNLP, NAACL, NAACL (Findings)  ->  ACL",,,,46.589
+"EMNLP, NAACL, NAACL (Findings)  ->  ACL (Findings)",,,,50.369
+"EMNLP, NAACL, NAACL (Findings)  ->  ACL, ACL (Findings)",,,,161.206
+"EMNLP, NAACL, NAACL (Findings)  ->  ACL, EMNLP (Findings)",,,,183.821
+"EMNLP, NAACL, NAACL (Findings)  ->  EMNLP (Findings)",,,,49.828
+"EMNLP, NAACL, NeurIPS  ->  ACL",,,,40.658
+"EMNLP, NAACL, NeurIPS  ->  ACL (Findings)",,,,47.263
+"EMNLP, NAACL, NeurIPS  ->  EMNLP (Findings)",,,,44.15
+"EMNLP, NAACL, NeurIPS  ->  ICLR",,,,20.219
+"EMNLP, WWW  ->  NeurIPS",,,,10.62
+"GLOBECOM (Workshops), ICC  ->  GLOBECOM",,,64.665,
+"GLOBECOM, GLOBECOM (Workshops)  ->  ICC",,,67.274,
+"GLOBECOM, GLOBECOM Workshops  ->  ICC",51.881,,,
+"GLOBECOM, ICC Workshops  ->  ICC",44.988,64.146,,68.639
+"GLOBECOM, SPAWC  ->  ICC",55.492,,,
+"ICASSP, ICCV, ICLR  ->  AAAI",,,,20.257
+"ICASSP, ICCV, ICLR  ->  CVPR",,,,23.784
+"ICASSP, ICCV, ICLR  ->  CVPR, NeurIPS",,,,68.398
+"ICASSP, ICCV, ICLR  ->  NeurIPS",,,,14.914
+"ICASSP, ICCV, ICLR, NeurIPS  ->  CVPR",,,,26.7
+"ICASSP, ICCV, ICML  ->  AAAI",,,,21.923
+"ICASSP, ICCV, ICML  ->  CVPR",,,,23.134
+"ICASSP, ICCV, ICML  ->  NeurIPS",,,,13.977
+"ICASSP, ICCV, NeurIPS  ->  AAAI",,,,20.725
+"ICASSP, ICCV, NeurIPS  ->  CVPR",,,,23.108
+"ICASSP, ICLR  ->  NeurIPS",,,,11.303
+"ICASSP, ICLR, ICML  ->  NeurIPS",,,,14.685
+"ICASSP, ICLR, ICML, NeurIPS  ->  AAAI",,,,18.584
+"ICASSP, ICLR, ICML, NeurIPS  ->  CVPR",,,,19.336
+"ICASSP, ICLR, IJCAI  ->  NeurIPS",,,,15.483
+"ICASSP, ICME, NeurIPS  ->  AAAI",,,,19.969
+"ICASSP, ICML  ->  NeurIPS",,,,10.501
+"ICASSP, ICML, IJCAI  ->  AAAI",,,,23.491
+"ICASSP, ICML, IJCAI  ->  NeurIPS",,,,14.103
+"ICASSP, ICML, NeurIPS  ->  AAAI",,,,17.664
+"ICASSP, ICML, NeurIPS  ->  ICLR",,,,18.685
+"ICASSP, IJCAI, NeurIPS  ->  AAAI",,,,23.362
+"ICASSP, IJCNN, NeurIPS  ->  AAAI",,,,18.059
+"ICASSP, KDD  ->  AAAI",,,,17.671
+"ICASSP, SLT  ->  INTERSPEECH",,,84.424,80.193
+"ICC, ICC Workshops  ->  GLOBECOM",,,63.619,
+"ICC, SPAWC  ->  GLOBECOM",58.228,,,
+"ICC, VTC Fall  ->  GLOBECOM",,,62.52,
+"ICC, WCNC  ->  GLOBECOM",,61.877,57.94,65.407
+"ICC, WCSP  ->  GLOBECOM",58.612,,,
+"ICCV, ICCVW  ->  CVPR",,,,19.207
+"ICCV, ICCVW, NeurIPS  ->  CVPR",,,,24.998
+"ICCV, ICLR  ->  CVPR",,,32.111,20.437
+"ICCV, ICLR  ->  NeurIPS",,,22.077,11.743
+"ICCV, ICLR, ICME  ->  NeurIPS",,,,15.17
+"ICCV, ICLR, ICML  ->  CVPR",,,34.72,24.034
+"ICCV, ICLR, ICML  ->  CVPR, NeurIPS",,,,70.121
+"ICCV, ICLR, ICML  ->  NeurIPS",,,29.526,15.689
+"ICCV, ICLR, ICML, NeurIPS  ->  AAAI",,,,17.377
+"ICCV, ICLR, ICML, NeurIPS  ->  CVPR",,,,26.021
+"ICCV, ICLR, IJCAI  ->  NeurIPS",,,,16.178
+"ICCV, ICLR, NeurIPS  ->  CVPR",,,37.3,24.438
+"ICCV, ICME  ->  CVPR",,,27.681,
+"ICCV, ICME, NeurIPS  ->  AAAI",,,,22.156
+"ICCV, ICME, NeurIPS  ->  CVPR",,,,22.947
+"ICCV, ICML  ->  CVPR",,,27.836,20.356
+"ICCV, ICML  ->  NeurIPS",,,22.908,12.743
+"ICCV, ICML, NeurIPS  ->  CVPR",,,32.734,23.602
+"ICCV, ICML, NeurIPS  ->  ICLR",,,45.077,20.943
+"ICCV, ICRA  ->  CVPR",,,29.022,
+"ICCV, ICRA, NeurIPS  ->  CVPR",,,,24.088
+"ICCV, IJCAI  ->  AAAI",,,,19.86
+"ICCV, IJCAI  ->  CVPR",,,28.396,19.73
+"ICCV, IJCAI  ->  NeurIPS",,,,10.859
+"ICCV, IJCAI, NeurIPS  ->  AAAI",,,,24.337
+"ICCV, IJCAI, NeurIPS  ->  CVPR",,,,23.807
+"ICCV, IJCNN  ->  NeurIPS",,,,10.479
+"ICCV, IROS, NeurIPS  ->  CVPR",,,,22.846
+"ICCV, KDD  ->  NeurIPS",,,,13.518
+"ICCV, MICCAI  ->  CVPR",,,29.046,
+"ICCV, NeurIPS  ->  CVPR",,50.657,30.608,19.846
+"ICCV, NeurIPS, WACV  ->  CVPR",,,,25.283
+"ICCV, PRCV  ->  NeurIPS",,,,10.468
+"ICCV, SIGGRAPH Asia  ->  CVPR",,,,23.451
+"ICCV, WACV  ->  CVPR",,,29.704,19.484
+"ICCVW, ICLR  ->  CVPR",,,,19.232
+"ICCVW, ICLR  ->  NeurIPS",,,,11.883
+"ICDE, ICLR  ->  NeurIPS",,,,12.959
+"ICDE, ICML  ->  NeurIPS",,,,12.822
+"ICDE, IJCAI  ->  AAAI",,,,18.653
+ICEIS (Revised Selected Papers)  ->  ICEIS,509.592,665.599,,
+ICINCO (Selected Papers)  ->  ICINCO,645.995,,,
+"ICLR, ICME  ->  AAAI",,,,17.612
+"ICLR, ICME  ->  NeurIPS",,,,12.499
+"ICLR, ICME, ICML  ->  NeurIPS",,,,17.085
+"ICLR, ICME, NeurIPS  ->  AAAI",,,,21.529
+"ICLR, ICME, NeurIPS  ->  CVPR",,,,22.217
+"ICLR, ICML  ->  NeurIPS",,45.86,24.378,12.137
+"ICLR, ICML, ICRA  ->  NeurIPS",,,,15.151
+"ICLR, ICML, IJCAI  ->  AAAI",,,,22.495
+"ICLR, ICML, IJCAI  ->  AAAI, NeurIPS",,,,78.471
+"ICLR, ICML, IJCAI  ->  NeurIPS",,,,16.39
+"ICLR, ICML, IJCAI, NeurIPS  ->  AAAI",,,,23.702
+"ICLR, ICML, IJCNN  ->  NeurIPS",,,,14.729
+"ICLR, ICML, IROS  ->  NeurIPS",,,,15.532
+"ICLR, ICML, KDD  ->  NeurIPS",,,,15.581
+"ICLR, ICML, KDD, NeurIPS  ->  AAAI",,,,18.228
+"ICLR, ICML, NAACL  ->  ACL",,,,34.815
+"ICLR, ICML, NAACL  ->  ACL (Findings)",,,,40.442
+"ICLR, ICML, NAACL  ->  EMNLP",,,,35.978
+"ICLR, ICML, NAACL  ->  NeurIPS",,,,14.912
+"ICLR, ICML, NAACL (Findings)  ->  EMNLP",,,,39.973
+"ICLR, ICML, NAACL (Findings)  ->  NeurIPS",,,,14.922
+"ICLR, ICML, NAACL, NeurIPS  ->  ACL",,,,37.826
+"ICLR, ICML, NAACL, NeurIPS  ->  ACL (Findings)",,,,43.704
+"ICLR, ICML, NAACL, NeurIPS  ->  EMNLP",,,,37.808
+"ICLR, ICML, WACV  ->  NeurIPS",,,,14.682
+"ICLR, ICML, WWW  ->  NeurIPS",,,,16.998
+"ICLR, ICRA  ->  NeurIPS",,,,10.96
+"ICLR, ICRA, IROS  ->  NeurIPS",,,,12.966
+"ICLR, ICRA, NeurIPS  ->  CVPR",,,,19.724
+"ICLR, ICRA, NeurIPS  ->  ICML",,,,19.279
+"ICLR, IJCAI  ->  AAAI",,,,19.25
+"ICLR, IJCAI  ->  NeurIPS",,,23.302,13.569
+"ICLR, IJCAI, NeurIPS  ->  AAAI",,,,21.72
+"ICLR, IJCAI, NeurIPS  ->  ICML",,,,22.213
+"ICLR, IJCNN  ->  NeurIPS",,,,11.251
+"ICLR, IJCNN, NeurIPS  ->  AAAI",,,,18.146
+"ICLR, INTERSPEECH  ->  ICASSP",,,,22.453
+"ICLR, IROS  ->  NeurIPS",,,,11.338
+"ICLR, IROS, NeurIPS  ->  CVPR",,,,18.94
+"ICLR, IROS, NeurIPS  ->  ICML",,,,18.983
+"ICLR, KDD  ->  NeurIPS",,,23.703,12.179
+"ICLR, KDD, NeurIPS  ->  ICML",,,,23.181
+"ICLR, KDD, WWW  ->  NeurIPS",,,,14.995
+"ICLR, MICCAI  ->  NeurIPS",,,,10.902
+"ICLR, NAACL  ->  NeurIPS",,,,11.748
+"ICLR, NAACL (Findings)  ->  ACL",,,,32.897
+"ICLR, NAACL (Findings)  ->  NeurIPS",,,,11.749
+"ICLR, NAACL (Findings), NeurIPS  ->  ACL",,,,38.585
+"ICLR, NAACL (Findings), NeurIPS  ->  ACL (Findings)",,,,44.402
+"ICLR, NAACL (Findings), NeurIPS  ->  EMNLP",,,,35.086
+"ICLR, NAACL, NAACL (Findings)  ->  ACL",,,,46.281
+"ICLR, NAACL, NAACL (Findings)  ->  NeurIPS",,,,13.949
+"ICLR, NAACL, NeurIPS  ->  ACL",,,,34.381
+"ICLR, NAACL, NeurIPS  ->  EMNLP",,,,32.457
+"ICLR, NeurIPS, WACV  ->  CVPR",,,,23.862
+"ICLR, NeurIPS, WWW  ->  AAAI",,,,19.078
+"ICLR, NeurIPS, WWW  ->  ICML",,,,22.34
+"ICLR, PRCV  ->  NeurIPS",,,,12.161
+"ICLR, SIGIR  ->  NeurIPS",,,,12.409
+"ICLR, WACV  ->  CVPR",,,,19.305
+"ICLR, WACV  ->  NeurIPS",,,,10.507
+"ICLR, WWW  ->  NeurIPS",,,,13.417
+"ICLR, WWW (Companion Volume)  ->  NeurIPS",,,,13.348
+"ICME, ICML  ->  AAAI",,,,17.48
+"ICME, ICML  ->  NeurIPS",,,,11.998
+"ICME, ICML, NeurIPS  ->  AAAI",,,,21.876
+"ICME, ICML, NeurIPS  ->  CVPR",,,,19.486
+"ICME, ICML, NeurIPS  ->  ICLR",,,,18.321
+"ICME, IJCAI  ->  AAAI",,,,19.041
+"ICME, IJCAI, NeurIPS  ->  AAAI",,,,24.35
+"ICME, NeurIPS  ->  AAAI",,,,17.435
+"ICML, ICRA  ->  NeurIPS",,,,11.309
+"ICML, ICRA, NeurIPS  ->  ICLR",,,,22.289
+"ICML, IJCAI  ->  AAAI",,,,19.279
+"ICML, IJCAI  ->  NeurIPS",,,21.941,12.676
+"ICML, IJCAI, KDD  ->  AAAI",,,,22.727
+"ICML, IJCAI, KDD  ->  NeurIPS",,,,15.378
+"ICML, IJCAI, NeurIPS  ->  AAAI",,,,22.126
+"ICML, IJCAI, NeurIPS  ->  ICLR",,,,18.778
+"ICML, IJCNN  ->  NeurIPS",,,,11.287
+"ICML, IJCNN, NeurIPS  ->  AAAI",,,,18.493
+"ICML, INTERSPEECH  ->  ICASSP",,,,24.696
+"ICML, IROS  ->  NeurIPS",,,,11.591
+"ICML, IROS, NeurIPS  ->  ICLR",,,,20.746
+"ICML, KDD  ->  NeurIPS",,,23.507,12.758
+"ICML, KDD, NeurIPS  ->  ICLR",,,,20.047
+"ICML, KDD, WWW  ->  NeurIPS",,,,15.653
+"ICML, MICCAI  ->  NeurIPS",,,,11.202
+"ICML, NAACL  ->  ICLR",,,,20.096
+"ICML, NAACL  ->  NeurIPS",,,,12.332
+"ICML, NAACL (Findings)  ->  EMNLP",,,,32.554
+"ICML, NAACL (Findings)  ->  ICLR",,,,20.291
+"ICML, NAACL (Findings)  ->  NeurIPS",,,,12.635
+"ICML, NAACL (Findings), NeurIPS  ->  ACL",,,,36.607
+"ICML, NAACL (Findings), NeurIPS  ->  EMNLP",,,,36.412
+"ICML, NAACL (Findings), NeurIPS  ->  ICLR",,,,23.964
+"ICML, NAACL, NeurIPS  ->  ACL",,,,35.128
+"ICML, NAACL, NeurIPS  ->  ACL (Findings)",,,,39.917
+"ICML, NAACL, NeurIPS  ->  EMNLP",,,,35.066
+"ICML, NAACL, NeurIPS  ->  ICLR",,,,24.301
+"ICML, NeurIPS, WACV  ->  CVPR",,,,21.476
+"ICML, NeurIPS, WACV  ->  ICLR",,,,21.28
+"ICML, NeurIPS, WWW  ->  AAAI",,,,19.551
+"ICML, NeurIPS, WWW  ->  ICLR",,,,19.964
+"ICML, PRCV  ->  NeurIPS",,,,11.739
+"ICML, SIGIR  ->  AAAI",,,,17.571
+"ICML, SIGIR  ->  NeurIPS",,,,12.885
+"ICML, UAI  ->  NeurIPS",,,23.07,11.038
+"ICML, WACV  ->  NeurIPS",,,,11.138
+"ICML, WWW  ->  NeurIPS",,,,13.424
+"ICML, WWW (Companion Volume)  ->  NeurIPS",,,,12.06
+"IJCAI, KDD  ->  NeurIPS",,,,10.701
+"IJCAI, KDD, NeurIPS  ->  AAAI",,,,21.238
+"IJCAI, KDD, NeurIPS  ->  ICML",,,,19.338
+"IJCAI, NeurIPS  ->  AAAI",,,,17.818
+"IJCAI, NeurIPS, WWW  ->  AAAI",,,,23.473
+"IJCAI, WWW  ->  AAAI",,,28.84,19.625
+"IJCAI, WWW  ->  NeurIPS",,,,11.163
+"INTERSPEECH, SLT  ->  ICASSP",,,37.155,26.55
+ITiCSE-WGR  ->  ITiCSE,,,,787.025
+"KDD, NeurIPS, WWW  ->  AAAI",,,,20.309
+"KDD, NeurIPS, WWW  ->  ICML",,,,18.929
+"LREC/COLING, NAACL  ->  EMNLP",,,,32.189
+"NAACL, NAACL (Findings)  ->  ACL",,,,36.58
+"NAACL, NAACL (Findings)  ->  EMNLP",,,,35.994
+"NAACL, NAACL (Findings), NeurIPS  ->  ACL",,,,45.702
+"NAACL, NAACL (Findings), NeurIPS  ->  ACL (Findings)",,,,52.997
+"NAACL, NAACL (Findings), NeurIPS  ->  EMNLP",,,,41.141
+"NAACL, NAACL (Findings), NeurIPS  ->  ICLR",,,,23.066
+"NeurIPS, SIGGRAPH (Conference Paper Track)  ->  CVPR",,,,27.213
+"NeurIPS, SIGGRAPH Asia  ->  CVPR",,,,25.149
+"NeurIPS, WACV  ->  CVPR",,,29.12,
+Odyssey  ->  INTERSPEECH,,74.468,,
+SLT  ->  INTERSPEECH,,,56.265,

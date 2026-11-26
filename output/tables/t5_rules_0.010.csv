@@ -1,0 +1,2 @@
+antecedents,consequents,support,confidence,lift,antecedent_support,consequent_support,count,rule
+"(3441,)","(5228,)",0.010005840304682937,0.5809902881706734,18.890186772565016,0.017222043996961946,0.03075619606972172,18246,ICML  ->  NeurIPS

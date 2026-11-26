@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=2.0
+matplotlib>=3.9
+lxml>=5.0
+pyarrow>=16
+scipy>=1.13
+mlxtend>=0.23   # hanya untuk validasi silang implementasi sendiri
+nbformat
+nbconvert
+ipykernel
